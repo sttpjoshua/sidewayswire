@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:31:34.772745+00:00",
+ "updated": "2026-11-28T20:34:21.528129+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -2383,8 +2383,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2523,7 +2524,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 10,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -2551,7 +2552,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {
