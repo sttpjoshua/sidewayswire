@@ -3,10 +3,15 @@
  "name": "Battle-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "turbo · leest: Formula DRIFT · Formula DRIFT Seattle 2026 - PRO, Round 6 - Top 16 On-Demand",
- "updated": "2026-11-28T16:25:10.356388+00:00",
+ "doing": "turbo · leest: Formula DRIFT · Formula DRIFT Connecticut 2026 - PRO, Round 4 - Top 16 On-Demand",
+ "updated": "2026-11-28T16:33:02.543276+00:00",
  "note": "Use kind 'call' only for a judges' decision on a specific run or battle (OMT, split vote, disputed score). Skip commentary chatter, previews, interviews about the season and any explanation of how judging works. Every moment must show the run or battle on track. guest and people are the drivers in the run, never 'Formula DRIFT'. Spell names as in the driver list (James Deane, Odi Bakchis, Conor Shanahan, Ken Gushi). Keep 15-75 s. 15 strong moments beat 30 weak ones.",
  "history": [
+  {
+   "at": "2026-11-28T16:33:00.938114+00:00",
+   "text": "30 momenten uit Formula DRIFT Seattle 2026 - PRO, Round 6 - Top 16 On-Demand",
+   "ref": "yt0bea634ni1i"
+  },
   {
    "at": "2026-11-28T16:14:43.522952+00:00",
    "text": "2 momenten uit Red Bull Drift Masters Grand Finale: What You Didn't See",
@@ -126,19 +131,16 @@
    "at": "2026-11-26T19:20:19.489053+00:00",
    "text": "0 momenten uit Formula DRIFT Long Beach 2026 - PRO, Round 1 - Top 16 On-Demand",
    "ref": "ytvobeh7vym1u"
-  },
-  {
-   "at": "2026-11-26T19:20:15.429867+00:00",
-   "text": "0 momenten uit Formula DRIFT Atlanta 2026 - PRO, Round 2 - Top 16 On-Demand",
-   "ref": "ytjrjsgqc2oiq"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 9
+ },
  "sample": "",
  "counts": {
   "day": "2026-11-28",
-  "made": 6
+  "made": 7
  },
  "version": "3"
 }
