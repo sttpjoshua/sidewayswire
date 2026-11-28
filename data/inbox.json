@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:16:12.106287+00:00",
+ "updated": "2026-11-28T19:31:49.969741+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -623,7 +623,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -785,7 +785,7 @@
     }
    ],
    "scout": {
-    "score": 37,
+    "score": 36,
     "why": [
      "bekende rijder"
     ],
@@ -945,7 +945,7 @@
     }
    ],
    "scout": {
-    "score": 20,
+    "score": 19,
     "why": [],
     "skip": false,
     "feature": false
@@ -1051,7 +1051,7 @@
     }
    ],
    "scout": {
-    "score": 34,
+    "score": 33,
     "why": [
      "bekende rijder"
     ],
@@ -2357,7 +2357,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -2461,9 +2461,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
