@@ -2,7 +2,7 @@
  "youtube": "https://www.redbull.com/int-en/tv/live/rrn:content:live-videos:939e882e-bd1c-4bf4-a88e-d97554c6f8ba",
  "status": "error",
  "note": "video vastgelegd in het register",
- "error": "Red Bull TV-replay niet te lezen met yt-dlp (link of yt-dlp-versie)",
- "at": 1795766032.950957,
- "version": "19"
+ "error": "Command '['yt-dlp', '--cookies-from-browser', 'chrome', '--no-warnings', '--print', '%(duration)s\\t%(title)s', 'https://www.redbull.com/int-en/tv/live/rrn:content:live-videos:939e882e-bd1c-4bf4-a88e-d97554c6f8ba']' timed out after 300 seconds",
+ "at": 1795880106.116365,
+ "version": "21"
 }
