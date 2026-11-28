@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:32:09.862835+00:00",
+ "updated": "2026-11-28T15:46:29.057881+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-28T15:32:03.540289+00:00",
+ "collected": "2026-11-28T15:46:22.888101+00:00",
  "instagram": true,
  "sources": [
   {
@@ -98,8 +98,9 @@
   {
    "source": "D1 Grand Prix (D1GP)",
    "url": "https://d1gp.co.jp",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='d1gp.co.jp', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<"
+   "ok": true,
+   "items": 10,
+   "how": "feed"
   },
   {
    "source": "auto sport web · drift",
@@ -119,7 +120,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -175,14 +176,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 4,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -203,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -223,9 +224,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
@@ -651,6 +651,23 @@
      "url": "https://www.instagram.com/reel/Df0abzjAflu/",
      "kind": "instagram",
      "published": "2026-11-16T22:20:07+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "Full attack or taking it easy? What's your mood this weekend? 😎🔥⁠",
+   "series": "DM",
+   "buzz": 1,
+   "published": "2026-11-28T15:38:09+00:00",
+   "items": [
+    {
+     "source": "@driftmasters.gp",
+     "title": "Full attack or taking it easy? What's your mood this weekend? 😎🔥⁠",
+     "url": "https://www.instagram.com/reel/DgSltxlhKjO/",
+     "kind": "instagram",
+     "published": "2026-11-28T15:38:09+00:00",
      "media_url": null,
      "media_type": "VIDEO"
     }
@@ -1741,23 +1758,6 @@
      "published": "2026-11-10T18:56:29+00:00",
      "media_url": null,
      "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "FD Road Atlanta 2026 🤘🏻😎",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-09T17:03:07+00:00",
-   "items": [
-    {
-     "source": "@connor_osully",
-     "title": "FD Road Atlanta 2026 🤘🏻😎",
-     "url": "https://www.instagram.com/reel/Dfh0cbppHL9/",
-     "kind": "instagram",
-     "published": "2026-11-09T17:03:07+00:00",
-     "media_url": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQMh67qioeK_Eqzi9SkYJ5rSXLRFb7YScS-ngnxyO9IpUYMSa7vFWdsKhGX42M7U44Kxw6hFWKzHj8rOqYThVSx8TBtXnmmtRRFOJPw.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=2CSuG332Gi4Q7kNvwE5FZuS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTI4MC5kYXNoX2Jhc2VsaW5lXzFfdjEiLCJ4cHZfYXNzZXRfaWQiOjExMjU5MzEzNTAxODY0ODUsImFzc2V0X2FnZV9kYXlzIjoxNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2156618b4fd596d7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNzc2NjlENkM0Q0E0MTJEOTg0MDFCQzRDMDhFNTNCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzExMjVGQkQ5RTc0ODQzN0NCMTc4N0Y2QkQ5MUZCNzBGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq59qi6oGABBUCKAJDMywXQELPXCj1wo8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Pm0vp7ZVQktHfbv10FCesQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UhoCRivhcnoYFJmFTooWk-cNuXBxe1tK8nbDua1lHfCPYS7WBbzBlPStj2ja_jNpoRhkj7yxJ8aGwFFGN6kPsF8dbYyUcmfF75HvMmhvXMStXKRM5k6LJQqDkCm_mJV344kT&oh=00_AQRIMHNmJiSjVoADhB7XBVtMxnsVyK_pIXvfTjrdcf_A5w&oe=6B0A517C",
-     "media_type": "VIDEO"
     }
    ]
   },
