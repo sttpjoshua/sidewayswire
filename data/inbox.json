@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:46:22.888101+00:00",
+ "updated": "2026-11-28T16:01:36.295606+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -1076,7 +1076,7 @@
     }
    ],
    "scout": {
-    "score": 64,
+    "score": 63,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1104,7 +1104,7 @@
     }
    ],
    "scout": {
-    "score": 9,
+    "score": 8,
     "why": [
      "bekende rijder",
      "ruis"
@@ -2356,9 +2356,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 9,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -2441,7 +2440,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 0,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2545,8 +2544,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   }
  ],
  "instagram": true
