@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:31:38.904208+00:00",
+ "updated": "2026-11-28T21:46:28.282490+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-28T21:31:33.537485+00:00",
+ "collected": "2026-11-28T21:46:23.214861+00:00",
  "instagram": true,
  "sources": [
   {
@@ -168,20 +168,22 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 11,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -215,8 +217,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -406,6 +409,32 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEwtdTN1NkgwV1pjM1dDYmU4U0VPR2NqVFhfMFN1cGU5YXFNcVNmY0NQQ2txRGxYOUpNY0hPRkVWeHo5UlplMEJmdlk1bDRCS3N5VW0wNjNrZW4xT2ctV29WWFBYZ1BDamhwSXpiWHJGMDZZR0ItamlyQkFpOE5aY3pMMUhLSXhmZjRoLVNTcEh0VW5sRXJpTnlDOUl0MXVQbWJmOA?oc=5",
      "kind": "article",
      "published": "2026-11-24T18:46:14+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
+   "series": "FD",
+   "buzz": 2,
+   "published": "2026-11-24T17:52:45+00:00",
+   "items": [
+    {
+     "source": "Google News · NBC Boston",
+     "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ012dWFhSFFSWUluQmZtQ2lfN2xHUzgyekNDa3l1c3gtcTk2RFUxMzhJUlNuaWUyWlpfYm1BTXdxZnhEOTBCaTI2VjZuZUFXaXpjdjh5RzFQeGpvdHc3RG5hSTZBOVJRbi0zY0xuN2hiX24wOGRsVzRJcWQ3UHI2MkNTXzNtaEJ5WTNUR005TdIBlwFBVV95cUxOUU0xSmxUOFpGZ3hOcDMxd0dUcWIzNU1meTJ0WkJYX3FTNTJxZl92TFhYeENwdjBiY3dVenVsMWQ2azI2Wnl3ckFsWjBHMXhVcHktbzd1YWVaWDhzMjJuZ0JqT0c0MW1yN2lUZHJiYmh0UzNfYnI1dEtZVzBGWVZmV1VlcENrc29yQ2FoRENMN0xlRlV6MzJR?oc=5",
+     "kind": "article",
+     "published": "2026-11-24T16:05:56+00:00",
+     "media_url": null,
+     "media_type": null
+    },
+    {
+     "source": "Google News · NBC Sports Boston",
+     "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZGV0aTNkeXo0QXoyX0xWR1pzTHlPWERqcTRYWTVISTdJaGhTX3g1cUVNS0hyNjlHRTZJck5CYU9OTFdBMnNQMlBXNlZYZGFQMWQ0VmZsbXN2X21XTlpUcWhpSE41Mm50dm5kYVdSMDJZTWhUMkxCUXAwUHNVRWFfNWpoX0ZGd3dFS3huYnZ3NFAyS0hnRTJVU3hZUmtmQmly0gGoAUFVX3lxTE5qTG85dGhQY052cmQtVGR2LVNLUkMyVkQ3aW9FR3pfOUQ2V3pNeDBZVS10aWhYd0FPamNsNWMyMkxLeUdfcWYwN1hnbE42RTJ6Zjd3d2dzRmkzWDROLTJKOWJiam9zZWlCbUItVElYbm5MZjBNenJwZmtWT0NjMVFRY0UtMmUweVNuc1BEZ1FEeXY3dkxZTXNFWW95TUMwLTEyOURqeFFMWQ?oc=5",
+     "kind": "article",
+     "published": "2026-11-24T17:52:45+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -1464,23 +1493,6 @@
    ]
   },
   {
-   "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-24T16:05:56+00:00",
-   "items": [
-    {
-     "source": "Google News · NBC Boston",
-     "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ012dWFhSFFSWUluQmZtQ2lfN2xHUzgyekNDa3l1c3gtcTk2RFUxMzhJUlNuaWUyWlpfYm1BTXdxZnhEOTBCaTI2VjZuZUFXaXpjdjh5RzFQeGpvdHc3RG5hSTZBOVJRbi0zY0xuN2hiX24wOGRsVzRJcWQ3UHI2MkNTXzNtaEJ5WTNUR005TdIBlwFBVV95cUxOUU0xSmxUOFpGZ3hOcDMxd0dUcWIzNU1meTJ0WkJYX3FTNTJxZl92TFhYeENwdjBiY3dVenVsMWQ2azI2Wnl3ckFsWjBHMXhVcHktbzd1YWVaWDhzMjJuZ0JqT0c0MW1yN2lUZHJiYmh0UzNfYnI1dEtZVzBGWVZmV1VlcENrc29yQ2FoRENMN0xlRlV6MzJR?oc=5",
-     "kind": "article",
-     "published": "2026-11-24T16:05:56+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
    "title": "Red Bull Car Park Drift",
    "series": "FD + DM",
    "buzz": 1,
@@ -1528,23 +1540,6 @@
      "published": "2026-11-22T02:15:00+00:00",
      "media_url": null,
      "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Whole rtrvehicles squad out this weekend for the Charlotte Auto Show!! I’ll be there Saturday (11/21) giving out high fives and signing from 12-1pm, come through! #rtrvehicles",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-20T20:15:37+00:00",
-   "items": [
-    {
-     "source": "@vaughngittinjr",
-     "title": "Whole rtrvehicles squad out this weekend for the Charlotte Auto Show!! I’ll be there Saturday (11/21) giving out high fives and signing from 12-1pm, come through! #rtrvehicles",
-     "url": "https://www.instagram.com/p/Df-fcqUGtZV/",
-     "kind": "instagram",
-     "published": "2026-11-20T20:15:37+00:00",
-     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/915974618_18639092284025021_3824712625138536027_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JHHoNBSwkUwQ7kNvwGuQyYA&_nc_oc=AdpcKB6f_eEEyop4TkoGWp29jmTnF-iWx4T77fIXRnNIsLWRvwMqN1l-Wy3ExY7EQ2k&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=AkoepKPgDmsye6jniR_a1w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRn7fPrXzTRGVHx5esoz4wbAbhakcgj--BlcaZzvxTeZw&oe=6B0E5B38",
-     "media_type": "CAROUSEL_ALBUM"
     }
    ]
   },
@@ -1664,6 +1659,23 @@
      "published": "2026-11-17T15:24:35+00:00",
      "media_url": null,
      "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "The Boston Celtics are proving they are a truly special ball club",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-17T08:00:00+00:00",
+   "items": [
+    {
+     "source": "Google News · Yahoo Sports",
+     "title": "The Boston Celtics are proving they are a truly special ball club",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTHZnVENia3hXTERZOFB1TWxzeWhNZnRmVC1mbzE1UmEtc1hwck0yMHZEckJJNEd6d0ZsQWM1U0xCWmgxRU1tNi1nWnlZRXlDYzdDNTBncng0QUdYZG9CT056V2t4R2xiaXk0RTdEODB3UjlNZF9sRnFMTFdmVUp3OURxREd1eFBpSElIZWJ3?oc=5",
+     "kind": "article",
+     "published": "2026-11-17T08:00:00+00:00",
+     "media_url": null,
+     "media_type": null
     }
    ]
   },
