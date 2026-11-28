@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:21:39.612292+00:00",
+ "updated": "2026-11-28T20:31:46.284766+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-28T20:21:39.288649+00:00",
+ "collected": "2026-11-28T20:31:34.772745+00:00",
  "instagram": true,
  "sources": [
   {
@@ -35,9 +35,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -183,7 +182,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -204,7 +203,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -608,13 +607,22 @@
   {
    "title": "Drifting Champion Vaughn Gittin Jr. Releases ‘Ready To Rock’ Collector’s Book & Biography",
    "series": "FD",
-   "buzz": 3,
+   "buzz": 4,
    "published": "2026-11-18T04:14:35+00:00",
    "items": [
     {
      "source": "Google News · EIN News",
      "title": "Drifting Champion Vaughn Gittin Jr. Releases ‘Ready To Rock’ Collector’s Book & Biography",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa3luaE9SdjZHTlViY2I0UFV6OFNreXBKandQa1RRbWpXamc2VmE1NjhyYV9wRGtsaHRZZTUyMlJ4dmtwYlZoQU5Bd29kSU9VSWNMZm1OV3VGRl9xLUJhS1padm0yQVFVMVRGMkJGdUhTVG44S3VSZUFjRV9ncGVBY3lTd3QxX1R1WEtVV0ZKTWZheVFqVHd2alM3UzhFSzNZdEpKaHdubmdCUmVjWExoUnVNQkFwYkp2RVpiWG45RURPaV9W?oc=5",
+     "kind": "article",
+     "published": "2026-11-16T10:00:00+00:00",
+     "media_url": null,
+     "media_type": null
+    },
+    {
+     "source": "Google News · EIN Presswire",
+     "title": "Drifting Champion Vaughn Gittin Jr. Releases ‘Ready To Rock’ Collector’s Book & Biography",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYW1LWVdPWTd4WHgxck5pckt2SlpveDRoX0VJVHFDRlAzVkhkbW9pU0lFYjllVVk1akNuZzhTUWwxTHROZzQxZ3hhZVZsWnhJRWxQOHpld2kwQzZtMFNYb0p3WWpMZ2FKeThTTnFsS2lSblRsRlNHeTd6bUxya1pDZTd1ZlVobGxQMHkwWThnWWR6VTEyNklKbTlCVDd1Qm43V214VlRPdzRBMUdQZzZud1RjVkwwLTk1RXhzNmlpN254Njh6V1JEeEpBbw?oc=5",
      "kind": "article",
      "published": "2026-11-16T10:00:00+00:00",
      "media_url": null,
@@ -1339,6 +1347,23 @@
    ]
   },
   {
+   "title": "Visiting Remai Modern in Saskatoon: Art, Admission and Planning Tips",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-11-26T13:36:40+00:00",
+   "items": [
+    {
+     "source": "Google News · Drift Travel Magazine",
+     "title": "Visiting Remai Modern in Saskatoon: Art, Admission and Planning Tips",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tRDBzTzZzS1Z6eUVhWkl2WFNUWFVSWXhBa3ZmTjBHYi1Hc2JlemtlcnlUczZ0LVdhYXdLcTNlRll0bm1mU29iNzhXcDVJRklOTGlmNG1iU3VacGhpT0pGQkVxcGdDZlXSAWxBVV95cUxOSkZwUXJmNGsyVlNKZ2xJeW1QcW9KaUthUnJDRW1DZjRSVW9MalhxY2hTakFHOUpWV0NNLUdvaHl0OXRFYkJlNXZudjBpT1N1VVFTY2tmRXZLX3hNSnhYMnFMZFM2RWxDbk5JRzQ?oc=5",
+     "kind": "article",
+     "published": "2026-11-26T13:36:40+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
    "title": "Can You Build the Perfect Crew? Drift Scrappers Demo Is Out Now",
    "series": "FD + DM",
    "buzz": 1,
@@ -1505,23 +1530,6 @@
      "published": "2026-11-22T02:15:00+00:00",
      "media_url": null,
      "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "One week ago watching the sunrise over Baja behind the wheel of the Bronco Raptor!!",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-21T17:38:04+00:00",
-   "items": [
-    {
-     "source": "@vaughngittinjr",
-     "title": "One week ago watching the sunrise over Baja behind the wheel of the Bronco Raptor!!",
-     "url": "https://www.instagram.com/reel/DgAyC48Bcza/",
-     "kind": "instagram",
-     "published": "2026-11-21T17:38:04+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
     }
    ]
   },
