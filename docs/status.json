@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:15:39.446723+00:00",
+ "updated": "2026-11-28T17:17:07.622112+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-28T17:02:03.895358+00:00",
+ "collected": "2026-11-28T17:16:21.168805+00:00",
  "instagram": true,
  "sources": [
   {
@@ -133,8 +133,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -146,8 +147,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -173,14 +175,16 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 9,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -200,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -666,6 +670,23 @@
      "kind": "instagram",
      "published": "2026-11-28T15:38:09+00:00",
      "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "Making the homies jealous",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-28T14:21:17+00:00",
+   "items": [
+    {
+     "source": "@wall_hugs",
+     "title": "Making the homies jealous",
+     "url": "https://www.instagram.com/reel/DgSczGdRpte/",
+     "kind": "instagram",
+     "published": "2026-11-28T14:21:17+00:00",
+     "media_url": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQO3EYPms4S2Ksuyhebz0dwuIipe1cFAI06ZbLFWpOmcHPi0SpuwVMMf28lFQ-nXoDc4KgLS29Pj5k9djym1gayi5VfGQDnIhHtwEHg.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=WWdnbUsMwCkQ7kNvwH6o-rM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY0OTcxOTA3MjY2ODU4OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=154c2b00b24764e8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RDQ1NUFFODkyOTE0RjMxOTU5MDNFMjk4NEE1NkM4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ4MDk3QTAyOTg1NjQyQ0RBOEFEOTA1QzA5NkExRjhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACba7vH0pJruBRUCKAJDMywXQD5u2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=oDKsCEHofIp3PWLctLzENA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4fi8i8Oiuk2nC4wRvJ_DBpGNyahBfHt0ElNtlE3skuWXEi149xPMcLocsqL0uNoyAcTGj7LEqvx8N2ACYwcbW5qmEMiP5TsCs6BoCckI0fWU2HIO_Tj5SqOFLIZM54Adg4K&oh=00_AQWJXE-hpGsoPtLHUt3VUdCeoVn4U6oEUm_Xn3q2fzUStg&oe=6B0CE9D7",
      "media_type": "VIDEO"
     }
    ]
@@ -1755,23 +1776,6 @@
      "published": "2026-11-10T18:56:29+00:00",
      "media_url": null,
      "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Had a blast at east10drift final 2026 event at newportspeedway in the FD PRO car 🤘🏻",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-09T02:15:45+00:00",
-   "items": [
-    {
-     "source": "@connor_osully",
-     "title": "Had a blast at east10drift final 2026 event at newportspeedway in the FD PRO car 🤘🏻",
-     "url": "https://www.instagram.com/reel/DfgOyd-JIPO/",
-     "kind": "instagram",
-     "published": "2026-11-09T02:15:45+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNy9DLojb7FB-9aHNzoNsH6VewtsUup-X3Awn_vePkDZfLMNZBcQ6aAz4Vl8mpnmH6lSazXbcxq24dbM-Kqi2CdMyGgISmA8pyhisI.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=ePxWi4q6Br4Q7kNvwGph1To&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY5OTM3ODgyNTI0MTI3MSwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c2de00766d13df0c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wRjA3MzgzN0ZDREM0RDY5QUQxMUU5RjYzOTkyMTgzMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlCOTNDRkVCNTZEQzQzREZCREIzOTc3NEU2MDUzNEE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbuir3z7uSEBhUCKAJDMywXQEFAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Pm0vp7ZVQktHfbv10FCesQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UuXdR_PsBq9WOQ7jMhpN6zTPKzQkYKdo4tgvXwgmB7uT0un7JO31hUDC3GZVQRRTcdvATPEXK146b5SOuNYQBrl1j27BZ5ec3SjmyoSF6SRIOjewWzACnZ_JL7Yo0O89-Tr_&oh=00_AQQdKghSNwTtDR9DQLg-FdzuKo_hlp8FWuHwSTw4pIW5oA&oe=6B0A6737",
-     "media_type": "VIDEO"
     }
    ]
   }
