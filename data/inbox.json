@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:46:23.214861+00:00",
+ "updated": "2026-11-28T22:01:55.026406+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -668,6 +668,33 @@
    }
   },
   {
+   "id": "778fa7e59bcf1223",
+   "title": "Shop Daddy 😎. ",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-11-28T22:01:50.611686+00:00",
+   "published": "2026-11-28T18:52:22+00:00",
+   "items": [
+    {
+     "source": "@knapikracing",
+     "title": "Shop Daddy 😎. ",
+     "url": "https://www.instagram.com/p/DgS73dVT6Is/",
+     "kind": "instagram",
+     "published": "2026-11-28T18:52:22+00:00",
+     "media_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/935656448_18638446405016922_21377499576237218_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uQftb12sRmoQ7kNvwG4pipg&_nc_oc=Adps8iTUNPOsGWuFJTW44GMXk-O05CTTdgMC-PKrMyTibQP_6WxLQvyWLclhou5CNd4&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XHD1oju6dtTcg6f1Aabz7g&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXT6-GfMkzl4oGkDn-YvilG9YwqGYO5yxw4kJZbUMTcmA&oe=6B113C38",
+     "media_type": "IMAGE"
+    }
+   ],
+   "scout": {
+    "score": 44,
+    "why": [
+     "bekende rijder"
+    ],
+    "skip": false,
+    "feature": true
+   }
+  },
+  {
    "id": "70d4c807ccb682b5",
    "title": "Getting ready to go testing for KOH next week!",
    "series": "FD",
@@ -1274,7 +1301,7 @@
     }
    ],
    "scout": {
-    "score": 61,
+    "score": 60,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1302,7 +1329,7 @@
     }
    ],
    "scout": {
-    "score": 6,
+    "score": 5,
     "why": [
      "bekende rijder",
      "ruis"
@@ -1973,33 +2000,6 @@
    }
   },
   {
-   "id": "5e04d99777b05b88",
-   "title": "loren_healy and bradlovell44 like “nope” when the champagne started flying 🤣",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-11-26T19:52:52.144405+00:00",
-   "published": "2026-11-19T15:09:52+00:00",
-   "items": [
-    {
-     "source": "@vaughngittinjr",
-     "title": "loren_healy and bradlovell44 like “nope” when the champagne started flying 🤣",
-     "url": "https://www.instagram.com/p/Df7XlEvhzLz/",
-     "kind": "instagram",
-     "published": "2026-11-19T15:09:52+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/916514976_18638755600025021_7976467978684071154_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QHzvvnAjm3oQ7kNvwG41ljX&_nc_oc=AdqRY0YTv8LX0BjNQA9Rdrakez6zpju1QBW5UldrEsWHzdUfIfFsaQkXZ8jsH4Gk7Xk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=AkoepKPgDmsye6jniR_a1w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRPq9R6c5n1-Gz5tShV521wVqiWVRH40rEjIZ_WMKadAA&oe=6B0E6DAB",
-     "media_type": "IMAGE"
-    }
-   ],
-   "scout": {
-    "score": 25,
-    "why": [
-     "bekende rijder"
-    ],
-    "skip": true,
-    "feature": true
-   }
-  },
-  {
    "id": "027e7b11f72570dc",
    "title": "Went to Race the Baja 1000 and ended up on an epic vacation with fam and friends, Cabo is something else! *If you wanna learn how to almost guarantee you will catch fish , scroll to the last video to ",
    "series": "FD",
@@ -2377,9 +2377,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -2391,9 +2390,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -2489,9 +2487,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -2503,9 +2500,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
   },
   {
    "source": "Google News",
@@ -2538,9 +2534,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
@@ -2552,9 +2547,8 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",

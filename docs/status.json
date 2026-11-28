@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:46:28.282490+00:00",
+ "updated": "2026-11-28T22:02:01.524733+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-28T21:46:23.214861+00:00",
+ "collected": "2026-11-28T22:01:55.026406+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,9 +21,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -35,9 +34,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -133,9 +131,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -147,9 +144,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
   },
   {
    "source": "Google News",
@@ -182,9 +178,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
@@ -196,9 +191,8 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",
@@ -724,6 +718,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Shop Daddy 😎. ",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-28T18:52:22+00:00",
+   "items": [
+    {
+     "source": "@knapikracing",
+     "title": "Shop Daddy 😎. ",
+     "url": "https://www.instagram.com/p/DgS73dVT6Is/",
+     "kind": "instagram",
+     "published": "2026-11-28T18:52:22+00:00",
+     "media_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/935656448_18638446405016922_21377499576237218_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uQftb12sRmoQ7kNvwG4pipg&_nc_oc=Adps8iTUNPOsGWuFJTW44GMXk-O05CTTdgMC-PKrMyTibQP_6WxLQvyWLclhou5CNd4&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XHD1oju6dtTcg6f1Aabz7g&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXT6-GfMkzl4oGkDn-YvilG9YwqGYO5yxw4kJZbUMTcmA&oe=6B113C38",
+     "media_type": "IMAGE"
     }
    ]
   },
@@ -1557,23 +1568,6 @@
      "published": "2026-11-20T00:00:00+00:00",
      "media_url": null,
      "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "loren_healy and bradlovell44 like “nope” when the champagne started flying 🤣",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-19T15:09:52+00:00",
-   "items": [
-    {
-     "source": "@vaughngittinjr",
-     "title": "loren_healy and bradlovell44 like “nope” when the champagne started flying 🤣",
-     "url": "https://www.instagram.com/p/Df7XlEvhzLz/",
-     "kind": "instagram",
-     "published": "2026-11-19T15:09:52+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/916514976_18638755600025021_7976467978684071154_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QHzvvnAjm3oQ7kNvwG41ljX&_nc_oc=AdqRY0YTv8LX0BjNQA9Rdrakez6zpju1QBW5UldrEsWHzdUfIfFsaQkXZ8jsH4Gk7Xk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=AkoepKPgDmsye6jniR_a1w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRPq9R6c5n1-Gz5tShV521wVqiWVRH40rEjIZ_WMKadAA&oe=6B0E6DAB",
-     "media_type": "IMAGE"
     }
    ]
   },
