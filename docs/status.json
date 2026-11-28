@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:16:20.265341+00:00",
+ "updated": "2026-11-28T16:31:38.342891+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-28T16:16:15.185791+00:00",
+ "collected": "2026-11-28T16:31:31.651379+00:00",
  "instagram": true,
  "sources": [
   {
@@ -141,7 +141,7 @@
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
@@ -154,16 +154,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
@@ -203,8 +201,9 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -75546,7 +75545,7 @@
  "replies": [],
  "names": [],
  "keys": {
-  "checked": "2026-11-27T20:16:47.924809+00:00",
+  "checked": "2026-11-28T16:31:38.150430+00:00",
   "keys": {
    "meta": {
     "name": "Meta (Instagram en Facebook)",
@@ -75563,7 +75562,7 @@
     "name": "TikTok",
     "state": "ok",
     "expires": "2027-11-20T12:44:19.222632+00:00",
-    "days_left": 357.7
+    "days_left": 356.8
    },
    "youtube": {
     "name": "YouTube",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:16:15.185791+00:00",
+ "updated": "2026-11-28T16:31:31.651379+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -649,7 +649,7 @@
     }
    ],
    "scout": {
-    "score": 69,
+    "score": 68,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -731,7 +731,7 @@
     }
    ],
    "scout": {
-    "score": 23,
+    "score": 22,
     "why": [],
     "skip": false,
     "feature": false
@@ -862,7 +862,7 @@
     }
    ],
    "scout": {
-    "score": 36,
+    "score": 35,
     "why": [
      "bekende rijder"
     ],
@@ -889,7 +889,7 @@
     }
    ],
    "scout": {
-    "score": 36,
+    "score": 35,
     "why": [
      "bekende rijder"
     ],
@@ -1211,7 +1211,7 @@
     }
    ],
    "scout": {
-    "score": 6,
+    "score": 5,
     "why": [],
     "skip": true,
     "feature": false
@@ -1261,7 +1261,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2462,7 +2462,7 @@
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
@@ -2475,16 +2475,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
@@ -2524,8 +2522,9 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
