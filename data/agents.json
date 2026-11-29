@@ -2,13 +2,15 @@
  "agents": {
   "battle": {
    "on": true,
-   "note": "Use kind 'call' only for a judges' decision on a specific run or battle (OMT, split vote, disputed score). Skip commentary chatter, previews, interviews about the season and any explanation of how judging works. Every moment must show the run or battle on track. guest and people are the drivers in the run, never 'Formula DRIFT'. Spell names as in the driver list (James Deane, Odi Bakchis, Conor Shanahan, Ken Gushi). Keep 15-75 s. 15 strong moments beat 30 weak ones.",
+   "note": "Only action on track: a qualifying run up to its score, a full battle, a crash, an OMT or the final. Skip driver introductions, car spec readouts, pre-battle talk, interviews and explanations of judging. Use kind 'call' only when the judges announce the decision on a battle. Put every driver in the run in people, full name as in the driver list (James Deane, Fredric Aasbo, Aurimas Bakchis, Conor Shanahan). Keep 15-75 s. 15 strong moments beat 30 weak ones.",
    "by": "hoofdredacteur",
-   "by_at": "2026-11-27T07:44:10.500412+00:00"
+   "by_at": "2026-11-29T07:45:57.371041+00:00"
   },
   "podcast": {
    "on": true,
-   "note": ""
+   "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
+   "by": "hoofdredacteur",
+   "by_at": "2026-11-29T07:45:57.371041+00:00"
   },
   "nieuws": {
    "on": true,
