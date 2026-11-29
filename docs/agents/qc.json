@@ -4,9 +4,13 @@
  "where": "GitHub",
  "state": "wacht",
  "doing": null,
- "updated": "2026-11-29T17:46:29.556378+00:00",
+ "updated": "2026-11-29T17:54:50.495005+00:00",
  "note": "",
  "history": [
+  {
+   "at": "2026-11-29T17:54:50.494769+00:00",
+   "text": "ronde: 856 goed, 3 met opmerking, 0 tegengehouden"
+  },
   {
    "at": "2026-11-27T07:46:28.555576+00:00",
    "text": "ronde: 854 goed, 3 met opmerking, 0 tegengehouden"
@@ -106,15 +110,10 @@
    "at": "2026-11-26T21:16:00.686365+00:00",
    "text": "tegengehouden: pod-ytlgdw88ygzo4-1",
    "ref": "pod-ytlgdw88ygzo4-1"
-  },
-  {
-   "at": "2026-11-26T21:16:00.686365+00:00",
-   "text": "tegengehouden: pod-ytlgdw88ygzo4-13",
-   "ref": "pod-ytlgdw88ygzo4-13"
   }
  ],
  "counts": {
-  "goed": 854,
+  "goed": 856,
   "opmerking": 3,
   "tegengehouden": 0
  }
