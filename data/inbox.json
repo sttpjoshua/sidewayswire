@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:16:15.290518+00:00",
+ "updated": "2026-11-29T14:31:58.086160+00:00",
  "stories": [
   {
    "id": "8fafe61957d79d76",
@@ -751,7 +751,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -940,7 +940,7 @@
     }
    ],
    "scout": {
-    "score": 67,
+    "score": 66,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -968,7 +968,7 @@
     }
    ],
    "scout": {
-    "score": 55,
+    "score": 54,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1156,7 +1156,7 @@
     }
    ],
    "scout": {
-    "score": 34,
+    "score": 33,
     "why": [
      "bekende rijder"
     ],
@@ -1183,7 +1183,7 @@
     }
    ],
    "scout": {
-    "score": 34,
+    "score": 33,
     "why": [
      "bekende rijder"
     ],
@@ -1238,7 +1238,7 @@
     }
    ],
    "scout": {
-    "score": 58,
+    "score": 57,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1320,7 +1320,7 @@
     }
    ],
    "scout": {
-    "score": 12,
+    "score": 11,
     "why": [],
     "skip": true,
     "feature": false
@@ -2399,14 +2399,15 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -2490,7 +2491,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
