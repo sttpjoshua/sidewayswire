@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:46:20.627057+00:00",
+ "updated": "2026-11-29T06:01:30.874533+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -686,7 +686,7 @@
     }
    ],
    "scout": {
-    "score": 48,
+    "score": 47,
     "why": [
      "evenement"
     ],
@@ -875,7 +875,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "bekende rijder"
     ],
@@ -1627,7 +1627,7 @@
     }
    ],
    "scout": {
-    "score": 57,
+    "score": 56,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1655,7 +1655,7 @@
     }
    ],
    "scout": {
-    "score": 2,
+    "score": 1,
     "why": [
      "bekende rijder",
      "ruis"
@@ -2393,15 +2393,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2478,7 +2477,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -2505,9 +2504,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
   },
   {
    "source": "Google News",
