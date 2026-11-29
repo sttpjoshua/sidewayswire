@@ -1,15 +1,14 @@
 {
- "updated": "2026-11-29T17:54:59.183546+00:00",
+ "updated": "2026-11-29T17:56:13.174396+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 852,
+  "ready": 854,
   "skipped": 75,
   "check": 5,
   "music": 2,
-  "posted": 3,
-  "draft": 2
+  "posted": 3
  },
- "collected": "2026-11-29T17:46:28.538912+00:00",
+ "collected": "2026-11-29T17:56:06.050115+00:00",
  "instagram": true,
  "sources": [
   {
@@ -37,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -148,8 +147,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -169,14 +169,14 @@
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -204,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -13858,12 +13858,14 @@
   {
    "id": "pod-ytfoarlpj6qji-24",
    "kind": "stream_clip",
-   "status": "draft",
+   "status": "ready",
    "post_at": null,
    "posted_at": null,
    "caption": "Judges debate Andy Heatley's straightening.\n\n🎥 Footage: FD CONNECTICUT 2026\n@formulad\n\n#sidewayswire",
-   "media": [],
-   "problems": null,
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-ytfoarlpj6qji-24__clip.mp4"
+   ],
+   "problems": [],
    "results": null,
    "credit": "@formulad",
    "check": false,
@@ -13880,7 +13882,7 @@
     "youtube"
    ],
    "created": "2026-11-29T17:50:26.217561+00:00",
-   "built": "2026-11-29T17:50:26.217569+00:00",
+   "built": "2026-11-29T17:56:08.115704+00:00",
    "want_at": null,
    "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-ytfoarlpj6qji-24__clip.mp4",
    "tags": [
@@ -13889,13 +13891,21 @@
    "missing_handles": [],
    "caption_by": null,
    "format": "single",
-   "plan": null,
-   "score": null,
-   "captions": null,
+   "plan": {},
+   "score": 58,
+   "captions": {
+    "instagram": "Formula Drift | Formula DRIFT Connecticut 2026\n\nJudges debate Andy Heatley's straightening.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@formulad\n\n#formuladrift #formulad #sidewayswire",
+    "facebook": "Formula Drift | Formula DRIFT Connecticut 2026\n\nJudges debate Andy Heatley's straightening.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Formula Drift | Formula DRIFT Connecticut 2026: Judges debate Andy Heatley's straightening.\nSend this to the friend who still thinks they had it 👀\n🎥 Footage: Formula DRIFT Connecticut 2026 @formulad\n#formuladrift #formulad #sidewayswire",
+    "youtube_title": "Formula Drift | Formula DRIFT Connecticut 2026",
+    "youtube": "Judges debate Andy Heatley's straightening.\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
    "ig": null,
-   "collaborators": null,
-   "people": null,
-   "moment_kind": null,
+   "collaborators": [],
+   "people": [
+    "Formula Drift"
+   ],
+   "moment_kind": "call",
    "pinned_at": null,
    "short_none": null,
    "short_len": 29.3,
@@ -13918,12 +13928,14 @@
   {
    "id": "pod-ytfoarlpj6qji-23",
    "kind": "stream_clip",
-   "status": "draft",
+   "status": "ready",
    "post_at": null,
    "posted_at": null,
    "caption": "Chris Forsberg struggles with understeer and hits the wall.\n\n🎥 Footage: FD CONNECTICUT 2026\n@chrisforsberg64 @formulad\n\n#sidewayswire",
-   "media": [],
-   "problems": null,
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-4/pod-ytfoarlpj6qji-23__clip.mp4"
+   ],
+   "problems": [],
    "results": null,
    "credit": "@formulad",
    "check": false,
@@ -13940,7 +13952,7 @@
     "youtube"
    ],
    "created": "2026-11-29T17:47:57.170555+00:00",
-   "built": "2026-11-29T17:47:57.170563+00:00",
+   "built": "2026-11-29T17:56:08.063575+00:00",
    "want_at": null,
    "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-4/pod-ytfoarlpj6qji-23__clip.mp4",
    "tags": [
@@ -13950,13 +13962,23 @@
    "missing_handles": [],
    "caption_by": null,
    "format": "single",
-   "plan": null,
-   "score": null,
-   "captions": null,
+   "plan": {},
+   "score": 68,
+   "captions": {
+    "instagram": "Chris Forsberg | Formula DRIFT Connecticut 2026\n\nChris Forsberg struggles with understeer and hits the wall.\n\nTag the person you watch drift with 👇\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@chrisforsberg64 @formulad\n\n#formuladrift #formulad #chrisforsberg #sidewayswire",
+    "facebook": "Chris Forsberg | Formula DRIFT Connecticut 2026\n\nChris Forsberg struggles with understeer and hits the wall.\n\nTag the person you watch drift with 👇\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@chrisforsberg64 @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Chris Forsberg | Formula DRIFT Connecticut 2026: Chris Forsberg struggles with understeer and hits the wall.\nTag the person you watch drift with 👇\n🎥 Footage: Formula DRIFT Connecticut 2026 @chrisforsberg64 @formulad\n#formuladrift #formulad #chrisforsberg #sidewayswire",
+    "youtube_title": "Chris Forsberg | Formula DRIFT Connecticut 2026",
+    "youtube": "Chris Forsberg struggles with understeer and hits the wall.\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@chrisforsberg64 @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
    "ig": null,
-   "collaborators": null,
-   "people": null,
-   "moment_kind": null,
+   "collaborators": [
+    "chrisforsberg64"
+   ],
+   "people": [
+    "Chris Forsberg"
+   ],
+   "moment_kind": "crash",
    "pinned_at": null,
    "short_none": null,
    "short_len": 29.3,
@@ -76703,7 +76725,7 @@
    "mix": {
     "eigen": 9,
     "toestemming": 0,
-    "geleend": 846
+    "geleend": 848
    }
   },
   "milestones": [
