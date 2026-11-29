@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:21:48.679774+00:00",
+ "updated": "2026-11-29T09:27:19.227034+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -1228,7 +1228,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "bekende rijder"
     ],
@@ -1388,7 +1388,7 @@
     }
    ],
    "scout": {
-    "score": 13,
+    "score": 12,
     "why": [],
     "skip": true,
     "feature": false
@@ -2478,7 +2478,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -2534,7 +2534,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -2562,7 +2562,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
