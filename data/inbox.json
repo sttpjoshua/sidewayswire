@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:46:26.909665+00:00",
+ "updated": "2026-11-29T04:02:09.013955+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -848,7 +848,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "bekende rijder"
     ],
@@ -1600,7 +1600,7 @@
     }
    ],
    "scout": {
-    "score": 58,
+    "score": 57,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1628,7 +1628,7 @@
     }
    ],
    "scout": {
-    "score": 3,
+    "score": 2,
     "why": [
      "bekende rijder",
      "ruis"
@@ -2512,9 +2512,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
