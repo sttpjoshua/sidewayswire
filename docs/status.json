@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:17:28.868950+00:00",
+ "updated": "2026-11-29T17:31:33.685249+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-29T17:17:24.566773+00:00",
+ "collected": "2026-11-29T17:31:27.975806+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,15 +28,14 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 9,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -120,7 +119,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -1870,19 +1869,19 @@
     "podcast": "Collete Davis",
     "title": "I Finally Got My Shop Back!",
     "published": "2026-11-29",
-    "status": "new",
+    "status": "transcribed",
     "youtube": "GNHgCMjZSrg",
     "audio": null,
     "link": null,
     "art": null,
-    "seconds": null,
+    "seconds": 1132.0,
     "error": null,
-    "transcribed": null,
+    "transcribed": "2026-11-29T17:22:50.813465+00:00",
     "tries": null,
     "kind": "vlog",
     "credit": "@colletedavis",
     "event": "I FINALLY GOT MY SHOP BACK!",
-    "has_transcript": false,
+    "has_transcript": true,
     "moments": []
    },
    {
@@ -1890,19 +1889,19 @@
     "podcast": "Adam LZ",
     "title": "Our New Shop",
     "published": "2026-11-28",
-    "status": "new",
+    "status": "transcribed",
     "youtube": "c12bft8ZBB4",
     "audio": null,
     "link": null,
     "art": null,
-    "seconds": null,
+    "seconds": 1567.0,
     "error": null,
-    "transcribed": null,
+    "transcribed": "2026-11-29T17:20:55.730037+00:00",
     "tries": null,
     "kind": "vlog",
     "credit": "@adam_lz",
     "event": "OUR NEW SHOP",
-    "has_transcript": false,
+    "has_transcript": true,
     "moments": []
    },
    {
@@ -1910,19 +1909,19 @@
     "podcast": "TJ Hunt",
     "title": "500 MILE ROADTRIP IN MY SUPERCAR AND EVERYTHING WENT WRONG",
     "published": "2026-11-27",
-    "status": "new",
+    "status": "transcribed",
     "youtube": "SPrkf_P1D-c",
     "audio": null,
     "link": null,
     "art": null,
-    "seconds": null,
+    "seconds": 2509.0,
     "error": null,
-    "transcribed": null,
+    "transcribed": "2026-11-29T17:22:08.256313+00:00",
     "tries": null,
     "kind": "vlog",
     "credit": "@tjhunt_",
     "event": "500 MILE ROADTRIP IN MY SUPERCAR AND EVE",
-    "has_transcript": false,
+    "has_transcript": true,
     "moments": []
    },
    {
@@ -6412,21 +6411,21 @@
  },
  "streams": {
   "total": 203,
-  "transcribed": 179,
+  "transcribed": 182,
   "moments": 170,
-  "next": "I Finally Got My Shop Back!",
+  "next": "High Stakes 2026 · round 7",
   "series": {
    "Collete Davis": {
     "total": 14,
-    "transcribed": 13
+    "transcribed": 14
    },
    "Adam LZ": {
     "total": 16,
-    "transcribed": 15
+    "transcribed": 16
    },
    "TJ Hunt": {
     "total": 16,
-    "transcribed": 15
+    "transcribed": 16
    },
    "The Shanahans": {
     "total": 14,
