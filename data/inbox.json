@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:31:39.620069+00:00",
+ "updated": "2026-11-29T18:46:31.486171+00:00",
  "stories": [
   {
    "id": "8fafe61957d79d76",
@@ -29,7 +29,7 @@
     }
    ],
    "scout": {
-    "score": 69,
+    "score": 68,
     "why": [
      "kalender",
      "bekende rijder",
@@ -274,7 +274,7 @@
      "aankondiging",
      "4 bronnen"
     ],
-    "skip": false,
+    "skip": true,
     "feature": true
    }
   },
@@ -785,6 +785,33 @@
    }
   },
   {
+   "id": "77825d8b5358ed57",
+   "title": "Racing instinct, Apex Drift Zero demo released",
+   "series": "FD + DM",
+   "buzz": 1,
+   "first_seen": "2026-11-29T18:46:27.943599+00:00",
+   "published": "2026-11-29T03:55:35+00:00",
+   "items": [
+    {
+     "source": "Google News · 게임메카",
+     "title": "Racing instinct, Apex Drift Zero demo released",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xbDY5Rno1NC0xUlE0MlNQOUd1OXFEQ0FCcFZNRnVsZ1JnNzRWTXRMV3NoOWRPbkVEd0hTM2h5Z3EtY1JYdWZGeUFnMnNhUFVMNHdGMDRENG9jb29N?oc=5",
+     "kind": "article",
+     "published": "2026-11-29T03:55:35+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ],
+   "scout": {
+    "score": 41,
+    "why": [
+     "evenement"
+    ],
+    "skip": false,
+    "feature": false
+   }
+  },
+  {
    "id": "9bce47b06776096d",
    "title": "Racing instinct, Apex Drift Zero demo released",
    "series": "FD + DM",
@@ -1289,7 +1316,7 @@
     }
    ],
    "scout": {
-    "score": 39,
+    "score": 38,
     "why": [
      "crash",
      "bekende rijder"
@@ -2283,33 +2310,6 @@
    }
   },
   {
-   "id": "8325e18d25fa4754",
-   "title": "Our Ladys Templemore finish their Harty Cup campaign on a winning note",
-   "series": "FD + DM",
-   "buzz": 1,
-   "first_seen": "2026-11-26T20:30:13.325580+00:00",
-   "published": "2026-11-18T18:40:00+00:00",
-   "items": [
-    {
-     "source": "Google News · Tipperary Live",
-     "title": "Our Ladys Templemore finish their Harty Cup campaign on a winning note",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjdzV3hPSzMwdExkQy1BREtFX1hFSjVfOE8zMzBIMEtNTzdPT1JZTzZXY3FGRTg0cTZMd2NENlBqSjdvVG1sVmE5NVRFWEpfN1JrTjNUZTBLbEZxcWJRT3BQSURhYWtEUUhBcldCbTkzT1k5NENuaXhUQ0d6SFlOV05VdWdXMzFVZFl5UUtFNXByMWtqLUJheTRHUmZPRzdOdC1aSFp3VTcySGNVQ3VfNU9Udw?oc=5",
-     "kind": "article",
-     "published": "2026-11-18T18:40:00+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ],
-   "scout": {
-    "score": 38,
-    "why": [
-     "uitslag"
-    ],
-    "skip": true,
-    "feature": false
-   }
-  },
-  {
    "id": "6d5a983d7a19f2ab",
    "title": "The Boston Celtics are proving they are a truly special ball club",
    "series": "FD",
@@ -2515,8 +2515,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2542,8 +2543,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2562,8 +2564,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2582,8 +2585,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2595,8 +2599,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   }
  ],
  "instagram": true
