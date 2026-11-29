@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:16:42.341738+00:00",
+ "updated": "2026-11-29T15:31:46.733316+00:00",
  "stories": [
   {
    "id": "8fafe61957d79d76",
@@ -706,6 +706,31 @@
    }
   },
   {
+   "id": "9cb08b7d2d4d01cd",
+   "title": "MaXpeedingrods Strengthens U.S. Motorsport Connections Through US Drift Circuit Partnership",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-11-29T15:31:19.313238+00:00",
+   "published": "2026-11-29T15:25:00+00:00",
+   "items": [
+    {
+     "source": "Google News · PRWeb",
+     "title": "MaXpeedingrods Strengthens U.S. Motorsport Connections Through US Drift Circuit Partnership",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZTc1SmN6QWd5ZTZCY25ha0FHeG9IMFlEaldOaEZCbTU2QTFKQVlvcHR0MHpzcmdDZk1zZXFRTHdQU3VweDZwWWF2a0tMa1VvOVNFVEhtX0lvbGRDSmVEbzBhb1dNU0ZzanBYWEpBNDFvUlk0RHVJNE1iZUpUcEo3OTh1eW13TzVnTUdKRjd5R1JvcWFRS2lnZHhNZjRFWk9KZW1uRWJNNlNZel9EWTdINHJQZTNsREZqb09icmFKczNmZFpNWVQ1ZFlEU3VIcVRy?oc=5",
+     "kind": "article",
+     "published": "2026-11-29T15:25:00+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ],
+   "scout": {
+    "score": 30,
+    "why": [],
+    "skip": false,
+    "feature": false
+   }
+  },
+  {
    "id": "3b3931e8d8291598",
    "title": "These deals are on fire 🔥 at FitmentIndustries.com",
    "series": "FD",
@@ -859,7 +884,7 @@
     }
    ],
    "scout": {
-    "score": 38,
+    "score": 37,
     "why": [
      "bekende rijder"
     ],
@@ -1158,7 +1183,7 @@
     }
    ],
    "scout": {
-    "score": 35,
+    "score": 34,
     "why": [
      "bekende rijder"
     ],
@@ -1320,7 +1345,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2285,31 +2310,6 @@
    }
   },
   {
-   "id": "a5ea2bffcdb6760b",
-   "title": "Hospital’s John the Baptist beaten by Templemore in final Harty game",
-   "series": "FD + DM",
-   "buzz": 1,
-   "first_seen": "2026-11-26T20:30:13.280721+00:00",
-   "published": "2026-11-18T17:30:00+00:00",
-   "items": [
-    {
-     "source": "Google News · Limerick Leader",
-     "title": "Hospital’s John the Baptist beaten by Templemore in final Harty game",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0FKQnZIVEI4dW5LNkpPaXNSRHlTMzZDbDFHOGJWdjdVdHRUQ0o3NElxRXJLR1lrby03dGxrdWJaZ196eUZIdHlqTW9zWWx6UnQtSnd0MkRaRmJRT1k0SGFzUnlKbjVVUV9ldFV4RzVELS1uV1RiMV8zS05VYzJZbnhQc3l4WmlRSlY5SDQzcWt3ZUg4Z0dfcTVIa1QzbFdCemJ6ekhoWkZvVTRxb1dVclYwUFJaV3JxZ3Rr?oc=5",
-     "kind": "article",
-     "published": "2026-11-18T17:30:00+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ],
-   "scout": {
-    "score": 8,
-    "why": [],
-    "skip": true,
-    "feature": false
-   }
-  },
-  {
    "id": "6d5a983d7a19f2ab",
    "title": "The Boston Celtics are proving they are a truly special ball club",
    "series": "FD",
@@ -2396,8 +2396,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -2410,15 +2411,14 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -2563,16 +2563,14 @@
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
   },
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",
