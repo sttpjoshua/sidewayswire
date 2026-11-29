@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:31:29.855040+00:00",
+ "updated": "2026-11-29T00:46:58.828626+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -1010,7 +1010,7 @@
     }
    ],
    "scout": {
-    "score": 48,
+    "score": 47,
     "why": [
      "crash",
      "bekende rijder"
@@ -1145,7 +1145,7 @@
     }
    ],
    "scout": {
-    "score": 33,
+    "score": 32,
     "why": [
      "bekende rijder"
     ],
@@ -1386,7 +1386,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -2398,8 +2398,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -2432,9 +2433,8 @@
   {
    "source": "Aurimas Bakchis",
    "url": "https://www.youtube.com/fealsuspension",
-   "ok": true,
-   "items": 15,
-   "how": "feed"
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.youtube.com', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Matt Field",
@@ -2488,8 +2488,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2536,8 +2537,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
