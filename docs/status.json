@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:15:51.290212+00:00",
+ "updated": "2026-11-29T17:17:28.868950+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-29T17:15:47.396586+00:00",
+ "collected": "2026-11-29T17:17:24.566773+00:00",
  "instagram": true,
  "sources": [
   {
@@ -1865,6 +1865,66 @@
    }
   },
   "episodes": [
+   {
+    "id": "ytgnhgcmjzsrg",
+    "podcast": "Collete Davis",
+    "title": "I Finally Got My Shop Back!",
+    "published": "2026-11-29",
+    "status": "new",
+    "youtube": "GNHgCMjZSrg",
+    "audio": null,
+    "link": null,
+    "art": null,
+    "seconds": null,
+    "error": null,
+    "transcribed": null,
+    "tries": null,
+    "kind": "vlog",
+    "credit": "@colletedavis",
+    "event": "I FINALLY GOT MY SHOP BACK!",
+    "has_transcript": false,
+    "moments": []
+   },
+   {
+    "id": "ytc12bft8zbb4",
+    "podcast": "Adam LZ",
+    "title": "Our New Shop",
+    "published": "2026-11-28",
+    "status": "new",
+    "youtube": "c12bft8ZBB4",
+    "audio": null,
+    "link": null,
+    "art": null,
+    "seconds": null,
+    "error": null,
+    "transcribed": null,
+    "tries": null,
+    "kind": "vlog",
+    "credit": "@adam_lz",
+    "event": "OUR NEW SHOP",
+    "has_transcript": false,
+    "moments": []
+   },
+   {
+    "id": "ytsprkfp1dc",
+    "podcast": "TJ Hunt",
+    "title": "500 MILE ROADTRIP IN MY SUPERCAR AND EVERYTHING WENT WRONG",
+    "published": "2026-11-27",
+    "status": "new",
+    "youtube": "SPrkf_P1D-c",
+    "audio": null,
+    "link": null,
+    "art": null,
+    "seconds": null,
+    "error": null,
+    "transcribed": null,
+    "tries": null,
+    "kind": "vlog",
+    "credit": "@tjhunt_",
+    "event": "500 MILE ROADTRIP IN MY SUPERCAR AND EVE",
+    "has_transcript": false,
+    "moments": []
+   },
    {
     "id": "c33ebe458c79",
     "podcast": "The Outerzone",
@@ -6347,94 +6407,34 @@
       "split": false
      }
     ]
-   },
-   {
-    "id": "yt0svvdxrijeq",
-    "podcast": "TJ Hunt",
-    "title": "The Aston Martin GT3 is a NIGHTMARE",
-    "published": "2026-10-21",
-    "status": "transcribed",
-    "youtube": "0sVVdXRIJeQ",
-    "audio": null,
-    "link": null,
-    "art": null,
-    "seconds": 1357.0,
-    "error": null,
-    "transcribed": "2026-11-19T19:26:38.768846+00:00",
-    "tries": null,
-    "kind": "vlog",
-    "credit": "",
-    "event": "THE ASTON MARTIN GT3 IS A NIGHTMARE",
-    "has_transcript": true,
-    "moments": []
-   },
-   {
-    "id": "ytrvwcz0n7i8",
-    "podcast": "Jimmy Oakes",
-    "title": "We start my R34 GTR for the FIRST TIME!!",
-    "published": "2026-10-21",
-    "status": "transcribed",
-    "youtube": "rv_WCZ0n7I8",
-    "audio": null,
-    "link": null,
-    "art": null,
-    "seconds": 1993.0,
-    "error": null,
-    "transcribed": "2026-11-19T20:05:58.926697+00:00",
-    "tries": null,
-    "kind": "vlog",
-    "credit": "",
-    "event": "WE START MY R34 GTR FOR THE FIRST TIME!!",
-    "has_transcript": true,
-    "moments": []
-   },
-   {
-    "id": "ytbxfclacq13q",
-    "podcast": "James Deane",
-    "title": "How We Filmed James Deane Drifting an Entire Mountain Pass!",
-    "published": "2026-10-20",
-    "status": "transcribed",
-    "youtube": "BXfcLacq13Q",
-    "audio": null,
-    "link": null,
-    "art": null,
-    "seconds": 2264.0,
-    "error": null,
-    "transcribed": "2026-11-19T20:13:35.005980+00:00",
-    "tries": null,
-    "kind": "vlog",
-    "credit": "@jamesdeane130",
-    "event": "HOW WE FILMED JAMES DEANE DRIFTING AN EN",
-    "has_transcript": true,
-    "moments": []
    }
   ]
  },
  "streams": {
-  "total": 200,
+  "total": 203,
   "transcribed": 179,
   "moments": 170,
-  "next": "High Stakes 2026 · round 7",
+  "next": "I Finally Got My Shop Back!",
   "series": {
+   "Collete Davis": {
+    "total": 14,
+    "transcribed": 13
+   },
+   "Adam LZ": {
+    "total": 16,
+    "transcribed": 15
+   },
+   "TJ Hunt": {
+    "total": 16,
+    "transcribed": 15
+   },
    "The Shanahans": {
     "total": 14,
     "transcribed": 14
    },
-   "Adam LZ": {
-    "total": 15,
-    "transcribed": 15
-   },
-   "TJ Hunt": {
-    "total": 15,
-    "transcribed": 15
-   },
    "Jimmy Oakes": {
     "total": 15,
     "transcribed": 15
-   },
-   "Collete Davis": {
-    "total": 13,
-    "transcribed": 13
    },
    "James Deane": {
     "total": 11,
