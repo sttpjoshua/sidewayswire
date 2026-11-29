@@ -1,6 +1,44 @@
 {
- "updated": "2026-11-29T12:46:24.972305+00:00",
+ "updated": "2026-11-29T13:01:44.740845+00:00",
  "stories": [
+  {
+   "id": "8fafe61957d79d76",
+   "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
+   "series": "DM",
+   "buzz": 2,
+   "first_seen": "2026-11-29T12:46:11.119247+00:00",
+   "published": "2026-11-29T12:33:07+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
+     "url": "https://www.youtube.com/shorts/jJ1MY9nqQp4",
+     "kind": "video",
+     "published": "2026-11-29T12:30:38+00:00",
+     "media_url": "https://i3.ytimg.com/vi/jJ1MY9nqQp4/hqdefault.jpg",
+     "media_type": "VIDEO"
+    },
+    {
+     "source": "@driftmasters.gp",
+     "title": "🔥 The 2027 Drift Masters season will take Conor Falvey into a whole new world of drifting! 🏎️💥⁠",
+     "url": "https://www.instagram.com/reel/DgU1VDhAbC6/",
+     "kind": "instagram",
+     "published": "2026-11-29T12:33:07+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ],
+   "scout": {
+    "score": 71,
+    "why": [
+     "kalender",
+     "bekende rijder",
+     "2 bronnen"
+    ],
+    "skip": false,
+    "feature": true
+   }
+  },
   {
    "id": "79553099696bf125",
    "title": "Black Friday sale ends Dec 1st!",
@@ -668,34 +706,6 @@
    }
   },
   {
-   "id": "8fafe61957d79d76",
-   "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
-   "series": "DM",
-   "buzz": 1,
-   "first_seen": "2026-11-29T12:46:11.119247+00:00",
-   "published": "2026-11-29T12:30:38+00:00",
-   "items": [
-    {
-     "source": "Drift Masters",
-     "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
-     "url": "https://www.youtube.com/shorts/jJ1MY9nqQp4",
-     "kind": "video",
-     "published": "2026-11-29T12:30:38+00:00",
-     "media_url": "https://i3.ytimg.com/vi/jJ1MY9nqQp4/hqdefault.jpg",
-     "media_type": "VIDEO"
-    }
-   ],
-   "scout": {
-    "score": 63,
-    "why": [
-     "kalender",
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "9bce47b06776096d",
    "title": "Racing instinct, Apex Drift Zero demo released",
    "series": "FD + DM",
@@ -849,7 +859,7 @@
     }
    ],
    "scout": {
-    "score": 39,
+    "score": 38,
     "why": [
      "bekende rijder"
     ],
@@ -1013,7 +1023,7 @@
     }
    ],
    "scout": {
-    "score": 37,
+    "score": 36,
     "why": [
      "bekende rijder"
     ],
@@ -1040,7 +1050,7 @@
     }
    ],
    "scout": {
-    "score": 37,
+    "score": 36,
     "why": [
      "bekende rijder"
     ],
@@ -1283,7 +1293,7 @@
     }
    ],
    "scout": {
-    "score": 28,
+    "score": 27,
     "why": [
      "bekende rijder"
     ],
@@ -2389,16 +2399,14 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -2494,9 +2502,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -2508,16 +2515,14 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
   },
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -2537,7 +2542,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 10,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -2564,30 +2569,26 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "instagram": true
