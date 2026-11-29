@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:31:31.404294+00:00",
+ "updated": "2026-11-29T12:46:31.986393+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-29T12:31:26.757884+00:00",
+ "collected": "2026-11-29T12:46:24.972305+00:00",
  "instagram": true,
  "sources": [
   {
@@ -120,7 +120,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -169,14 +169,14 @@
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "how": "feed"
   },
   {
@@ -210,8 +210,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -723,6 +724,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
+   "series": "DM",
+   "buzz": 1,
+   "published": "2026-11-29T12:30:38+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
+     "url": "https://www.youtube.com/shorts/jJ1MY9nqQp4",
+     "kind": "video",
+     "published": "2026-11-29T12:30:38+00:00",
+     "media_url": "https://i3.ytimg.com/vi/jJ1MY9nqQp4/hqdefault.jpg",
+     "media_type": "VIDEO"
     }
    ]
   },
@@ -1656,23 +1674,6 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS21qdU5DNjlON3FvMXpNN0tlSFU1LXRFLTdiQVlmTHE3d28zeC1IREUtcHczYnZpcUIxVjNHR0o5ekFmMEkyVkVQc0xsazVURDBQMVJiZzNzb3J1MjZSdUdiZjV5eGdSQS1COE1DX29sa3Z2Rm9hM0RtYkRSbmNEYmwyeVdzWTgzLWlLX0hSdUlRQjhqX3ZmUXlfYzFpQQ?oc=5",
      "kind": "article",
      "published": "2026-11-25T04:29:08+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Red Bull Car Park Drift",
-   "series": "FD + DM",
-   "buzz": 1,
-   "published": "2026-11-24T09:54:04+00:00",
-   "items": [
-    {
-     "source": "Red Bull",
-     "title": "Red Bull Car Park Drift",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGVIOHgxZFBYMXE5WlRJcE5OWmswd2wtVXBaMzFGSEZlMC0zRllkVFotbjBLTFFyUE13V3k4QnRTMTVqVlpVRVFRdXQxcDU0ZVVRdDFCUmNIb0RXNUx4aEFyRWo2enpOQk9oclVpcWxZdy1FeHBYLUJXTV95OUZGQ1c5d2ZIN1dZMEE?oc=5",
-     "kind": "article",
-     "published": "2026-11-24T09:54:04+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -75582,7 +75583,7 @@
  "replies": [],
  "names": [],
  "keys": {
-  "checked": "2026-11-28T16:31:38.150430+00:00",
+  "checked": "2026-11-29T12:46:31.796286+00:00",
   "keys": {
    "meta": {
     "name": "Meta (Instagram en Facebook)",
@@ -75599,7 +75600,7 @@
     "name": "TikTok",
     "state": "ok",
     "expires": "2027-11-20T12:44:19.222632+00:00",
-    "days_left": 356.8
+    "days_left": 356.0
    },
    "youtube": {
     "name": "YouTube",

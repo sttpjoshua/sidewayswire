@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:31:26.757884+00:00",
+ "updated": "2026-11-29T12:46:24.972305+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -668,6 +668,34 @@
    }
   },
   {
+   "id": "8fafe61957d79d76",
+   "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
+   "series": "DM",
+   "buzz": 1,
+   "first_seen": "2026-11-29T12:46:11.119247+00:00",
+   "published": "2026-11-29T12:30:38+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
+     "url": "https://www.youtube.com/shorts/jJ1MY9nqQp4",
+     "kind": "video",
+     "published": "2026-11-29T12:30:38+00:00",
+     "media_url": "https://i3.ytimg.com/vi/jJ1MY9nqQp4/hqdefault.jpg",
+     "media_type": "VIDEO"
+    }
+   ],
+   "scout": {
+    "score": 63,
+    "why": [
+     "kalender",
+     "bekende rijder"
+    ],
+    "skip": false,
+    "feature": true
+   }
+  },
+  {
    "id": "9bce47b06776096d",
    "title": "Racing instinct, Apex Drift Zero demo released",
    "series": "FD + DM",
@@ -1172,7 +1200,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "crash",
      "bekende rijder"
@@ -1307,7 +1335,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2141,31 +2169,6 @@
    }
   },
   {
-   "id": "193ad2219623cfb9",
-   "title": "Red Bull Car Park Drift",
-   "series": "FD + DM",
-   "buzz": 1,
-   "first_seen": "2026-11-26T20:01:31.263169+00:00",
-   "published": "2026-11-24T09:54:04+00:00",
-   "items": [
-    {
-     "source": "Red Bull",
-     "title": "Red Bull Car Park Drift",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGVIOHgxZFBYMXE5WlRJcE5OWmswd2wtVXBaMzFGSEZlMC0zRllkVFotbjBLTFFyUE13V3k4QnRTMTVqVlpVRVFRdXQxcDU0ZVVRdDFCUmNIb0RXNUx4aEFyRWo2enpOQk9oclVpcWxZdy1FeHBYLUJXTV95OUZGQ1c5d2ZIN1dZMEE?oc=5",
-     "kind": "article",
-     "published": "2026-11-24T09:54:04+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ],
-   "scout": {
-    "score": 8,
-    "why": [],
-    "skip": true,
-    "feature": false
-   }
-  },
-  {
    "id": "45f03d4ac0a71810",
    "title": "What's going wrong for the Boston Celtics in their four-game skid?",
    "series": "FD",
@@ -2478,7 +2481,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -2527,14 +2530,14 @@
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "how": "feed"
   },
   {
@@ -2568,8 +2571,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
