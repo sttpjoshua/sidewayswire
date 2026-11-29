@@ -1,12 +1,13 @@
 {
- "updated": "2026-11-29T17:46:32.670790+00:00",
+ "updated": "2026-11-29T17:51:41.015606+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
   "skipped": 75,
   "check": 5,
   "music": 2,
-  "posted": 3
+  "posted": 3,
+  "draft": 2
  },
  "collected": "2026-11-29T17:46:28.538912+00:00",
  "instagram": true,
@@ -13852,6 +13853,127 @@
    "rights": {
     "r": "eigen",
     "money": true
+   }
+  },
+  {
+   "id": "pod-ytfoarlpj6qji-24",
+   "kind": "stream_clip",
+   "status": "draft",
+   "post_at": null,
+   "posted_at": null,
+   "caption": "Judges debate Andy Heatley's straightening.\n\n🎥 Footage: FD CONNECTICUT 2026\n@formulad\n\n#sidewayswire",
+   "media": [],
+   "problems": null,
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Connecticut 2026 - PRO, Round 4 - Top 32",
+    "start": 3410.76
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-29T17:50:26.217561+00:00",
+   "built": "2026-11-29T17:50:26.217569+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-ytfoarlpj6qji-24__clip.mp4",
+   "tags": [
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": null,
+   "score": null,
+   "captions": null,
+   "ig": null,
+   "collaborators": null,
+   "people": null,
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "JUDGES DISCUSS STRAIGHTENING",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-ytfoarlpj6qji-23",
+   "kind": "stream_clip",
+   "status": "draft",
+   "post_at": null,
+   "posted_at": null,
+   "caption": "Chris Forsberg struggles with understeer and hits the wall.\n\n🎥 Footage: FD CONNECTICUT 2026\n@chrisforsberg64 @formulad\n\n#sidewayswire",
+   "media": [],
+   "problems": null,
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Connecticut 2026 - PRO, Round 4 - Top 32",
+    "start": 3220.24
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-29T17:47:57.170555+00:00",
+   "built": "2026-11-29T17:47:57.170563+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-4/pod-ytfoarlpj6qji-23__clip.mp4",
+   "tags": [
+    "@chrisforsberg64",
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": null,
+   "score": null,
+   "captions": null,
+   "ig": null,
+   "collaborators": null,
+   "people": null,
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "FORSBERG SWINGS WIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
    }
   },
   {
@@ -28628,7 +28750,9 @@
    "people": [
     "Piotr Więcek",
     "Paweł Korpuliński",
-    "Conor Shanahan"
+    "Conor Shanahan",
+    "James Deane",
+    "Benediktas Čirba"
    ],
    "moment_kind": "moment",
    "pinned_at": null,
@@ -33856,7 +33980,8 @@
    "people": [
     "Conor Shanahan",
     "Matt Field",
-    "Jack Shanahan"
+    "Jack Shanahan",
+    "James Deane"
    ],
    "moment_kind": "final",
    "pinned_at": null,
@@ -44681,7 +44806,8 @@
    "people": [
     "James Deane",
     "Jack Shanahan",
-    "Adam LZ"
+    "Adam LZ",
+    "Conor Shanahan"
    ],
    "moment_kind": "final",
    "pinned_at": null,
@@ -45141,7 +45267,8 @@
    "people": [
     "James Deane",
     "Jack Shanahan",
-    "Adam LZ"
+    "Adam LZ",
+    "Conor Shanahan"
    ],
    "moment_kind": "final",
    "pinned_at": null,
@@ -50278,7 +50405,10 @@
    "people": [
     "James Deane",
     "Paweł Korpuliński",
-    "Duane McKeever"
+    "Duane McKeever",
+    "Simen Olsen",
+    "Conor Shanahan",
+    "Piotr Więcek"
    ],
    "moment_kind": "qualify",
    "pinned_at": null,
@@ -71448,7 +71578,8 @@
    "people": [
     "Conor Shanahan",
     "Jhonnattan Castro",
-    "James Deane"
+    "James Deane",
+    "Jack Shanahan"
    ],
    "moment_kind": "call",
    "pinned_at": null,

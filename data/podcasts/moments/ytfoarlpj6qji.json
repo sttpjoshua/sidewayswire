@@ -654,7 +654,7 @@
   "why": "Unexpected crash and rule violation.",
   "caption": "Chris Forsberg struggles with understeer and hits the wall.",
   "credit": "@formulad",
-  "status": "new",
+  "status": "queued",
   "by": "local",
   "score_hint": 1,
   "hook": {
@@ -663,7 +663,12 @@
    "text": "FORSBERG STRUGGLES WITH UNDERSTEER",
    "why": "lokale redactie"
   },
-  "wait_name": "v2-ytfoarlpj6qji-23-32202-33082.mp4"
+  "wait_name": "v2-ytfoarlpj6qji-23-32202-33082.mp4",
+  "clip": "docs/media/pod-ytfoarlpj6qji-23/clip.mp4",
+  "mode": "video",
+  "layout": 4,
+  "hook_sig": "{\"end\": 3285.96, \"start\": 3284.52, \"text\": \"FORSBERG STRUGGLES WITH UNDERSTEER\", \"why\": \"lokale redactie\"}",
+  "made": "2026-11-29T17:47:57.167908+00:00"
  },
  {
   "start": 3410.76,
@@ -676,7 +681,7 @@
   "why": "Strong debate and suspense",
   "caption": "Judges debate Andy Heatley's straightening.",
   "credit": "@formulad",
-  "status": "new",
+  "status": "queued",
   "by": "local",
   "score_hint": 0,
   "hook": {
@@ -685,7 +690,12 @@
    "text": "IS ANDY STRAIGHTENING?",
    "why": "lokale redactie"
   },
-  "wait_name": "v2-ytfoarlpj6qji-24-34108-34894.mp4"
+  "wait_name": "v2-ytfoarlpj6qji-24-34108-34894.mp4",
+  "clip": "docs/media/pod-ytfoarlpj6qji-24/clip.mp4",
+  "mode": "video",
+  "layout": 4,
+  "hook_sig": "{\"end\": 3450.84, \"start\": 3447.38, \"text\": \"IS ANDY STRAIGHTENING?\", \"why\": \"lokale redactie\"}",
+  "made": "2026-11-29T17:50:26.215171+00:00"
  },
  {
   "start": 3494.12,
