@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:16:18.949203+00:00",
+ "updated": "2026-11-29T06:31:41.996723+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -713,7 +713,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "bekende rijder"
     ],
@@ -902,7 +902,7 @@
     }
    ],
    "scout": {
-    "score": 71,
+    "score": 70,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -930,7 +930,7 @@
     }
    ],
    "scout": {
-    "score": 59,
+    "score": 58,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1118,7 +1118,7 @@
     }
    ],
    "scout": {
-    "score": 38,
+    "score": 37,
     "why": [
      "bekende rijder"
     ],
@@ -1145,7 +1145,7 @@
     }
    ],
    "scout": {
-    "score": 38,
+    "score": 37,
     "why": [
      "bekende rijder"
     ],
@@ -1200,7 +1200,7 @@
     }
    ],
    "scout": {
-    "score": 62,
+    "score": 61,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1282,7 +1282,7 @@
     }
    ],
    "scout": {
-    "score": 16,
+    "score": 15,
     "why": [],
     "skip": false,
     "feature": false
@@ -1413,7 +1413,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -1440,7 +1440,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -2401,7 +2401,7 @@
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2478,7 +2478,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 0,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2498,8 +2498,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2525,9 +2526,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 4,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
@@ -2561,7 +2561,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {
