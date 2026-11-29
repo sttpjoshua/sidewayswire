@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:16:25.843752+00:00",
+ "updated": "2026-11-29T05:31:27.320033+00:00",
  "stories": [
   {
    "id": "79553099696bf125",
@@ -740,7 +740,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "bekende rijder"
     ],
@@ -1039,7 +1039,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -1201,7 +1201,7 @@
     }
    ],
    "scout": {
-    "score": 32,
+    "score": 31,
     "why": [
      "bekende rijder"
     ],
@@ -1361,9 +1361,9 @@
     }
    ],
    "scout": {
-    "score": 15,
+    "score": 14,
     "why": [],
-    "skip": false,
+    "skip": true,
     "feature": false
    }
   },
@@ -1467,7 +1467,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -2401,7 +2401,7 @@
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2534,7 +2534,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 12,
+   "items": 7,
    "how": "feed"
   },
   {
