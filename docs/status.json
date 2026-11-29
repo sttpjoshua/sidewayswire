@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:31:44.413083+00:00",
+ "updated": "2026-11-29T02:46:53.630742+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "music": 1,
   "posted": 3
  },
- "collected": "2026-11-29T02:31:38.077084+00:00",
+ "collected": "2026-11-29T02:46:49.398249+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,14 +21,16 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -40,8 +42,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -117,7 +120,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 0,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -151,8 +154,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -720,6 +724,74 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Didn't know how to fab. Wanted an aluminum dash anyway 😤 Step one: pressure wash the nastiest dash you've ever seen. #throwback #rx7 #fc3s #carbuild #diy",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-29T02:30:01+00:00",
+   "items": [
+    {
+     "source": "@colletedavis",
+     "title": "Didn't know how to fab. Wanted an aluminum dash anyway 😤 Step one: pressure wash the nastiest dash you've ever seen. #throwback #rx7 #fc3s #carbuild #diy",
+     "url": "https://www.instagram.com/reel/DgTs0ceBHet/",
+     "kind": "instagram",
+     "published": "2026-11-29T02:30:01+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "The other brother. 👇",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-29T02:06:45+00:00",
+   "items": [
+    {
+     "source": "@stuartfamdrifting",
+     "title": "The other brother. 👇",
+     "url": "https://www.instagram.com/reel/DgTt9PuTQa_/",
+     "kind": "instagram",
+     "published": "2026-11-29T02:06:45+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "I'm literally just a girl 🎀🏁 #girlswholovecars #pinkcar #carshop #formuladrift",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-28T23:30:01+00:00",
+   "items": [
+    {
+     "source": "@colletedavis",
+     "title": "I'm literally just a girl 🎀🏁 #girlswholovecars #pinkcar #carshop #formuladrift",
+     "url": "https://www.instagram.com/reel/DgTYyRQKZHt/",
+     "kind": "instagram",
+     "published": "2026-11-28T23:30:01+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "The 2JZ is out of the comp car and headed to Steve at divulgemotorsports for a refresh!",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-28T23:12:31+00:00",
+   "items": [
+    {
+     "source": "@braden.lons",
+     "title": "The 2JZ is out of the comp car and headed to Steve at divulgemotorsports for a refresh!",
+     "url": "https://www.instagram.com/reel/DgTZB1RvfQz/",
+     "kind": "instagram",
+     "published": "2026-11-28T23:12:31+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
     }
    ]
   },
@@ -1574,23 +1646,6 @@
    ]
   },
   {
-   "title": "The secrets behind the Meihan wall flick.",
-   "series": "",
-   "buzz": 1,
-   "published": "2026-11-25T01:00:06+00:00",
-   "items": [
-    {
-     "source": "@sileightymania",
-     "title": "The secrets behind the Meihan wall flick.",
-     "url": "https://www.instagram.com/reel/DgJTNgZhv1B/",
-     "kind": "instagram",
-     "published": "2026-11-25T01:00:06+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
    "title": "Red Bull Car Park Drift",
    "series": "FD + DM",
    "buzz": 1,
@@ -1619,23 +1674,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0NaNmFXZHNvNGxDWHRSTE9YcmRMWmVWeUdYcFBzX1lWNy1tWE5xMjZ3VVp6OXJRaFMzWlotNnU2MmRFX1NzbjlxZUppQ3hfQ0RiWGNKUklwaVNHMDBleVRQV0cwTkx3LXpyNDJEd3VCUS0wRXNabGZYUVA2QXltTERCVWlXT2Ro?oc=5",
      "kind": "article",
      "published": "2026-11-23T22:51:07+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Hill School product Matt Field finishing strong at Ursinus",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-22T02:15:00+00:00",
-   "items": [
-    {
-     "source": "Google News · City of Basketball Love",
-     "title": "Hill School product Matt Field finishing strong at Ursinus",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVWs3aldrSVc2eXhKVTlFZzdBLWF6UGVLaXJjZTItNkY3aVdMampPdWZwX1E5YTRTajR2bVY2ZlZjcXdkV3QyVUgzaVhFQlFLN1JHbUhaeEJsTUpYOXJ0cVJoSkN4WVV1eTdHMFJpbk5Yc0tBdUpKYUdZS3JkREwwTXg0alVhOXVEcEE?oc=5",
-     "kind": "article",
-     "published": "2026-11-22T02:15:00+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -1687,23 +1725,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0FKQnZIVEI4dW5LNkpPaXNSRHlTMzZDbDFHOGJWdjdVdHRUQ0o3NElxRXJLR1lrby03dGxrdWJaZ196eUZIdHlqTW9zWWx6UnQtSnd0MkRaRmJRT1k0SGFzUnlKbjVVUV9ldFV4RzVELS1uV1RiMV8zS05VYzJZbnhQc3l4WmlRSlY5SDQzcWt3ZUg4Z0dfcTVIa1QzbFdCemJ6ekhoWkZvVTRxb1dVclYwUFJaV3JxZ3Rr?oc=5",
      "kind": "article",
      "published": "2026-11-18T17:30:00+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Four things we want to see from Celtics during four-game road trip",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-18T08:00:00+00:00",
-   "items": [
-    {
-     "source": "Google News · NBC Boston",
-     "title": "Four things we want to see from Celtics during four-game road trip",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb04xVHlBeFU3TUduWXNCM29lSEZzbFBBRWhuVmtIaWtPTGpaYk1pZFlFSmlQbHJPVnAzblV4UXoxTVJMNG1ILXdMSE1mQVRTaFl4anl6eDVQbzZLd3VVd0hVaDZPMWt4OUlRdmVLRFJDek1EYy1abW0xZXU1TDBHejdMdXVBUzlGQ0QyWDBsc211SnRhVVVyZdIBoAFBVV95cUxNQ3AzOXdFeGxKZXdMQ0xVSTVmb2hIVk8zaG54bXp4alhWNnREdWV6cmRQa3ZPcVNPTS1zbnpPaDVxM2tlazUwa0hfN00yU3BTMlRGRHJNajZFYUpBdUVET3d6cV8zQjRCbWhHMnNhNEFiLTNjQVpTU2hmczF6UHIya0t5MUQwam12dFNIMi1COTQ5NkpqOXpzV2p2T05rZmJY?oc=5",
-     "kind": "article",
-     "published": "2026-11-18T08:00:00+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -1774,23 +1795,6 @@
      "published": "2026-11-14T06:28:14+00:00",
      "media_url": null,
      "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "New podcast episode is live on YT, Spotify, etc! Check the link in our bio!",
-   "series": "",
-   "buzz": 1,
-   "published": "2026-11-12T01:45:57+00:00",
-   "items": [
-    {
-     "source": "@sileightymania",
-     "title": "New podcast episode is live on YT, Spotify, etc! Check the link in our bio!",
-     "url": "https://www.instagram.com/p/Dfn6F5BOcQq/",
-     "kind": "instagram",
-     "published": "2026-11-12T01:45:57+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/902591868_18121032698469139_7876135278344732215_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZIgy6tr1QYsQ7kNvwGr1Fit&_nc_oc=AdomOkti-fVSOuH8oSoGCI3QpdGbEp3hZDWaFvTPPCrNt0h7UIlmcua54VTzMAkal8U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=hqyzLoR4LPHookuZ9oSuHw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQh46OZECy5g3SvFQxUuDMDcgI6alMR6vJ1fWOG7u92rw&oe=6B0E4E0B",
-     "media_type": "IMAGE"
     }
    ]
   },
