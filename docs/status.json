@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:31:35.645291+00:00",
+ "updated": "2026-11-29T21:46:38.320684+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-29T21:31:30.834413+00:00",
+ "collected": "2026-11-29T21:46:31.736427+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -147,14 +147,16 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -208,14 +210,16 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -746,6 +750,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Puncher on stage one ruined the chances of a good result but still very happy with the day, times were strong after that so I’m happy about that, mats_performance I love this machine. Big thanks to ah",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-11-29T20:46:57+00:00",
+   "items": [
+    {
+     "source": "@conorshanahan79",
+     "title": "Puncher on stage one ruined the chances of a good result but still very happy with the day, times were strong after that so I’m happy about that, mats_performance I love this machine. Big thanks to ah",
+     "url": "https://www.instagram.com/reel/DgVt_H_te6v/",
+     "kind": "instagram",
+     "published": "2026-11-29T20:46:57+00:00",
+     "media_url": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQNf8T4ll1B027mRPuMt8B-oy3wF2Lzy3Sb6ARxtP3U82zDotSQVNxS_dgWvaGwbrv5wOeKqaw7KO8c7v2BBR4yqzjxIB9Epv46NIa0.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=rYETj005w5YQ7kNvwGvABdy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTAyMC5kYXNoX2Jhc2VsaW5lXzFfdjEiLCJ4cHZfYXNzZXRfaWQiOjk3ODEzMjY2MTcyOTc3MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=690acf1a0da3aa09&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zRkMwNjE4OTFEQzk0NTgwOUI3Rjc4NDIwRDcxQUYwNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc3MzdCNUU1MTYwRTRDMDJBQjM1QUMyQjFCM0ZDQUFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU58Od6Oa8AxUCKAJDMywXQCQzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=7_wNEMNHpoo3ygHEeolWXQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQX_woz_bzV9phliC31frmh1VCs6w2YAtVsrHmJ3U8QVHg&oe=6B0E8C97",
+     "media_type": "VIDEO"
     }
    ]
   },
@@ -1647,23 +1668,6 @@
      "published": "2026-11-26T23:08:57+00:00",
      "media_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/929675465_18660799717027773_3317979932431275006_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pxxmcIZ2EzUQ7kNvwGOCfho&_nc_oc=Adr1ubyShkEpngmowvRftyMYeKLF6-LiXKJhP4TA9ZU7yBBugF05IPI41N_MctW9FR8&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4h75flCQz3TFPBRVm7pIBg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXOJo8IpXREGxZA11G2LjvfGQXnmX0z0ty_PEzN7Un2og&oe=6B0E8483",
      "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "'Building community': Afterlife born to provide music scene with new venue",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-26T23:02:46+00:00",
-   "items": [
-    {
-     "source": "Google News · Newcastle Herald",
-     "title": "'Building community': Afterlife born to provide music scene with new venue",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlE5UEpXWGtUWkoyZDRpZDIxQTdrX0drWmk4dGtRUTFjaXVTWThIbDVhM0dZTEdwbkpmR2xtdXZHTExzSklIdi1PMUN5QU9KVjVZOUM5YlFYb0FZVG5BMVhnQVVzbVhvSnkyOUl3US1zYkhfNjVhRUVQZjhtUmJaVFJfamtyZjlVMDFxR2J2MXJwTjhScjUzekJ0YnhGdk45OTNfZHN3UVpSd3J1dGJr?oc=5",
-     "kind": "article",
-     "published": "2026-11-26T23:02:46+00:00",
-     "media_url": null,
-     "media_type": null
     }
    ]
   },
