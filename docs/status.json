@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:31:33.058716+00:00",
+ "updated": "2026-11-29T22:46:24.759234+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-29T22:31:27.942753+00:00",
+ "collected": "2026-11-29T22:46:19.890079+00:00",
  "instagram": true,
  "sources": [
   {
@@ -153,8 +153,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -181,7 +182,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -746,6 +747,23 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2FPdmJ5QXF0aXFmekNNT2VDRE5ER0pNWm5sOEpsbGxHeDN1Q0ZaV3hNNWFGTG1HU2ptaGw1VlhfeXNlY0hBY2ZuYTFsUW42Qk1pbjVhbTlscXRWLW5oWjlsMzgzQk82ZFhEbmlJQXkxdGlQSnJkMHVFbWw0QUlQLW82ajE2bHNfSFdF?oc=5",
      "kind": "article",
      "published": "2026-11-16T08:00:00+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "D1ライツ Rd11 茂原大会 出展ブース情報",
+   "series": "D1GP",
+   "buzz": 1,
+   "published": "2026-11-29T22:37:14+00:00",
+   "items": [
+    {
+     "source": "D1 Grand Prix (D1GP)",
+     "title": "D1ライツ Rd11 茂原大会 出展ブース情報",
+     "url": "https://d1gp.co.jp/27567/",
+     "kind": "article",
+     "published": "2026-11-29T22:37:14+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -1649,23 +1667,6 @@
      "published": "2026-11-26T23:30:01+00:00",
      "media_url": null,
      "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "Thankful. Thankful for everyone who has stepped foot in our lives. For the good or the bad, there was leasons learned and reasons for everything. ",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-26T23:08:57+00:00",
-   "items": [
-    {
-     "source": "@cbuchanan272",
-     "title": "Thankful. Thankful for everyone who has stepped foot in our lives. For the good or the bad, there was leasons learned and reasons for everything. ",
-     "url": "https://www.instagram.com/p/DgOQDZEEdA0/",
-     "kind": "instagram",
-     "published": "2026-11-26T23:08:57+00:00",
-     "media_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/929675465_18660799717027773_3317979932431275006_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pxxmcIZ2EzUQ7kNvwGOCfho&_nc_oc=Adr1ubyShkEpngmowvRftyMYeKLF6-LiXKJhP4TA9ZU7yBBugF05IPI41N_MctW9FR8&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4h75flCQz3TFPBRVm7pIBg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXOJo8IpXREGxZA11G2LjvfGQXnmX0z0ty_PEzN7Un2og&oe=6B0E8483",
-     "media_type": "CAROUSEL_ALBUM"
     }
    ]
   },
