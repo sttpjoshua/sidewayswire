@@ -35,7 +35,7 @@ REPO = "sttpjoshua/sidewayswire"
 API = f"https://api.github.com/repos/{REPO}"
 TAG = "video-sources"
 FULL_AT = 1000          # GitHub's limit of files per release
-VERSION = "21"
+VERSION = "22"
 HOME = Path.home()
 STATE = HOME / "Library" / "Application Support" / "SidewaysWire" / "state.json"
 CACHE = HOME / "Library" / "Caches" / "SidewaysWire"
@@ -673,7 +673,8 @@ def main():
         info["video"] = known.get("id") if known else ep.get("youtube")
         if not todo:
             continue
-        if full:
+        if full or len(have) >= FULL_AT:
+            full = True
             info["state"] = "wacht: video-sources is vol (1000 bestanden)"
             continue
         info["state"] = "zoekt de video"
@@ -687,6 +688,9 @@ def main():
         ep = dict(ep, youtube=yid)
         theirs, ours, sound = None, None, None
         for i, m, name in todo:
+            if full:                                   # filled up during this round: stop, let the editors work
+                info["state"] = "wacht: video-sources is vol (1000 bestanden)"
+                break
             if time.time() - state["failed"].get(name, 0) < 3600:
                 info["state"] = "wacht na een fout"
                 continue                               # failed recently, try again later
@@ -750,10 +754,16 @@ def main():
                     up = rel["upload_url"].split("{")[0] + "?name=" + name
                     gh("", "POST", url=up, data=f.read_bytes(), ctype="video/mp4")
                 uploaded.append(name)
+                have.add(name)
+                full = len(have) >= FULL_AT
                 info["have"] += 1
                 state["failed"].pop(name, None)
                 log("geupload", name)
             except Exception as ex:
+                if "422" in str(ex):                   # GitHub refuses: the release is full (hoofdredacteur, 30 nov)
+                    full = True
+                    errors.append("video-sources is vol (1000 bestanden): geen downloads, eerst ruimte maken")
+                    continue
                 state["failed"][name] = time.time()
                 errors.append(f"{name}: {ex}")
                 info["error"] = str(ex)[:160]
