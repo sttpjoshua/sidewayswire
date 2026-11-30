@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:31:43.300459+00:00",
+ "updated": "2026-11-30T17:46:40.818680+00:00",
  "stories": [
   {
    "id": "76335fb8a31e87ba",
@@ -742,6 +742,31 @@
    }
   },
   {
+   "id": "75a57e4027584913",
+   "title": "Three Celtics concerns amid a maddening stretch of losses",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-11-30T17:46:25.946851+00:00",
+   "published": "2026-11-30T16:01:48+00:00",
+   "items": [
+    {
+     "source": "Google News · NBC Sports Boston",
+     "title": "Three Celtics concerns amid a maddening stretch of losses",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFBYcVpVYXM1QUZxTS1CV1J5ZXJTd3lrd0h6a3FUTGdFRlRCQ05VRkVqQ3Rqb0UtRXFXMjcxSU9YXy0zbjFNcnBPcWd3bnotbU9jay1LQWFIcEZXRVczN2NaY1Q3LXFjN2VXVWRaX3BfSEtUWGpOc1hlTWd3d3k3eDFCbnJYMXNzNjhMUTdOLXRKay10bnFyckthbnpSbzNuSnUtNWpjTzNLRGhTQW5FQ1Z4ODM2d9IBtgFBVV95cUxOcFBYcVpVYXM1QUZxTS1CV1J5ZXJTd3lrd0h6a3FUTGdFRlRCQ05VRkVqQ3Rqb0UtRXFXMjcxSU9YXy0zbjFNcnBPcWd3bnotbU9jay1LQWFIcEZXRVczN2NaY1Q3LXFjN2VXVWRaX3BfSEtUWGpOc1hlTWd3d3k3eDFCbnJYMXNzNjhMUTdOLXRKay10bnFyckthbnpSbzNuSnUtNWpjTzNLRGhTQW5FQ1Z4ODM2dw?oc=5",
+     "kind": "article",
+     "published": "2026-11-30T16:01:48+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ],
+   "scout": {
+    "score": 30,
+    "why": [],
+    "skip": false,
+    "feature": false
+   }
+  },
+  {
    "id": "5e92084b185c6802",
    "title": "#TeamToyota One of my favorite events of 2026 that was actually the #Celica Projects first event ever. The fat.icerace with mobil1 💪🏼",
    "series": "FD",
@@ -814,7 +839,7 @@
     }
    ],
    "scout": {
-    "score": 57,
+    "score": 56,
     "why": [
      "kalender",
      "bekende rijder"
@@ -869,7 +894,7 @@
     }
    ],
    "scout": {
-    "score": 37,
+    "score": 36,
     "why": [
      "bekende rijder"
     ],
@@ -2171,33 +2196,6 @@
    }
   },
   {
-   "id": "3d22e9df60d708db",
-   "title": "The C10 build officially starts. What mods would you do next? #c10 #chevyc10 #squarebody #trucks #formuladrift",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-11-27T21:01:48.419062+00:00",
-   "published": "2026-11-27T17:11:05+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "The C10 build officially starts. What mods would you do next? #c10 #chevyc10 #squarebody #trucks #formuladrift",
-     "url": "https://www.instagram.com/reel/DgQLpfKOe5H/",
-     "kind": "instagram",
-     "published": "2026-11-27T17:11:05+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ],
-   "scout": {
-    "score": 25,
-    "why": [
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "c044d8ef3db0f168",
    "title": "Why Lisbon Belongs on Every Art Lover’s Fall Travel List",
    "series": "FD + DM",
@@ -2426,14 +2424,15 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 9,
+   "items": 8,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -2522,8 +2521,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2542,32 +2542,37 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2607,8 +2612,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   }
  ],
  "instagram": true
