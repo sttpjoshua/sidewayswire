@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:00:23.556144+00:00",
+ "updated": "2026-11-30T00:01:59.490216+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-30T00:00:23.252890+00:00",
+ "collected": "2026-11-30T00:01:54.320921+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,9 +21,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -35,9 +34,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 9,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -140,9 +138,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
@@ -176,15 +173,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 8,
+   "items": 11,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
@@ -210,9 +206,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
   },
   {
    "source": "Google News",
@@ -7084,6 +7079,85 @@
    }
   },
   {
+   "id": "pod-3fa7ee22a33c-22",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": "2026-12-25T20:30:00+00:00",
+   "posted_at": null,
+   "caption": "Interclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#FormulaDrift #Interclip #MattField #Drifting #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-3fa7ee22a33c-22__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "Christian Cotrone",
+    "start": 4933.07
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T14:30:57.881286+00:00",
+   "built": "2026-11-17T18:09:52.782120+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-3fa7ee22a33c-22__clip.mp4",
+   "tags": [
+    "@christiancotrone",
+    "@mattfield777",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {
+    "tiktok": "2026-12-25T20:30:00+00:00"
+   },
+   "score": 51,
+   "captions": {
+    "instagram": "Christian Cotrone | The Outerzone\n\nInterclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #mattfield #formuladrift #sidewayswire",
+    "facebook": "Christian Cotrone | The Outerzone\n\nInterclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #sidewayswire",
+    "tiktok": "Christian Cotrone | The Outerzone: Interclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @christiancotrone @mattfield777 @formulad @jako13\n#drift #christiancotrone #mattfield #sidewayswire",
+    "youtube_title": "Christian Cotrone | The Outerzone",
+    "youtube": "Interclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #christiancotrone #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "christiancotrone",
+    "mattfield777"
+   ],
+   "people": [
+    "Christian Cotrone",
+    "Matt Field"
+   ],
+   "moment_kind": "fact",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 29.3,
+   "thumb": "media/thumbs/pod-3fa7ee22a33c-22.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-3fa7ee22a33c-22.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-3fa7ee22a33c-22__short.mp4",
+   "title": "COTRONE EPISODE COMING",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
    "id": "pod-ytvrote7tycsg-39",
    "kind": "stream_clip",
    "status": "ready",
@@ -7468,88 +7542,6 @@
    }
   },
   {
-   "id": "pod-c82113ef8385-0",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-23T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "Matt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\n#FormulaDRIFT #FDLV #MattField #LasVegas #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-c82113ef8385-0__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "namen nakijken",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "Vegas Pro Podium",
-    "start": 49.18
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-17T15:53:16.815357+00:00",
-   "built": "2026-11-17T18:09:52.850039+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-c82113ef8385-0__clip.mp4",
-   "tags": [
-    "@mattfield777",
-    "@ryantuerck",
-    "@kengushi",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "single",
-   "plan": {
-    "youtube": "2026-12-23T19:00:00+00:00"
-   },
-   "score": 51,
-   "captions": {
-    "instagram": "Matt Field | The Outerzone\n\nMatt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\n#drift #mattfield #ryantuerck #formuladrift #sidewayswire",
-    "facebook": "Matt Field | The Outerzone\n\nMatt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\n#drift #mattfield #sidewayswire",
-    "tiktok": "Matt Field | The Outerzone: Matt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @mattfield777 @ryantuerck @kengushi @formulad @jako13\n#drift #mattfield #ryantuerck #sidewayswire",
-    "youtube_title": "Matt Field | The Outerzone",
-    "youtube": "Matt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #mattfield #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "mattfield777",
-    "ryantuerck",
-    "kengushi"
-   ],
-   "people": [
-    "Matt Field",
-    "Ryan Tuerck",
-    "Ken Gushi"
-   ],
-   "moment_kind": "fact",
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": 25,
-   "thumb": "media/thumbs/pod-c82113ef8385-0.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-c82113ef8385-0.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-c82113ef8385-0__short.mp4",
-   "title": "MATT FIELD ON HIS VEGAS LAYOUT",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
    "id": "pod-ytrbtps1zxw4i-48",
    "kind": "stream_clip",
    "status": "ready",
@@ -7743,7 +7735,8 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-25T11:30:00+00:00",
-    "tiktok": "2026-12-22T20:30:00+00:00"
+    "tiktok": "2026-12-22T20:30:00+00:00",
+    "youtube": "2026-12-25T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -7935,14 +7928,14 @@
    }
   },
   {
-   "id": "pod-3fa7ee22a33c-22",
+   "id": "pod-3fa7ee22a33c-23",
    "kind": "podcast_clip",
    "status": "ready",
-   "post_at": "2026-12-21T19:00:00+00:00",
+   "post_at": "2026-12-21T20:30:00+00:00",
    "posted_at": null,
-   "caption": "Interclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#FormulaDrift #Interclip #MattField #Drifting #sidewayswire",
+   "caption": "Interclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#FormulaDrift #MattField #Spotter #Drifting #sidewayswire",
    "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-3fa7ee22a33c-22__clip.mp4"
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-23__clip.mp4"
    ],
    "problems": [],
    "results": null,
@@ -7952,7 +7945,7 @@
    "source": {
     "podcast": "The Outerzone",
     "episode": "Christian Cotrone",
-    "start": 4933.07
+    "start": 5078.79
    },
    "platforms": [
     "instagram",
@@ -7960,10 +7953,10 @@
     "tiktok",
     "youtube"
    ],
-   "created": "2026-11-17T14:30:57.881286+00:00",
-   "built": "2026-11-17T18:09:52.782120+00:00",
+   "created": "2026-11-17T14:32:02.488297+00:00",
+   "built": "2026-11-25T08:57:23.036226+00:00",
    "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-3fa7ee22a33c-22__clip.mp4",
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-23__clip.mp4",
    "tags": [
     "@christiancotrone",
     "@mattfield777",
@@ -7974,16 +7967,15 @@
    "caption_by": null,
    "format": "single",
    "plan": {
-    "tiktok": "2026-12-25T20:30:00+00:00",
-    "youtube": "2026-12-21T19:00:00+00:00"
+    "tiktok": "2026-12-21T20:30:00+00:00"
    },
-   "score": 51,
+   "score": 54,
    "captions": {
-    "instagram": "Christian Cotrone | The Outerzone\n\nInterclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #mattfield #formuladrift #sidewayswire",
-    "facebook": "Christian Cotrone | The Outerzone\n\nInterclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #sidewayswire",
-    "tiktok": "Christian Cotrone | The Outerzone: Interclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @christiancotrone @mattfield777 @formulad @jako13\n#drift #christiancotrone #mattfield #sidewayswire",
+    "instagram": "Christian Cotrone | The Outerzone\n\nInterclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #mattfield #formuladrift #sidewayswire",
+    "facebook": "Christian Cotrone | The Outerzone\n\nInterclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #sidewayswire",
+    "tiktok": "Christian Cotrone | The Outerzone: Interclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @christiancotrone @mattfield777 @formulad @jako13\n#drift #christiancotrone #mattfield #sidewayswire",
     "youtube_title": "Christian Cotrone | The Outerzone",
-    "youtube": "Interclip is cutting one big episode on Christian Cotrone's rounds two to four, and Matt Field's podium round is up next.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #christiancotrone #sidewayswire"
+    "youtube": "Interclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #christiancotrone #sidewayswire"
    },
    "ig": null,
    "collaborators": [
@@ -7994,20 +7986,98 @@
     "Christian Cotrone",
     "Matt Field"
    ],
-   "moment_kind": "fact",
+   "moment_kind": "moment",
    "pinned_at": null,
    "short_none": null,
    "short_len": 29.3,
-   "thumb": "media/thumbs/pod-3fa7ee22a33c-22.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-3fa7ee22a33c-22.mp4",
+   "thumb": "media/thumbs/pod-3fa7ee22a33c-23.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-3fa7ee22a33c-23.mp4",
    "hook": null,
    "evergreen": null,
    "tiktok_done": null,
    "poll": null,
    "tiktok_draft": null,
    "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-3fa7ee22a33c-22__short.mp4",
-   "title": "COTRONE EPISODE COMING",
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-23__short.mp4",
+   "title": "INSIDE MATT FIELD'S COMMS",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-5687ca1c5a65-8",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": "2026-12-21T16:30:00+00:00",
+   "posted_at": null,
+   "caption": "Jack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\n#FormulaDRIFT #JackShanahan #LongBeach #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-8__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "namen nakijken",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "LB2 Pro Podium",
+    "start": 767.1
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T14:56:22.631414+00:00",
+   "built": "2026-11-17T18:09:52.837840+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-8__clip.mp4",
+   "tags": [
+    "@jackshanahan59",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {
+    "facebook": "2026-12-21T16:30:00+00:00",
+    "tiktok": "2026-12-27T20:30:00+00:00",
+    "youtube": "2026-12-21T19:00:00+00:00"
+   },
+   "score": 54,
+   "captions": {
+    "instagram": "Jack Shanahan | The Outerzone\n\nJack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\n#drift #jackshanahan #formuladrift #longbeach #sidewayswire",
+    "facebook": "Jack Shanahan | The Outerzone\n\nJack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\n#drift #jackshanahan #sidewayswire",
+    "tiktok": "Jack Shanahan | The Outerzone: Jack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @jackshanahan59 @formulad @jako13\n#drift #jackshanahan #formuladrift #sidewayswire",
+    "youtube_title": "Jack Shanahan | The Outerzone",
+    "youtube": "Jack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jackshanahan #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "jackshanahan59"
+   ],
+   "people": [
+    "Jack Shanahan"
+   ],
+   "moment_kind": "moment",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 11.8,
+   "thumb": "media/thumbs/pod-5687ca1c5a65-8.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-8.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-8__short.mp4",
+   "title": "JACK: TOO HARD IN THE FINAL?",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -8206,7 +8276,8 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-28T16:30:00+00:00",
-    "tiktok": "2026-12-20T20:30:00+00:00"
+    "tiktok": "2026-12-20T20:30:00+00:00",
+    "youtube": "2026-12-28T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -8285,7 +8356,8 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-27T11:30:00+00:00",
-    "tiktok": "2026-12-20T16:30:00+00:00"
+    "tiktok": "2026-12-20T16:30:00+00:00",
+    "youtube": "2026-12-27T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -8362,7 +8434,8 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-24T16:30:00+00:00",
-    "tiktok": "2026-12-20T11:30:00+00:00"
+    "tiktok": "2026-12-20T11:30:00+00:00",
+    "youtube": "2026-12-24T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -8395,86 +8468,6 @@
    "series": null,
    "short": null,
    "title": "FIELD VS LITTERAL",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-3fa7ee22a33c-23",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-19T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "Interclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#FormulaDrift #MattField #Spotter #Drifting #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-23__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "Christian Cotrone",
-    "start": 5078.79
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-17T14:32:02.488297+00:00",
-   "built": "2026-11-25T08:57:23.036226+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-23__clip.mp4",
-   "tags": [
-    "@christiancotrone",
-    "@mattfield777",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "single",
-   "plan": {
-    "tiktok": "2026-12-21T20:30:00+00:00",
-    "youtube": "2026-12-19T19:00:00+00:00"
-   },
-   "score": 54,
-   "captions": {
-    "instagram": "Christian Cotrone | The Outerzone\n\nInterclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #mattfield #formuladrift #sidewayswire",
-    "facebook": "Christian Cotrone | The Outerzone\n\nInterclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #sidewayswire",
-    "tiktok": "Christian Cotrone | The Outerzone: Interclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @christiancotrone @mattfield777 @formulad @jako13\n#drift #christiancotrone #mattfield #sidewayswire",
-    "youtube_title": "Christian Cotrone | The Outerzone",
-    "youtube": "Interclip records Matt Field's team comms, and Christian Cotrone says the spotter can be brutal. It works for them.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #christiancotrone #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "christiancotrone",
-    "mattfield777"
-   ],
-   "people": [
-    "Christian Cotrone",
-    "Matt Field"
-   ],
-   "moment_kind": "moment",
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": 29.3,
-   "thumb": "media/thumbs/pod-3fa7ee22a33c-23.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-3fa7ee22a33c-23.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-23__short.mp4",
-   "title": "INSIDE MATT FIELD'S COMMS",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -8521,7 +8514,8 @@
    "caption_by": null,
    "format": "single",
    "plan": {
-    "facebook": "2026-12-19T16:30:00+00:00"
+    "facebook": "2026-12-19T16:30:00+00:00",
+    "youtube": "2026-12-19T19:00:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -8597,8 +8591,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-19T16:30:00+00:00",
-    "youtube": "2026-12-28T19:00:00+00:00"
+    "tiktok": "2026-12-19T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -8674,8 +8667,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-19T11:30:00+00:00",
-    "youtube": "2026-12-27T12:00:00+00:00"
+    "tiktok": "2026-12-19T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -8754,7 +8746,8 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-22T16:30:00+00:00",
-    "tiktok": "2026-12-18T20:30:00+00:00"
+    "tiktok": "2026-12-18T20:30:00+00:00",
+    "youtube": "2026-12-22T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -8912,7 +8905,7 @@
    "plan": {
     "facebook": "2026-12-23T11:30:00+00:00",
     "tiktok": "2026-12-18T11:30:00+00:00",
-    "youtube": "2026-12-26T19:00:00+00:00"
+    "youtube": "2026-12-23T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9069,7 +9062,8 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "facebook": "2026-12-17T16:30:00+00:00"
+    "facebook": "2026-12-17T16:30:00+00:00",
+    "youtube": "2026-12-17T19:00:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -9146,7 +9140,8 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-20T11:30:00+00:00",
-    "tiktok": "2026-12-17T16:30:00+00:00"
+    "tiktok": "2026-12-17T16:30:00+00:00",
+    "youtube": "2026-12-20T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9222,8 +9217,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-17T11:30:00+00:00",
-    "youtube": "2026-12-23T12:00:00+00:00"
+    "tiktok": "2026-12-17T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9379,7 +9373,7 @@
    "plan": {
     "facebook": "2026-12-20T16:30:00+00:00",
     "tiktok": "2026-12-16T16:30:00+00:00",
-    "youtube": "2026-12-24T19:00:00+00:00"
+    "youtube": "2026-12-20T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9457,7 +9451,7 @@
    "plan": {
     "facebook": "2026-12-26T16:30:00+00:00",
     "tiktok": "2026-12-16T11:30:00+00:00",
-    "youtube": "2026-12-22T12:00:00+00:00"
+    "youtube": "2026-12-26T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9535,7 +9529,8 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "facebook": "2026-12-15T16:30:00+00:00"
+    "facebook": "2026-12-15T16:30:00+00:00",
+    "youtube": "2026-12-15T19:00:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -9611,7 +9606,7 @@
    "plan": {
     "facebook": "2026-12-21T11:30:00+00:00",
     "tiktok": "2026-12-15T16:30:00+00:00",
-    "youtube": "2026-12-18T12:00:00+00:00"
+    "youtube": "2026-12-21T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9687,8 +9682,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-14T20:30:00+00:00",
-    "youtube": "2026-12-24T12:00:00+00:00"
+    "tiktok": "2026-12-14T20:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9766,7 +9760,7 @@
    "plan": {
     "facebook": "2026-12-19T11:30:00+00:00",
     "tiktok": "2026-12-14T16:30:00+00:00",
-    "youtube": "2026-12-25T12:00:00+00:00"
+    "youtube": "2026-12-19T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9842,8 +9836,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-14T11:30:00+00:00",
-    "youtube": "2026-12-17T12:00:00+00:00"
+    "tiktok": "2026-12-14T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -9922,8 +9915,7 @@
    "caption_by": null,
    "format": "single",
    "plan": {
-    "tiktok": "2026-12-13T20:30:00+00:00",
-    "youtube": "2026-12-17T19:00:00+00:00"
+    "tiktok": "2026-12-13T20:30:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -10003,7 +9995,7 @@
    "plan": {
     "facebook": "2026-12-13T16:30:00+00:00",
     "tiktok": "2026-12-23T20:30:00+00:00",
-    "youtube": "2026-12-27T19:00:00+00:00"
+    "youtube": "2026-12-13T19:00:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -10079,7 +10071,7 @@
    "plan": {
     "facebook": "2026-12-14T11:30:00+00:00",
     "tiktok": "2026-12-13T16:30:00+00:00",
-    "youtube": "2026-12-16T12:00:00+00:00"
+    "youtube": "2026-12-14T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -10112,6 +10104,86 @@
    "series": null,
    "short": null,
    "title": "DEANE VS MASUYAMA, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-yt8bwn2g2ssy-41",
+   "kind": "stream_clip",
+   "status": "ready",
+   "post_at": "2026-12-13T11:30:00+00:00",
+   "posted_at": null,
+   "caption": "Matt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@mattfield777 @stuke.racing @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-yt8bwn2g2ssy-41__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
+    "start": 8775.5
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-18T23:07:14.273798+00:00",
+   "built": "2026-11-26T19:31:37.328168+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-yt8bwn2g2ssy-41__clip.mp4",
+   "tags": [
+    "@mattfield777",
+    "@stuke.racing",
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "split",
+   "plan": {
+    "facebook": "2026-12-13T11:30:00+00:00",
+    "tiktok": "2026-12-15T11:30:00+00:00",
+    "youtube": "2026-12-13T12:00:00+00:00"
+   },
+   "score": 87,
+   "captions": {
+    "instagram": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026\n\nMatt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @stuke.racing @formulad\n\n#formuladrift #formulad #mattfield #danielstuckey #sidewayswire",
+    "facebook": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026\n\nMatt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @stuke.racing @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026: Matt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\nSend this to the friend who still thinks they had it 👀\n🎥 Footage: Formula DRIFT Las Vegas 2026 @mattfield777 @stuke.racing @formulad\n#formuladrift #formulad #mattfield #sidewayswire",
+    "youtube_title": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026",
+    "youtube": "Matt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @stuke.racing @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "mattfield777",
+    "stuke.racing"
+   ],
+   "people": [
+    "Matt Field",
+    "Daniel Stuckey"
+   ],
+   "moment_kind": "battle",
+   "pinned_at": null,
+   "short_none": "split",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-41.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-41.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "FIELD VS STUCKEY, SIDE BY SIDE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -10237,7 +10309,7 @@
    "plan": {
     "facebook": "2026-12-18T16:30:00+00:00",
     "tiktok": "2026-12-12T16:30:00+00:00",
-    "youtube": "2026-12-22T19:00:00+00:00"
+    "youtube": "2026-12-18T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -10270,84 +10342,6 @@
    "series": null,
    "short": null,
    "title": "BERTANS VS PRZYGONSKI SPLIT",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-5687ca1c5a65-8",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-11T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "Jack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\n#FormulaDRIFT #JackShanahan #LongBeach #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-8__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "namen nakijken",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "LB2 Pro Podium",
-    "start": 767.1
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-17T14:56:22.631414+00:00",
-   "built": "2026-11-17T18:09:52.837840+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-8__clip.mp4",
-   "tags": [
-    "@jackshanahan59",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "single",
-   "plan": {
-    "facebook": "2026-12-21T16:30:00+00:00",
-    "tiktok": "2026-12-27T20:30:00+00:00",
-    "youtube": "2026-12-11T19:00:00+00:00"
-   },
-   "score": 54,
-   "captions": {
-    "instagram": "Jack Shanahan | The Outerzone\n\nJack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\n#drift #jackshanahan #formuladrift #longbeach #sidewayswire",
-    "facebook": "Jack Shanahan | The Outerzone\n\nJack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\n#drift #jackshanahan #sidewayswire",
-    "tiktok": "Jack Shanahan | The Outerzone: Jack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @jackshanahan59 @formulad @jako13\n#drift #jackshanahan #formuladrift #sidewayswire",
-    "youtube_title": "Jack Shanahan | The Outerzone",
-    "youtube": "Jack Shanahan on budgets, unfinished business and pushing too hard in the Long Beach final.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jackshanahan59 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jackshanahan #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "jackshanahan59"
-   ],
-   "people": [
-    "Jack Shanahan"
-   ],
-   "moment_kind": "moment",
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": 11.8,
-   "thumb": "media/thumbs/pod-5687ca1c5a65-8.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-8.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-8__short.mp4",
-   "title": "JACK: TOO HARD IN THE FINAL?",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -10395,7 +10389,7 @@
    "plan": {
     "facebook": "2026-12-11T16:30:00+00:00",
     "tiktok": "2026-12-19T20:30:00+00:00",
-    "youtube": "2026-12-25T19:00:00+00:00"
+    "youtube": "2026-12-11T19:00:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -10469,8 +10463,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-11T16:30:00+00:00",
-    "youtube": "2026-12-21T12:00:00+00:00"
+    "tiktok": "2026-12-11T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -10510,16 +10503,14 @@
    }
   },
   {
-   "id": "pod-yt8bwn2g2ssy-41",
+   "id": "pod-yt8bwn2g2ssy-29",
    "kind": "stream_clip",
    "status": "ready",
-   "post_at": "2026-12-11T12:00:00+00:00",
+   "post_at": "2026-12-11T11:30:00+00:00",
    "posted_at": null,
-   "caption": "Matt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@mattfield777 @stuke.racing @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-yt8bwn2g2ssy-41__clip.mp4"
-   ],
-   "problems": [],
+   "caption": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
+   "media": [],
+   "problems": null,
    "results": null,
    "credit": "@formulad",
    "check": false,
@@ -10527,7 +10518,7 @@
    "source": {
     "podcast": "Formula DRIFT",
     "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
-    "start": 8775.5
+    "start": 6591
    },
    "platforms": [
     "instagram",
@@ -10535,46 +10526,47 @@
     "tiktok",
     "youtube"
    ],
-   "created": "2026-11-18T23:07:14.273798+00:00",
-   "built": "2026-11-26T19:31:37.328168+00:00",
+   "created": "2026-11-18T22:51:09.112332+00:00",
+   "built": "2026-11-20T18:28:23.446624+00:00",
    "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-yt8bwn2g2ssy-41__clip.mp4",
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-yt8bwn2g2ssy-29__clip.mp4",
    "tags": [
+    "@branden_sorensen",
     "@mattfield777",
-    "@stuke.racing",
     "@formulad"
    ],
    "missing_handles": [],
    "caption_by": null,
    "format": "split",
    "plan": {
-    "facebook": "2026-12-13T11:30:00+00:00",
-    "tiktok": "2026-12-15T11:30:00+00:00",
+    "instagram": "2026-12-28T16:30:00+00:00",
+    "facebook": "2026-12-11T11:30:00+00:00",
+    "tiktok": "2026-12-12T11:30:00+00:00",
     "youtube": "2026-12-11T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
-    "instagram": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026\n\nMatt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @stuke.racing @formulad\n\n#formuladrift #formulad #mattfield #danielstuckey #sidewayswire",
-    "facebook": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026\n\nMatt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @stuke.racing @formulad\n\n#formuladrift #formulad #sidewayswire",
-    "tiktok": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026: Matt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\nSend this to the friend who still thinks they had it 👀\n🎥 Footage: Formula DRIFT Las Vegas 2026 @mattfield777 @stuke.racing @formulad\n#formuladrift #formulad #mattfield #sidewayswire",
-    "youtube_title": "Matt Field vs Daniel Stuckey | Formula DRIFT Las Vegas 2026",
-    "youtube": "Matt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @stuke.racing @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+    "instagram": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #brandonsorensen #mattfield #sidewayswire",
+    "facebook": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026: Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Las Vegas 2026 @branden_sorensen @mattfield777 @formulad\n#formuladrift #formulad #brandonsorensen #sidewayswire",
+    "youtube_title": "Sorensen vs Field | Formula DRIFT Las Vegas 2026",
+    "youtube": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
    },
    "ig": null,
    "collaborators": [
-    "mattfield777",
-    "stuke.racing"
+    "branden_sorensen",
+    "mattfield777"
    ],
    "people": [
-    "Matt Field",
-    "Daniel Stuckey"
+    "Brandon Sorensen",
+    "Matt Field"
    ],
    "moment_kind": "battle",
    "pinned_at": null,
    "short_none": "split",
    "short_len": null,
-   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-41.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-41.mp4",
+   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-29.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-29.mp4",
    "hook": null,
    "evergreen": null,
    "tiktok_done": null,
@@ -10582,7 +10574,7 @@
    "tiktok_draft": null,
    "series": null,
    "short": null,
-   "title": "FIELD VS STUCKEY, SIDE BY SIDE",
+   "title": "SORENSEN VS FIELD, SIDE BY SIDE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -10628,7 +10620,7 @@
    "plan": {
     "facebook": "2026-12-14T16:30:00+00:00",
     "tiktok": "2026-12-10T20:30:00+00:00",
-    "youtube": "2026-12-20T12:00:00+00:00"
+    "youtube": "2026-12-14T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -10787,7 +10779,7 @@
    "plan": {
     "facebook": "2026-12-18T11:30:00+00:00",
     "tiktok": "2026-12-10T16:30:00+00:00",
-    "youtube": "2026-12-28T12:00:00+00:00"
+    "youtube": "2026-12-18T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -10820,6 +10812,88 @@
    "series": null,
    "short": null,
    "title": "CORVETTE VS CORVETTE, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-da5d8825120e-4",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": "2026-12-09T16:30:00+00:00",
+   "posted_at": null,
+   "caption": "Conor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #hiroyaminowa #drifting #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-da5d8825120e-4__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "Conor Shanahan",
+    "start": 693.9
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-16T17:57:06.794246+00:00",
+   "built": "2026-11-17T13:26:00.117901+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-da5d8825120e-4__clip.mp4",
+   "tags": [
+    "@conorshanahan79",
+    "@hiroya.minowa",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-16T16:30:00+00:00",
+    "facebook": "2026-12-09T16:30:00+00:00",
+    "tiktok": "2026-12-15T20:30:00+00:00",
+    "youtube": "2026-12-09T19:00:00+00:00"
+   },
+   "score": 55,
+   "captions": {
+    "instagram": "Conor Shanahan | The Outerzone\n\nConor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\n#drift #conorshanahan #hiroyaminowa #formulad #sidewayswire",
+    "facebook": "Conor Shanahan | The Outerzone\n\nConor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
+    "tiktok": "Conor Shanahan | The Outerzone: Conor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @hiroya.minowa @formulad @jako13\n#drift #conorshanahan #hiroyaminowa #sidewayswire",
+    "youtube_title": "Conor Shanahan | The Outerzone",
+    "youtube": "Conor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "conorshanahan79",
+    "hiroya.minowa"
+   ],
+   "people": [
+    "Conor Shanahan",
+    "Hiroya Minowa"
+   ],
+   "moment_kind": "quote",
+   "pinned_at": null,
+   "short_none": "kort genoeg",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-da5d8825120e-4.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-4.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "\"HE WAS GOING TO BE AN FD CHAMPION\"",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -10868,7 +10942,7 @@
     "instagram": "2026-12-26T16:30:00+00:00",
     "facebook": "2026-12-17T11:30:00+00:00",
     "tiktok": "2026-12-09T16:30:00+00:00",
-    "youtube": "2026-12-13T12:00:00+00:00"
+    "youtube": "2026-12-17T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -10901,85 +10975,6 @@
    "series": null,
    "short": null,
    "title": "BATTLE OF THE SUPRAS, SIDE BY SIDE",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-yt8bwn2g2ssy-29",
-   "kind": "stream_clip",
-   "status": "ready",
-   "post_at": "2026-12-09T12:00:00+00:00",
-   "posted_at": null,
-   "caption": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
-   "media": [],
-   "problems": null,
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "Formula DRIFT",
-    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
-    "start": 6591
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-18T22:51:09.112332+00:00",
-   "built": "2026-11-20T18:28:23.446624+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-yt8bwn2g2ssy-29__clip.mp4",
-   "tags": [
-    "@branden_sorensen",
-    "@mattfield777",
-    "@formulad"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "split",
-   "plan": {
-    "instagram": "2026-12-28T16:30:00+00:00",
-    "facebook": "2026-12-11T11:30:00+00:00",
-    "tiktok": "2026-12-12T11:30:00+00:00",
-    "youtube": "2026-12-09T12:00:00+00:00"
-   },
-   "score": 87,
-   "captions": {
-    "instagram": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #brandonsorensen #mattfield #sidewayswire",
-    "facebook": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #sidewayswire",
-    "tiktok": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026: Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Las Vegas 2026 @branden_sorensen @mattfield777 @formulad\n#formuladrift #formulad #brandonsorensen #sidewayswire",
-    "youtube_title": "Sorensen vs Field | Formula DRIFT Las Vegas 2026",
-    "youtube": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "branden_sorensen",
-    "mattfield777"
-   ],
-   "people": [
-    "Brandon Sorensen",
-    "Matt Field"
-   ],
-   "moment_kind": "battle",
-   "pinned_at": null,
-   "short_none": "split",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-29.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-29.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "SORENSEN VS FIELD, SIDE BY SIDE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -11026,7 +11021,7 @@
     "instagram": "2026-12-24T16:30:00+00:00",
     "facebook": "2026-12-09T11:30:00+00:00",
     "tiktok": "2026-12-10T11:30:00+00:00",
-    "youtube": "2026-12-16T19:00:00+00:00"
+    "youtube": "2026-12-09T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11107,7 +11102,7 @@
     "instagram": "2026-12-21T16:30:00+00:00",
     "facebook": "2026-12-16T16:30:00+00:00",
     "tiktok": "2026-12-08T20:30:00+00:00",
-    "youtube": "2026-12-15T12:00:00+00:00"
+    "youtube": "2026-12-16T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11140,6 +11135,87 @@
    "series": null,
    "short": null,
    "title": "LZ VS STUCKEY, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-yt8bwn2g2ssy-6",
+   "kind": "stream_clip",
+   "status": "ready",
+   "post_at": "2026-12-08T16:30:00+00:00",
+   "posted_at": null,
+   "caption": "Matt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@mattfield777 @tommy.lemaire @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-yt8bwn2g2ssy-6__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
+    "start": 2024.5
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-18T19:45:36.549949+00:00",
+   "built": "2026-11-26T19:31:37.416927+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-yt8bwn2g2ssy-6__clip.mp4",
+   "tags": [
+    "@mattfield777",
+    "@tommy.lemaire",
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "split",
+   "plan": {
+    "instagram": "2026-12-13T16:30:00+00:00",
+    "facebook": "2026-12-08T16:30:00+00:00",
+    "tiktok": "2026-12-09T11:30:00+00:00",
+    "youtube": "2026-12-08T19:00:00+00:00"
+   },
+   "score": 87,
+   "captions": {
+    "instagram": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026\n\nMatt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\nWho took this one? Send it to someone who'll argue 👇\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @tommy.lemaire @formulad\n\n#formuladrift #formulad #mattfield #tommylamere #sidewayswire",
+    "facebook": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026\n\nMatt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\nWho took this one? Send it to someone who'll argue 👇\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @tommy.lemaire @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026: Matt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\nWho took this one? Send it to someone who'll argue 👇\n🎥 Footage: Formula DRIFT Las Vegas 2026 @mattfield777 @tommy.lemaire @formulad\n#formuladrift #formulad #mattfield #sidewayswire",
+    "youtube_title": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026",
+    "youtube": "Matt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @tommy.lemaire @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "mattfield777",
+    "tommy.lemaire"
+   ],
+   "people": [
+    "Matt Field",
+    "Tommy LaMere"
+   ],
+   "moment_kind": "battle",
+   "pinned_at": null,
+   "short_none": "split",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-6.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-6.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "TWIN CORVETTES, SIDE BY SIDE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -11185,7 +11261,7 @@
    "plan": {
     "facebook": "2026-12-24T11:30:00+00:00",
     "tiktok": "2026-12-08T16:30:00+00:00",
-    "youtube": "2026-12-19T12:00:00+00:00"
+    "youtube": "2026-12-24T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -11340,7 +11416,7 @@
    "plan": {
     "facebook": "2026-12-27T16:30:00+00:00",
     "tiktok": "2026-12-07T20:30:00+00:00",
-    "youtube": "2026-12-15T19:00:00+00:00"
+    "youtube": "2026-12-27T19:00:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -11418,7 +11494,7 @@
    "plan": {
     "facebook": "2026-12-15T11:30:00+00:00",
     "tiktok": "2026-12-07T16:30:00+00:00",
-    "youtube": "2026-12-20T19:00:00+00:00"
+    "youtube": "2026-12-15T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11451,87 +11527,6 @@
    "series": null,
    "short": null,
    "title": "JACK VS JEFF, SIDE BY SIDE",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-yt8bwn2g2ssy-6",
-   "kind": "stream_clip",
-   "status": "ready",
-   "post_at": "2026-12-07T12:00:00+00:00",
-   "posted_at": null,
-   "caption": "Matt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@mattfield777 @tommy.lemaire @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-yt8bwn2g2ssy-6__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "Formula DRIFT",
-    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
-    "start": 2024.5
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-18T19:45:36.549949+00:00",
-   "built": "2026-11-26T19:31:37.416927+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-yt8bwn2g2ssy-6__clip.mp4",
-   "tags": [
-    "@mattfield777",
-    "@tommy.lemaire",
-    "@formulad"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "split",
-   "plan": {
-    "instagram": "2026-12-13T16:30:00+00:00",
-    "facebook": "2026-12-08T16:30:00+00:00",
-    "tiktok": "2026-12-09T11:30:00+00:00",
-    "youtube": "2026-12-07T12:00:00+00:00"
-   },
-   "score": 87,
-   "captions": {
-    "instagram": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026\n\nMatt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\nWho took this one? Send it to someone who'll argue 👇\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @tommy.lemaire @formulad\n\n#formuladrift #formulad #mattfield #tommylamere #sidewayswire",
-    "facebook": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026\n\nMatt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\nWho took this one? Send it to someone who'll argue 👇\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @tommy.lemaire @formulad\n\n#formuladrift #formulad #sidewayswire",
-    "tiktok": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026: Matt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\nWho took this one? Send it to someone who'll argue 👇\n🎥 Footage: Formula DRIFT Las Vegas 2026 @mattfield777 @tommy.lemaire @formulad\n#formuladrift #formulad #mattfield #sidewayswire",
-    "youtube_title": "Matt Field vs Tommy LaMere | Formula DRIFT Las Vegas 2026",
-    "youtube": "Matt Field against Tommy LaMere, Corvette against Corvette. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@mattfield777 @tommy.lemaire @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "mattfield777",
-    "tommy.lemaire"
-   ],
-   "people": [
-    "Matt Field",
-    "Tommy LaMere"
-   ],
-   "moment_kind": "battle",
-   "pinned_at": null,
-   "short_none": "split",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-6.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-6.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "TWIN CORVETTES, SIDE BY SIDE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -11578,7 +11573,7 @@
     "instagram": "2026-12-25T16:30:00+00:00",
     "facebook": "2026-12-28T11:30:00+00:00",
     "tiktok": "2026-12-07T11:30:00+00:00",
-    "youtube": "2026-12-12T19:00:00+00:00"
+    "youtube": "2026-12-28T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11621,7 +11616,7 @@
    "id": "pod-yt8bwn2g2ssy-10",
    "kind": "stream_clip",
    "status": "ready",
-   "post_at": "2026-12-06T19:00:00+00:00",
+   "post_at": "2026-12-06T20:30:00+00:00",
    "posted_at": null,
    "caption": "The one more time between Brandon Sorensen and Cole Richards. Who had the better lead and chase?\n\n🎥 Footage: FD LAS VEGAS 2026\n@branden_sorensen @colerichardz @formulad\n\n#formulad #formuladrift #drifting #lasvegas #onemoretime #sidewayswire",
    "media": [
@@ -11659,7 +11654,7 @@
     "instagram": "2026-12-14T16:30:00+00:00",
     "facebook": "2026-12-07T11:30:00+00:00",
     "tiktok": "2026-12-06T20:30:00+00:00",
-    "youtube": "2026-12-06T19:00:00+00:00"
+    "youtube": "2026-12-07T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11738,7 +11733,7 @@
     "instagram": "2026-12-18T16:30:00+00:00",
     "facebook": "2026-12-06T16:30:00+00:00",
     "tiktok": "2026-12-08T11:30:00+00:00",
-    "youtube": "2026-12-08T19:00:00+00:00"
+    "youtube": "2026-12-06T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11817,7 +11812,7 @@
     "instagram": "2026-12-27T16:30:00+00:00",
     "facebook": "2026-12-12T11:30:00+00:00",
     "tiktok": "2026-12-06T16:30:00+00:00",
-    "youtube": "2026-12-14T12:00:00+00:00"
+    "youtube": "2026-12-12T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -11850,6 +11845,87 @@
    "series": null,
    "short": null,
    "title": "ORLANDO FINAL",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-fd2026r8-14",
+   "kind": "stream_clip",
+   "status": "ready",
+   "post_at": "2026-12-06T11:30:00+00:00",
+   "posted_at": null,
+   "caption": "Matt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\n🎥 Footage: FD LONG BEACH FINALE\n@mattfield777 @trenton_beechum @formulad\n\n#formulad #formuladrift #mattfield #drifting #longbeach #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-fd2026r8-14__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Shoreline Showdown (Long Beach 2) 2026 · finale",
+    "start": 9163
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T01:41:43.030657+00:00",
+   "built": "2026-11-21T11:55:31.776981+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-fd2026r8-14__clip.mp4",
+   "tags": [
+    "@mattfield777",
+    "@trenton_beechum",
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "split",
+   "plan": {
+    "instagram": "2026-12-09T16:30:00+00:00",
+    "facebook": "2026-12-06T11:30:00+00:00",
+    "tiktok": "2026-12-06T11:30:00+00:00",
+    "youtube": "2026-12-06T12:00:00+00:00"
+   },
+   "score": 87,
+   "captions": {
+    "instagram": "Matt Field vs Trenton Beechum | Formula DRIFT Long Beach 2026\n\nMatt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Long Beach 2026\n@mattfield777 @trenton_beechum @formulad\n\n#formuladrift #formulad #mattfield #trentonbeechum #sidewayswire",
+    "facebook": "Matt Field vs Trenton Beechum | Formula DRIFT Long Beach 2026\n\nMatt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Long Beach 2026\n@mattfield777 @trenton_beechum @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Matt Field vs Trenton Beechum | Formula DRIFT Long Beach 2026: Matt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\nSend this to the friend who still thinks they had it 👀\n🎥 Footage: Formula DRIFT Long Beach 2026 @mattfield777 @trenton_beechum @formulad\n#formuladrift #formulad #mattfield #sidewayswire",
+    "youtube_title": "Field vs Beechum | Formula DRIFT Long Beach 2026",
+    "youtube": "Matt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\n🎥 Footage: Formula DRIFT Long Beach 2026\n@mattfield777 @trenton_beechum @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "mattfield777",
+    "trenton_beechum"
+   ],
+   "people": [
+    "Matt Field",
+    "Trenton Beechum"
+   ],
+   "moment_kind": "battle",
+   "pinned_at": null,
+   "short_none": "split",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-fd2026r8-14.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-fd2026r8-14.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "FIELD VS BEECHUM",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -11964,7 +12040,8 @@
    "format": "single",
    "plan": {
     "facebook": "2026-12-25T16:30:00+00:00",
-    "tiktok": "2026-12-05T20:30:00+00:00"
+    "tiktok": "2026-12-05T20:30:00+00:00",
+    "youtube": "2026-12-25T19:00:00+00:00"
    },
    "score": 49,
    "captions": {
@@ -12177,7 +12254,7 @@
    "plan": {
     "instagram": "2026-12-11T16:30:00+00:00",
     "facebook": "2026-12-05T16:30:00+00:00",
-    "youtube": "2026-12-07T19:00:00+00:00"
+    "youtube": "2026-12-05T19:00:00+00:00"
    },
    "score": 59,
    "captions": {
@@ -12258,7 +12335,7 @@
     "instagram": "2026-12-20T16:30:00+00:00",
     "facebook": "2026-12-26T11:30:00+00:00",
     "tiktok": "2026-12-05T16:30:00+00:00",
-    "youtube": "2026-12-14T19:00:00+00:00"
+    "youtube": "2026-12-26T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -12291,87 +12368,6 @@
    "series": null,
    "short": null,
    "title": "SHANAHAN BROTHERS",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-fd2026r8-14",
-   "kind": "stream_clip",
-   "status": "ready",
-   "post_at": "2026-12-05T12:00:00+00:00",
-   "posted_at": null,
-   "caption": "Matt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\n🎥 Footage: FD LONG BEACH FINALE\n@mattfield777 @trenton_beechum @formulad\n\n#formulad #formuladrift #mattfield #drifting #longbeach #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-fd2026r8-14__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "Formula DRIFT",
-    "episode": "Shoreline Showdown (Long Beach 2) 2026 · finale",
-    "start": 9163
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-17T01:41:43.030657+00:00",
-   "built": "2026-11-21T11:55:31.776981+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-fd2026r8-14__clip.mp4",
-   "tags": [
-    "@mattfield777",
-    "@trenton_beechum",
-    "@formulad"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "split",
-   "plan": {
-    "instagram": "2026-12-09T16:30:00+00:00",
-    "facebook": "2026-12-06T11:30:00+00:00",
-    "tiktok": "2026-12-06T11:30:00+00:00",
-    "youtube": "2026-12-05T12:00:00+00:00"
-   },
-   "score": 87,
-   "captions": {
-    "instagram": "Matt Field vs Trenton Beechum | Formula DRIFT Long Beach 2026\n\nMatt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Long Beach 2026\n@mattfield777 @trenton_beechum @formulad\n\n#formuladrift #formulad #mattfield #trentonbeechum #sidewayswire",
-    "facebook": "Matt Field vs Trenton Beechum | Formula DRIFT Long Beach 2026\n\nMatt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\nSend this to the friend who still thinks they had it 👀\n\n🎥 Footage: Formula DRIFT Long Beach 2026\n@mattfield777 @trenton_beechum @formulad\n\n#formuladrift #formulad #sidewayswire",
-    "tiktok": "Matt Field vs Trenton Beechum | Formula DRIFT Long Beach 2026: Matt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\nSend this to the friend who still thinks they had it 👀\n🎥 Footage: Formula DRIFT Long Beach 2026 @mattfield777 @trenton_beechum @formulad\n#formuladrift #formulad #mattfield #sidewayswire",
-    "youtube_title": "Field vs Beechum | Formula DRIFT Long Beach 2026",
-    "youtube": "Matt Field vs Trenton Beechum, two V8s in Top 32 at Long Beach. Lead vs lead, chase vs chase.\n\n🎥 Footage: Formula DRIFT Long Beach 2026\n@mattfield777 @trenton_beechum @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "mattfield777",
-    "trenton_beechum"
-   ],
-   "people": [
-    "Matt Field",
-    "Trenton Beechum"
-   ],
-   "moment_kind": "battle",
-   "pinned_at": null,
-   "short_none": "split",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-fd2026r8-14.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-fd2026r8-14.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "FIELD VS BEECHUM",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -12420,7 +12416,7 @@
     "instagram": "2026-12-15T16:30:00+00:00",
     "facebook": "2026-12-10T11:30:00+00:00",
     "tiktok": "2026-12-05T11:30:00+00:00",
-    "youtube": "2026-12-12T12:00:00+00:00"
+    "youtube": "2026-12-10T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -12500,7 +12496,7 @@
     "instagram": "2026-12-10T16:30:00+00:00",
     "facebook": "2026-12-05T11:30:00+00:00",
     "tiktok": "2026-12-04T16:30:00+00:00",
-    "youtube": "2026-12-04T19:00:00+00:00"
+    "youtube": "2026-12-05T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -12581,7 +12577,7 @@
     "instagram": "2026-12-08T16:30:00+00:00",
     "facebook": "2026-12-04T16:30:00+00:00",
     "tiktok": "2026-12-04T11:30:00+00:00",
-    "youtube": "2026-12-08T12:00:00+00:00"
+    "youtube": "2026-12-04T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -12614,6 +12610,85 @@
    "series": null,
    "short": null,
    "title": "THE TITLE BATTLE, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-ytckqkb2axqe-21",
+   "kind": "stream_clip",
+   "status": "ready",
+   "post_at": "2026-12-04T11:30:00+00:00",
+   "posted_at": null,
+   "caption": "Lead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\n🎥 Footage: FD SEATTLE 2026 HIGHLIGHTS | PRESENTED B\n@fredricaasbo @mattfield777 @formulad\n\n#formulad #formuladrift #drifting #seattle #sidewayswire",
+   "media": [],
+   "problems": null,
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Seattle 2026 Highlights | Presented by Type S Auto",
+    "start": 764.2
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-19T08:34:19.213583+00:00",
+   "built": "2026-11-26T15:44:04.761605+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-ytckqkb2axqe-21__clip.mp4",
+   "tags": [
+    "@fredricaasbo",
+    "@mattfield777",
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "split",
+   "plan": {
+    "instagram": "2026-12-05T16:30:00+00:00",
+    "facebook": "2026-12-04T11:30:00+00:00",
+    "tiktok": "2026-12-04T20:30:00+00:00",
+    "youtube": "2026-12-04T12:00:00+00:00"
+   },
+   "score": 92,
+   "captions": {
+    "instagram": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026\n\nLead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Seattle 2026\n@fredricaasbo @mattfield777 @formulad\n\n#formuladrift #formulad #fredricaasbo #mattfield #sidewayswire",
+    "facebook": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026\n\nLead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Seattle 2026\n@fredricaasbo @mattfield777 @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026: Lead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Seattle 2026 @fredricaasbo @mattfield777 @formulad\n#formuladrift #formulad #fredricaasbo #sidewayswire",
+    "youtube_title": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026",
+    "youtube": "Lead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\n🎥 Footage: Formula DRIFT Seattle 2026\n@fredricaasbo @mattfield777 @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "fredricaasbo",
+    "mattfield777"
+   ],
+   "people": [
+    "Fredric Aasbø",
+    "Matt Field"
+   ],
+   "moment_kind": "battle",
+   "pinned_at": null,
+   "short_none": "split",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-ytckqkb2axqe-21.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-ytckqkb2axqe-21.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "AASBO VS FIELD",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -12730,7 +12805,7 @@
    "plan": {
     "facebook": "2026-12-23T16:30:00+00:00",
     "tiktok": "2026-12-03T20:30:00+00:00",
-    "youtube": "2026-12-09T19:00:00+00:00"
+    "youtube": "2026-12-23T19:00:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -12813,7 +12888,7 @@
     "instagram": "2026-12-07T16:30:00+00:00",
     "facebook": "2026-12-03T16:30:00+00:00",
     "tiktok": "2026-12-11T20:30:00+00:00",
-    "youtube": "2026-12-05T19:00:00+00:00"
+    "youtube": "2026-12-03T19:00:00+00:00"
    },
    "score": 59,
    "captions": {
@@ -12897,7 +12972,7 @@
     "instagram": "2026-12-03T16:30:00+00:00",
     "facebook": "2026-12-07T16:30:00+00:00",
     "tiktok": "2026-12-09T20:30:00+00:00",
-    "youtube": "2026-12-03T19:00:00+00:00"
+    "youtube": "2026-12-07T19:00:00+00:00"
    },
    "score": 55,
    "captions": {
@@ -12976,7 +13051,7 @@
     "instagram": "2026-12-23T16:30:00+00:00",
     "facebook": "2026-12-16T11:30:00+00:00",
     "tiktok": "2026-12-03T16:30:00+00:00",
-    "youtube": "2026-12-26T12:00:00+00:00"
+    "youtube": "2026-12-16T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -13009,85 +13084,6 @@
    "series": null,
    "short": null,
    "title": "DEANE VS FIELD",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-ytckqkb2axqe-21",
-   "kind": "stream_clip",
-   "status": "ready",
-   "post_at": "2026-12-03T12:00:00+00:00",
-   "posted_at": null,
-   "caption": "Lead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\n🎥 Footage: FD SEATTLE 2026 HIGHLIGHTS | PRESENTED B\n@fredricaasbo @mattfield777 @formulad\n\n#formulad #formuladrift #drifting #seattle #sidewayswire",
-   "media": [],
-   "problems": null,
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "Formula DRIFT",
-    "episode": "Formula DRIFT Seattle 2026 Highlights | Presented by Type S Auto",
-    "start": 764.2
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-19T08:34:19.213583+00:00",
-   "built": "2026-11-26T15:44:04.761605+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-ytckqkb2axqe-21__clip.mp4",
-   "tags": [
-    "@fredricaasbo",
-    "@mattfield777",
-    "@formulad"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "split",
-   "plan": {
-    "instagram": "2026-12-05T16:30:00+00:00",
-    "facebook": "2026-12-04T11:30:00+00:00",
-    "tiktok": "2026-12-04T20:30:00+00:00",
-    "youtube": "2026-12-03T12:00:00+00:00"
-   },
-   "score": 92,
-   "captions": {
-    "instagram": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026\n\nLead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Seattle 2026\n@fredricaasbo @mattfield777 @formulad\n\n#formuladrift #formulad #fredricaasbo #mattfield #sidewayswire",
-    "facebook": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026\n\nLead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Seattle 2026\n@fredricaasbo @mattfield777 @formulad\n\n#formuladrift #formulad #sidewayswire",
-    "tiktok": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026: Lead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Seattle 2026 @fredricaasbo @mattfield777 @formulad\n#formuladrift #formulad #fredricaasbo #sidewayswire",
-    "youtube_title": "Fredric Aasbø vs Matt Field | Formula DRIFT Seattle 2026",
-    "youtube": "Lead vs lead, chase vs chase: Fredric Aasbo and Matt Field in Seattle.\n\n🎥 Footage: Formula DRIFT Seattle 2026\n@fredricaasbo @mattfield777 @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "fredricaasbo",
-    "mattfield777"
-   ],
-   "people": [
-    "Fredric Aasbø",
-    "Matt Field"
-   ],
-   "moment_kind": "battle",
-   "pinned_at": null,
-   "short_none": "split",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-ytckqkb2axqe-21.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-ytckqkb2axqe-21.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "AASBO VS FIELD",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -13136,7 +13132,7 @@
     "instagram": "2026-12-06T16:30:00+00:00",
     "facebook": "2026-12-03T11:30:00+00:00",
     "tiktok": "2026-12-03T11:30:00+00:00",
-    "youtube": "2026-12-04T12:00:00+00:00"
+    "youtube": "2026-12-03T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -13284,7 +13280,7 @@
     "instagram": "2026-12-17T16:30:00+00:00",
     "facebook": "2026-12-08T11:30:00+00:00",
     "tiktok": "2026-12-02T16:30:00+00:00",
-    "youtube": "2026-12-02T19:00:00+00:00"
+    "youtube": "2026-12-08T12:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13363,7 +13359,7 @@
     "instagram": "2026-12-02T16:30:00+00:00",
     "facebook": "2026-12-12T16:30:00+00:00",
     "tiktok": "2026-12-13T11:30:00+00:00",
-    "youtube": "2026-12-18T19:00:00+00:00"
+    "youtube": "2026-12-12T19:00:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13442,7 +13438,7 @@
     "instagram": "2026-12-12T16:30:00+00:00",
     "facebook": "2026-12-02T11:30:00+00:00",
     "tiktok": "2026-12-02T20:30:00+00:00",
-    "youtube": "2026-12-06T12:00:00+00:00"
+    "youtube": "2026-12-02T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -13522,7 +13518,7 @@
     "instagram": "2026-12-04T16:30:00+00:00",
     "facebook": "2026-12-02T16:30:00+00:00",
     "tiktok": "2026-12-02T11:30:00+00:00",
-    "youtube": "2026-12-02T12:00:00+00:00"
+    "youtube": "2026-12-02T19:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -13698,88 +13694,6 @@
    }
   },
   {
-   "id": "pod-da5d8825120e-4",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-01T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "Conor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #hiroyaminowa #drifting #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-da5d8825120e-4__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "Conor Shanahan",
-    "start": 693.9
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-16T17:57:06.794246+00:00",
-   "built": "2026-11-17T13:26:00.117901+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-da5d8825120e-4__clip.mp4",
-   "tags": [
-    "@conorshanahan79",
-    "@hiroya.minowa",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "instagram": "2026-12-16T16:30:00+00:00",
-    "facebook": "2026-12-09T16:30:00+00:00",
-    "tiktok": "2026-12-15T20:30:00+00:00",
-    "youtube": "2026-12-01T19:00:00+00:00"
-   },
-   "score": 55,
-   "captions": {
-    "instagram": "Conor Shanahan | The Outerzone\n\nConor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\n#drift #conorshanahan #hiroyaminowa #formulad #sidewayswire",
-    "facebook": "Conor Shanahan | The Outerzone\n\nConor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
-    "tiktok": "Conor Shanahan | The Outerzone: Conor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @hiroya.minowa @formulad @jako13\n#drift #conorshanahan #hiroyaminowa #sidewayswire",
-    "youtube_title": "Conor Shanahan | The Outerzone",
-    "youtube": "Conor Shanahan on his would-be teammate Hiroya Minowa: \"we all know he was going to be an FD champion.\"\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @hiroya.minowa @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "conorshanahan79",
-    "hiroya.minowa"
-   ],
-   "people": [
-    "Conor Shanahan",
-    "Hiroya Minowa"
-   ],
-   "moment_kind": "quote",
-   "pinned_at": null,
-   "short_none": "kort genoeg",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-da5d8825120e-4.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-4.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "\"HE WAS GOING TO BE AN FD CHAMPION\"",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
    "id": "pod-3fa7ee22a33c-14",
    "kind": "podcast_clip",
    "status": "ready",
@@ -13822,7 +13736,7 @@
     "instagram": "2026-12-01T16:30:00+00:00",
     "facebook": "2026-12-01T16:30:00+00:00",
     "tiktok": "2026-12-01T20:30:00+00:00",
-    "youtube": "2026-12-13T19:00:00+00:00"
+    "youtube": "2026-12-01T19:00:00+00:00"
    },
    "score": 59,
    "captions": {
@@ -13900,7 +13814,7 @@
    "plan": {
     "facebook": "2026-12-22T11:30:00+00:00",
     "tiktok": "2026-12-01T16:30:00+00:00",
-    "youtube": "2026-12-10T12:00:00+00:00"
+    "youtube": "2026-12-22T12:00:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -13978,8 +13892,8 @@
    "plan": {
     "facebook": "2026-12-01T11:30:00+00:00",
     "tiktok": "2026-12-01T11:30:00+00:00",
-    "instagram": "2026-12-19T16:30:00+00:00",
-    "youtube": "2026-12-01T12:00:00+00:00"
+    "youtube": "2026-12-01T12:00:00+00:00",
+    "instagram": "2026-12-19T16:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -65419,6 +65333,86 @@
    "series": null,
    "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-c82113ef8385-1__short.mp4",
    "title": "VEGAS HEAT COOKED THE GRID",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-c82113ef8385-0",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": null,
+   "posted_at": null,
+   "caption": "Matt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\n#FormulaDRIFT #FDLV #MattField #LasVegas #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-c82113ef8385-0__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "namen nakijken",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "Vegas Pro Podium",
+    "start": 49.18
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T15:53:16.815357+00:00",
+   "built": "2026-11-17T18:09:52.850039+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-c82113ef8385-0__clip.mp4",
+   "tags": [
+    "@mattfield777",
+    "@ryantuerck",
+    "@kengushi",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {},
+   "score": 51,
+   "captions": {
+    "instagram": "Matt Field | The Outerzone\n\nMatt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\n#drift #mattfield #ryantuerck #formuladrift #sidewayswire",
+    "facebook": "Matt Field | The Outerzone\n\nMatt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\n#drift #mattfield #sidewayswire",
+    "tiktok": "Matt Field | The Outerzone: Matt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @mattfield777 @ryantuerck @kengushi @formulad @jako13\n#drift #mattfield #ryantuerck #sidewayswire",
+    "youtube_title": "Matt Field | The Outerzone",
+    "youtube": "Matt Field helped design the new Vegas layout, and says it will not stay the same in the coming years.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@mattfield777 @ryantuerck @kengushi @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #mattfield #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "mattfield777",
+    "ryantuerck",
+    "kengushi"
+   ],
+   "people": [
+    "Matt Field",
+    "Ryan Tuerck",
+    "Ken Gushi"
+   ],
+   "moment_kind": "fact",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 25,
+   "thumb": "media/thumbs/pod-c82113ef8385-0.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-c82113ef8385-0.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-c82113ef8385-0__short.mp4",
+   "title": "MATT FIELD ON HIS VEGAS LAYOUT",
    "photo": null,
    "rights": {
     "r": "geleend",
