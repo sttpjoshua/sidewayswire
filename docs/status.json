@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:16:24.945058+00:00",
+ "updated": "2026-11-30T17:31:49.759061+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-30T17:16:20.286625+00:00",
+ "collected": "2026-11-30T17:31:43.300459+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,15 +36,14 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -133,9 +132,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -154,43 +152,39 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -223,12 +217,37 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
+  {
+   "title": "Suddenly we're in Vice City.",
+   "series": "FD",
+   "buzz": 2,
+   "published": "2026-11-30T17:02:43+00:00",
+   "items": [
+    {
+     "source": "Formula DRIFT",
+     "title": "Suddenly we're in Vice City.",
+     "url": "https://www.youtube.com/shorts/k5I59zxprjM",
+     "kind": "video",
+     "published": "2026-11-30T17:01:05+00:00",
+     "media_url": "https://i4.ytimg.com/vi/k5I59zxprjM/hqdefault.jpg",
+     "media_type": "VIDEO"
+    },
+    {
+     "source": "@formulad",
+     "title": "Suddenly we're in Vice City.",
+     "url": "https://www.instagram.com/reel/DgX5NG9KXjR/",
+     "kind": "instagram",
+     "published": "2026-11-30T17:02:43+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
   {
    "title": "🔥 The 2027 Drift Masters season will take Conor Falvey",
    "series": "DM",
@@ -753,19 +772,19 @@
    ]
   },
   {
-   "title": "Suddenly we're in Vice City.",
+   "title": "#TeamToyota One of my favorite events of 2026 that was actually the #Celica Projects first event ever. The fat.icerace with mobil1 💪🏼",
    "series": "FD",
    "buzz": 1,
-   "published": "2026-11-30T17:01:05+00:00",
+   "published": "2026-11-30T16:00:01+00:00",
    "items": [
     {
-     "source": "Formula DRIFT",
-     "title": "Suddenly we're in Vice City.",
-     "url": "https://www.youtube.com/shorts/k5I59zxprjM",
-     "kind": "video",
-     "published": "2026-11-30T17:01:05+00:00",
-     "media_url": "https://i4.ytimg.com/vi/k5I59zxprjM/hqdefault.jpg",
-     "media_type": "VIDEO"
+     "source": "@ryantuerck",
+     "title": "#TeamToyota One of my favorite events of 2026 that was actually the #Celica Projects first event ever. The fat.icerace with mobil1 💪🏼",
+     "url": "https://www.instagram.com/p/DgXyMbLGezi/",
+     "kind": "instagram",
+     "published": "2026-11-30T16:00:01+00:00",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/906806959_18640303135005559_4194074363600996874_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0VQiIuBNGe4Q7kNvwH7M3Hc&_nc_oc=AdrY9VSDV7HVMx5ypTacjmdXTcIC8otxMUT5bjbTmgmZ5XyW4phKemIxakQhSOc9WBE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Poc87gsaTb-KjvTAMlKUYA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUbie0RnOoezd0kyBSI9HJlQqZxT7d4_sv2UdVBsNHfTQ&oe=6B137E75",
+     "media_type": "CAROUSEL_ALBUM"
     }
    ]
   },
@@ -1616,23 +1635,6 @@
      "published": "2026-11-27T20:30:04+00:00",
      "media_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/936661987_18641028958025021_2154887467802079132_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_A1bS6XSaU8Q7kNvwETbN5B&_nc_oc=AdqR6yHa0JZeTJOk9inMB786FW2GroK4TqRQppisbQTJ8j6uDgBY9xtN3rKshPqE4oE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Z8FZ1xqdLcKOm1KkST9vLw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU0W6graKofKlC8Mc6hgnyN0qAy10cZzC3XZ_PhtN23cg&oe=6B0FA7B6",
      "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "2016 me had no idea what she was getting into 😅 The day I decided to build a drift car. Would you go back and do it again? #throwback #rx7 #driftcar #carbuild #formuladrift",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-27T20:30:01+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "2016 me had no idea what she was getting into 😅 The day I decided to build a drift car. Would you go back and do it again? #throwback #rx7 #driftcar #carbuild #formuladrift",
-     "url": "https://www.instagram.com/reel/DgQesCaBtZp/",
-     "kind": "instagram",
-     "published": "2026-11-27T20:30:01+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
     }
    ]
   },
