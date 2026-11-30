@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:31:38.890568+00:00",
+ "updated": "2026-11-30T20:46:51.490938+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-30T20:31:33.361240+00:00",
+ "collected": "2026-11-30T20:46:46.658176+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -133,8 +133,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -174,14 +175,15 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 12,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 8,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -830,6 +832,40 @@
    ]
   },
   {
+   "title": "2027 calendar! So, when are we announcing it? 👀🔥⁠",
+   "series": "DM",
+   "buzz": 1,
+   "published": "2026-11-30T20:45:50+00:00",
+   "items": [
+    {
+     "source": "@driftmasters.gp",
+     "title": "2027 calendar! So, when are we announcing it? 👀🔥⁠",
+     "url": "https://www.instagram.com/p/DgYSzaWDT_k/",
+     "kind": "instagram",
+     "published": "2026-11-30T20:45:50+00:00",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/939198188_18441662497147594_6597055838048374064_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=KBNK5tt6WCIQ7kNvwFdR6i8&_nc_oc=AdpfMc6ZQbauts_-j4Nz7N3L39ufDKDyP-9j6f66lL7SvQBYnADSrAVCa981p_dc2YA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=v3gNtLriDsgl86wXo3s5sA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXHpKXqYnwE_KcjV5LPf_iRcRXxJYKyze2KLZEj78hsZw&oe=6B139B08",
+     "media_type": "CAROUSEL_ALBUM"
+    }
+   ]
+  },
+  {
+   "title": "IT'S NOT TOO LATE!",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-30T20:00:46+00:00",
+   "items": [
+    {
+     "source": "@braden.lons",
+     "title": "IT'S NOT TOO LATE!",
+     "url": "https://www.instagram.com/p/DgYNsYABCeD/",
+     "kind": "instagram",
+     "published": "2026-11-30T20:00:46+00:00",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/937149987_18018038630973917_8281051648658778820_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BRL0tzzL6PgQ7kNvwGra4hD&_nc_oc=AdrmjpdBRdA3Nt742ComkCMWYGMsruRKjI-CQHn-QjI93gJDE2EsdwYWDgOXXPccFrs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uKBO5ZQBIt0RuDnJjmy_sA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXWcQLNW7Z4BhN3RIzKYQA-Fie6obY3wgMRT9dFruc1cw&oe=6B13C8E0",
+     "media_type": "IMAGE"
+    }
+   ]
+  },
+  {
    "title": "2027 Nissan Rogue Hybrid: Discover All-Weather Protection and Accessories with Chris Forsberg",
    "series": "FD",
    "buzz": 1,
@@ -860,6 +896,57 @@
      "published": "2026-11-30T17:39:12+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "we're gonna be digging out coffee beans for a week ☕️😂 #cars #coffee #drift",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-30T17:30:01+00:00",
+   "items": [
+    {
+     "source": "@colletedavis",
+     "title": "we're gonna be digging out coffee beans for a week ☕️😂 #cars #coffee #drift",
+     "url": "https://www.instagram.com/reel/DgX6SN9SLYT/",
+     "kind": "instagram",
+     "published": "2026-11-30T17:30:01+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "we're gonna be digging out coffee beans for a week ☕️😂 #cars #coffee #drift",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-30T17:30:01+00:00",
+   "items": [
+    {
+     "source": "@colletedavis",
+     "title": "we're gonna be digging out coffee beans for a week ☕️😂 #cars #coffee #drift",
+     "url": "https://www.instagram.com/reel/DgX56GCgSJO/",
+     "kind": "instagram",
+     "published": "2026-11-30T17:30:01+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "What an amazing trip with the best people, driving, and the spirit of drifting. The e36 destroyed over 30 tires and ran flawlessly for the entirety of the trip. Thank you for the support and being a p",
+   "series": "",
+   "buzz": 1,
+   "published": "2026-11-30T16:49:39+00:00",
+   "items": [
+    {
+     "source": "@chelseadenofa",
+     "title": "What an amazing trip with the best people, driving, and the spirit of drifting. The e36 destroyed over 30 tires and ran flawlessly for the entirety of the trip. Thank you for the support and being a p",
+     "url": "https://www.instagram.com/p/DgX302AFtqU/",
+     "kind": "instagram",
+     "published": "2026-11-30T16:49:39+00:00",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938055832_18645790324005234_4541694659232122942_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2JDOpJBSDXkQ7kNvwGMM5SP&_nc_oc=AdotjgBCr6HktVXespNojx3sMZcdlvci3h3v9oPvxe7O0IsG7ILN-YEt7HwbW9w7B6U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_iPlND4ZipVGeCrt0acQqg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQU4zKMeMThCJT9HR_9yVJs1Mg0hwWs6ptwYJDJ1oNjVEA&oe=6B13CC16",
+     "media_type": "CAROUSEL_ALBUM"
     }
    ]
   },
@@ -1646,40 +1733,6 @@
    ]
   },
   {
-   "title": "Our New Shop",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-28T00:25:50+00:00",
-   "items": [
-    {
-     "source": "Adam LZ",
-     "title": "Our New Shop",
-     "url": "https://www.youtube.com/watch?v=c12bft8ZBB4",
-     "kind": "video",
-     "published": "2026-11-28T00:25:50+00:00",
-     "media_url": "https://i4.ytimg.com/vi/c12bft8ZBB4/hqdefault.jpg",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "Ele está de volta e na sua melhor versão 🏁🇧🇷 ",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-27T22:40:13+00:00",
-   "items": [
-    {
-     "source": "@diegohiga",
-     "title": "Ele está de volta e na sua melhor versão 🏁🇧🇷 ",
-     "url": "https://www.instagram.com/p/DgQxj0ljydv/",
-     "kind": "instagram",
-     "published": "2026-11-27T22:40:13+00:00",
-     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/929284563_18653320051057782_6797929544905576846_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WjQ8Os6aau0Q7kNvwGt4Ih-&_nc_oc=AdrKkHBdMUIDwDRe-8LSkFyr6Et-VogOHwMucdQEnYCcdb7fn5k3N77ns1BZvNa33ZI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=zK0mBmooEGgXa6y0k1aQjg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUWkDjnxCRY1zCjJYxaG5JhrIyR7VUdSNGdPnbFBD--Ug&oe=6B100710",
-     "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
    "title": "All BBC to the staging lanes",
    "series": "FD",
    "buzz": 1,
@@ -1692,40 +1745,6 @@
      "kind": "instagram",
      "published": "2026-11-27T21:41:27+00:00",
      "media_url": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQO9p_edCyGWYp34TqJYCxgv-wCuAdcBChYTLIYqs3nAw6RsX86b2q-1qUIBEIsVBx3xO3Qp62X85jdjnl3fzY0gJFg6NrVUcB7NSyA.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=R-KFKLyzh_oQ7kNvwH8dls9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcyMDk2NjM0NjMxMjM1MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=934ad7c7305f3dde&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81Q0IwRTcxMjZBRDM0OTI5QTI0ODBEMTk2RjlCMjAwNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EwRkI0MTBGODk1MzQ0OENBRTk4MkUxOTBBODkyRTQ2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8qvC7ts2OBhUCKAJDMywXQCqIMSbpeNUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=y4GrUIoezQp1j9HiByFOXg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0ok8XwUsAj0QoMjPnazxoRGBaM-G2SFwL9cf0qxEGBW0iVbv6F0a16Gx701n6DD0NIOrFnFtxcfT2P4u65vyu2aW8v-sd_SXQpoBe6Dq8paYRgjK4NVzrDFFQVMD-n0uuqP&oh=00_AQVTj13XlAcS13m6HhjUiddxYkYIkMog60plFKEIFf_s9w&oe=6B0BFF84",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "Vroom porsche noises thanks to a 500 whp 4.1L slakkerracing motor that’s been supercharged by a vfengineering / vortechsuperchargers kit. Brains by link_ecu and wired by the technicaracewire dudes. I ",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-27T21:40:21+00:00",
-   "items": [
-    {
-     "source": "@knapikracing",
-     "title": "Vroom porsche noises thanks to a 500 whp 4.1L slakkerracing motor that’s been supercharged by a vfengineering / vortechsuperchargers kit. Brains by link_ecu and wired by the technicaracewire dudes. I ",
-     "url": "https://www.instagram.com/reel/DgQp33GTViy/",
-     "kind": "instagram",
-     "published": "2026-11-27T21:40:21+00:00",
-     "media_url": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPcRdFaEYjC3H9in2Ki9a8DKa_R6Hm_0sM2IVXe8tWzHesiSz6N733mpEexgC4quv4_P_317tz9KYkgqUeWXo42-jMWS9hGL0hjz1U.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=wWAE4DDD05IQ7kNvwFlBR28&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTI3Ni5kYXNoX2Jhc2VsaW5lXzFfdjEiLCJ4cHZfYXNzZXRfaWQiOjE0NjEzOTcyMTk1MDYwODAsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7a87109dd31db3b3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wM0I1NEE2MDcyNzg0NzkxOUQyNjY0QkFFREQwNjBERl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q1NTY2MjRDM0JCQjQ0NUQ5RDc0RUQxQTAxOURCMUJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA3qfiwciYBRUCKAJDMywXQEKAYk3S8aoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=sq2zbRybfnFJI6gcvgaiOg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUzTExvwSWytFgzMyswyFrnINw8R3ec8xgE_O29xZznSw&oe=6B0BEBB8",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "What matters most is taking another step forward! 🚀⁠",
-   "series": "DM",
-   "buzz": 1,
-   "published": "2026-11-27T21:23:11+00:00",
-   "items": [
-    {
-     "source": "@driftmasters.gp",
-     "title": "What matters most is taking another step forward! 🚀⁠",
-     "url": "https://www.instagram.com/reel/DgQoZ6MuNJn/",
-     "kind": "instagram",
-     "published": "2026-11-27T21:23:11+00:00",
-     "media_url": null,
      "media_type": "VIDEO"
     }
    ]
@@ -1810,23 +1829,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0NaNmFXZHNvNGxDWHRSTE9YcmRMWmVWeUdYcFBzX1lWNy1tWE5xMjZ3VVp6OXJRaFMzWlotNnU2MmRFX1NzbjlxZUppQ3hfQ0RiWGNKUklwaVNHMDBleVRQV0cwTkx3LXpyNDJEd3VCUS0wRXNabGZYUVA2QXltTERCVWlXT2Ro?oc=5",
      "kind": "article",
      "published": "2026-11-23T22:51:07+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Red Bull CPD- Jordan",
-   "series": "FD + DM",
-   "buzz": 1,
-   "published": "2026-11-20T00:00:00+00:00",
-   "items": [
-    {
-     "source": "Google News · Red Bull",
-     "title": "Red Bull CPD- Jordan",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1dWllVm5tN3d5VTlHcXgxUmpjNDRycjVjU3ZDZThMX0lZMElZVTFHUTl6YzA0MXZYTFMxS0xQenlGOWpKZ2VoUWhuSEpQc2FJS0FnQnhjVU42aHlBMFJZR21mZlpYYWJM?oc=5",
-     "kind": "article",
-     "published": "2026-11-20T00:00:00+00:00",
      "media_url": null,
      "media_type": null
     }
