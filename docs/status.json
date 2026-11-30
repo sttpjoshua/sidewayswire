@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:46:37.061949+00:00",
+ "updated": "2026-11-30T20:02:05.582994+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-30T19:46:30.616504+00:00",
+ "collected": "2026-11-30T20:02:00.479872+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,21 +28,22 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 9,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -139,7 +140,7 @@
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -180,9 +181,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
@@ -194,9 +194,8 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",
@@ -841,6 +840,23 @@
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZXpRY0tfQnV0UjNJY01GM3JuR3UwMkpHZ0VmcEpPcTZJOGl5NG5fZHFvb183eUxxZE5zS2JtWUtUbE1saDFwOThVaHpsV1lKeTI5WjNVLXZLeXliVkdRNHE3enBVVUpFWnc5QUVKd0tDVFFrZ0RMYVg2YjFVNFN1YjBQN0g5cTA2clN2dV9naFBQZHRYRElRNGNWQURfUnlZWVNfb01zcUFqRVdyYWFUM0xnR2FLdUl6UDJyb0ZidVFEZVlLbWw4a2ZJbFhQMXFjYkRudFA4Q0QwSkxuaV8ydTViRTZkaHVVT2o3LVM3OFI2R0xlcXJsbGhVdklQb2hr?oc=5",
      "kind": "article",
      "published": "2026-11-30T17:57:51+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Drift Zero",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-11-30T17:39:12+00:00",
+   "items": [
+    {
+     "source": "Drifted.com",
+     "title": "Drift Zero",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80N1F4QUhpdWdpN0s0ZGhDOVFfQmFTdTI3empUeHY2ZDh5TjI2SEtaRjE4TS1JdHFHd3BMMUJUTFdYWTBhLXBLMUZudw?oc=5",
+     "kind": "article",
+     "published": "2026-11-30T17:39:12+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -1710,23 +1726,6 @@
      "published": "2026-11-27T21:23:11+00:00",
      "media_url": null,
      "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "Why Lisbon Belongs on Every Art Lover’s Fall Travel List",
-   "series": "FD + DM",
-   "buzz": 1,
-   "published": "2026-11-27T13:45:23+00:00",
-   "items": [
-    {
-     "source": "Google News · Drift Travel Magazine",
-     "title": "Why Lisbon Belongs on Every Art Lover’s Fall Travel List",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iMml5SnhNR05MNUZXb0tRTVRvTUNkRG54OW1iUFltR1JvVFRaMms4SmViVFRsWHhseWN1dk1kOC15WS1fQXNSdEtiWk4teFpMMmlHVlQwZzE0eUpQWjBJekNzLUFYbURpZEJFZnJnNHVRdXPSAXhBVV95cUxQQUtDTlVhYkhpMHBGTjZicmFYWXdGRGZ1cHdjdjNYZW82TjlNNGJndnlrbnRPRlhXYzhaRlBIeDRKN3ZkT1M1YjVIeVdQNmM4dVRVZGFSSGo0akpadHhXaTVlcDFlaWtVdFZFQ3ZTWVBMUGNVTVFqQkw?oc=5",
-     "kind": "article",
-     "published": "2026-11-27T13:45:23+00:00",
-     "media_url": null,
-     "media_type": null
     }
    ]
   },
