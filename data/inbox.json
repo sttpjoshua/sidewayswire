@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:31:31.616304+00:00",
+ "updated": "2026-11-30T00:46:41.163267+00:00",
  "stories": [
   {
    "id": "8fafe61957d79d76",
@@ -29,7 +29,7 @@
     }
    ],
    "scout": {
-    "score": 66,
+    "score": 65,
     "why": [
      "kalender",
      "bekende rijder",
@@ -751,7 +751,7 @@
     }
    ],
    "scout": {
-    "score": 9,
+    "score": 8,
     "why": [
      "Japans"
     ],
@@ -778,7 +778,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -940,7 +940,7 @@
     }
    ],
    "scout": {
-    "score": 66,
+    "score": 65,
     "why": [
      "nieuwe auto",
      "bekende rijder"
@@ -2418,7 +2418,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -2480,9 +2480,8 @@
   {
    "source": "D1 Grand Prix (D1GP)",
    "url": "https://d1gp.co.jp",
-   "ok": true,
-   "items": 10,
-   "how": "feed"
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='d1gp.co.jp', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<"
   },
   {
    "source": "auto sport web · drift",
@@ -2502,7 +2501,7 @@
    "source": "Gatebil",
    "url": "https://gatebil.no",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -2558,7 +2557,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 8,
+   "items": 11,
    "how": "feed"
   },
   {
