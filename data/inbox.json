@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:02:01.837327+00:00",
+ "updated": "2026-11-30T03:16:12.284148+00:00",
  "stories": [
   {
    "id": "8fafe61957d79d76",
@@ -724,7 +724,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -913,7 +913,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "bekende rijder"
     ],
@@ -1103,7 +1103,7 @@
     }
    ],
    "scout": {
-    "score": 41,
+    "score": 40,
     "why": [
      "bekende rijder"
     ],
@@ -1344,7 +1344,7 @@
     }
    ],
    "scout": {
-    "score": 32,
+    "score": 31,
     "why": [
      "bekende rijder"
     ],
@@ -2479,8 +2479,9 @@
   {
    "source": "D1 Grand Prix (D1GP)",
    "url": "https://d1gp.co.jp",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='d1gp.co.jp', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<"
+   "ok": true,
+   "items": 10,
+   "how": "feed"
   },
   {
    "source": "auto sport web · drift",
@@ -2513,8 +2514,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2575,8 +2577,9 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Red Bull",
@@ -2588,8 +2591,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
