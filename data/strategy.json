@@ -1,14 +1,45 @@
 {
- "week": null,
+ "week": "2026-W49",
  "made_by": "strateeg",
+ "made_at": "2026-11-30T06:50:25.372795+00:00",
  "approved": null,
- "goal": "",
- "mix": {},
- "focus": [],
+ "goal": "Een sterke start op 1 december en de eerste 5 of meer gemeten posts per soort, zodat we vanaf week 50 op cijfers sturen.",
+ "mix": {
+  "reel": 0.5,
+  "breaking": 0.1,
+  "winner": 0.05,
+  "question": 0.15,
+  "news": 0.2
+ },
+ "focus": [
+  "Formula DRIFT 2027-kalender en de finale in Las Vegas",
+  "Drift Masters 2027-kalender (aankondiging verwacht deze week)",
+  "Conor Falvey in Drift Masters 2027",
+  "Split-screen battles en finales van 2026 (FD en DM)",
+  "James Deane, Conor en Jack Shanahan, Piotr Więcek"
+ ],
  "times": {},
- "experiments": [],
- "for_agents": {},
- "stop": [],
- "why": "",
- "note": "Gevuld door de strateeg (Claude, elke maandagochtend). De hoofdredacteur voert dit plan elke ochtend uit."
+ "experiments": [
+  {
+   "test": "Split-screen battles tegenover gewone battleclips als reel op Instagram en Facebook",
+   "measure": "Weergaven en shares per reel 48 uur na posten, minimaal 5 van elk",
+   "until": "2026-12-13"
+  },
+  {
+   "test": "Vraag-kopposts (question) op het Facebook-slot van 20:30 tegenover nieuwskaarten op hetzelfde slot",
+   "measure": "Reacties per 100 bereik per post, minimaal 5 van elk",
+   "until": "2026-12-13"
+  }
+ ],
+ "for_agents": {
+  "hoofdredacteur": "Image posts are the bottleneck: make sure every Instagram 08:30 and Facebook 08:30/20:30 slot has a hook or news card ready. Open on 1 Dec with the strongest battle clip of 2026. Alternate split-screen battles and normal battle clips so experiment 1 gets 5+ of each by 13 Dec.",
+  "nieuws": "Treat the Drift Masters 2027 calendar reveal and any FD 2027 driver or team news as breaking (post within hours). Make a news card on the FD 2027 schedule and the Las Vegas finale if not done yet. Ignore Google News items about other sports and merch sales.",
+  "community": "Reply to every comment this first week, ask a follow-up question, and log which posts get comments.",
+  "battle": "Prioritise split-screen battles and finals from the 2026 FD and DM seasons; every split needs both runs."
+ },
+ "stop": [
+  "Nieuws uit Google News dat niet over driften gaat (basketbal) of over merch-sales"
+ ],
+ "learned": "Vorige week is er nog niet gepost (start 1 december); 0 gemeten posts, 2 volgers op Instagram. Er waren nog geen experimenten.",
+ "why": "Zonder metingen trekken we geen conclusies; dit plan rust op het seizoen (off-season met kalendernieuws voor 2027) en wat er klaarstaat. Er liggen 854 klare posts, bijna allemaal reels, terwijl de beeldslots op Instagram en Facebook maar 7 kop- en nieuwsposts hebben. De twee experimenten zijn zo gekozen dat ze binnen twee weken 5 metingen per groep halen."
 }
