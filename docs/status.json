@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:16:21.064135+00:00",
+ "updated": "2026-11-30T18:31:54.088497+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-11-30T18:16:17.288588+00:00",
+ "collected": "2026-11-30T18:31:48.644130+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,9 +28,8 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
@@ -125,35 +124,34 @@
   {
    "source": "Drift Masters",
    "url": "https://dm.gp/articles/",
-   "ok": true,
-   "items": 0,
-   "how": "page"
+   "ok": false,
+   "error": "502 Server Error: Bad Gateway for url: https://dm.gp/articles/"
   },
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
   },
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -172,14 +170,15 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 9,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 5,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -192,8 +191,9 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Red Bull",
@@ -769,6 +769,40 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2FPdmJ5QXF0aXFmekNNT2VDRE5ER0pNWm5sOEpsbGxHeDN1Q0ZaV3hNNWFGTG1HU2ptaGw1VlhfeXNlY0hBY2ZuYTFsUW42Qk1pbjVhbTlscXRWLW5oWjlsMzgzQk82ZFhEbmlJQXkxdGlQSnJkMHVFbWw0QUlQLW82ajE2bHNfSFdF?oc=5",
      "kind": "article",
      "published": "2026-11-16T08:00:00+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "2027 calendar? 📩🔥 You HAVE to see Adri's reaction! 👀🏁",
+   "series": "DM",
+   "buzz": 1,
+   "published": "2026-11-30T18:25:19+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "2027 calendar? 📩🔥 You HAVE to see Adri's reaction! 👀🏁",
+     "url": "https://www.youtube.com/shorts/c2O7_j64sYE",
+     "kind": "video",
+     "published": "2026-11-30T18:25:19+00:00",
+     "media_url": "https://i4.ytimg.com/vi/c2O7_j64sYE/hqdefault.jpg",
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "2027 Nissan Rogue Hybrid: Discover All-Weather Protection and Accessories with Chris Forsberg",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-30T17:57:51+00:00",
+   "items": [
+    {
+     "source": "Google News · Nissan News USA",
+     "title": "2027 Nissan Rogue Hybrid: Discover All-Weather Protection and Accessories with Chris Forsberg",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZXpRY0tfQnV0UjNJY01GM3JuR3UwMkpHZ0VmcEpPcTZJOGl5NG5fZHFvb183eUxxZE5zS2JtWUtUbE1saDFwOThVaHpsV1lKeTI5WjNVLXZLeXliVkdRNHE3enBVVUpFWnc5QUVKd0tDVFFrZ0RMYVg2YjFVNFN1YjBQN0g5cTA2clN2dV9naFBQZHRYRElRNGNWQURfUnlZWVNfb01zcUFqRVdyYWFUM0xnR2FLdUl6UDJyb0ZidVFEZVlLbWw4a2ZJbFhQMXFjYkRudFA4Q0QwSkxuaV8ydTViRTZkaHVVT2o3LVM3OFI2R0xlcXJsbGhVdklQb2hr?oc=5",
+     "kind": "article",
+     "published": "2026-11-30T17:57:51+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -1655,40 +1689,6 @@
      "published": "2026-11-27T20:30:04+00:00",
      "media_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/936661987_18641028958025021_2154887467802079132_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_A1bS6XSaU8Q7kNvwETbN5B&_nc_oc=AdqR6yHa0JZeTJOk9inMB786FW2GroK4TqRQppisbQTJ8j6uDgBY9xtN3rKshPqE4oE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Z8FZ1xqdLcKOm1KkST9vLw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU0W6graKofKlC8Mc6hgnyN0qAy10cZzC3XZ_PhtN23cg&oe=6B0FA7B6",
      "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "My mom told me to never grow up. I may have been 5 when she said it 😁😜",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-27T19:29:20+00:00",
-   "items": [
-    {
-     "source": "@jeffjonesracing",
-     "title": "My mom told me to never grow up. I may have been 5 when she said it 😁😜",
-     "url": "https://www.instagram.com/reel/DgQbV6qSEZA/",
-     "kind": "instagram",
-     "published": "2026-11-27T19:29:20+00:00",
-     "media_url": "https://scontent-atl3-1.cdninstagram.com/o1/v/t2/f2/m367/AQMt9GenKCU2DeyXeFCllDgtxmPfyx42tkaU_qQ1VpvxDXoB2jHrXu4wP9Q2hk2ZIg5kR2L8sw5Dwh1jnJ7nhGup_PYX-y4uXVsO93MdkQ.mp4?_nc_cat=111&_nc_sid=8bf8fe&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ohc=opKrzUTHK04Q7kNvwGZj7vm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzA0Mzk1ODY0NjY5Nzc2LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=I1RTiyyLUEndQXlWI2SW4w&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWdgXZosZAzmBZr7IFJN3vK_eP9DzOJ57XW201vO12iJg&oe=6B0FBD4B",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "This is how you send it at semafestofficial ",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-27T19:05:27+00:00",
-   "items": [
-    {
-     "source": "@ryanhasinsta",
-     "title": "This is how you send it at semafestofficial ",
-     "url": "https://www.instagram.com/reel/DgQYiLvtLRE/",
-     "kind": "instagram",
-     "published": "2026-11-27T19:05:27+00:00",
-     "media_url": "https://scontent-atl3-2.cdninstagram.com/o1/v/t16/f2/m84/AQPKNMyA9zUFIMsooMaqpcb7u0mWvDm8_QdtrEbOZbFMUMtf3wvll4bO7qMaazum6Qt5UqpVHFN1C_stbAT5dH2vrHu4VvGwI31vx90.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=ByOck1RWSi8Q7kNvwEykbBH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUyNDE2NDc0NjI0MDQxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=baa4f624b131341f&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC81RDA2QTI3Mjg2MEM0REJDOUM4QjMyNkFEMDc4OUNBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcxNUYwMTYwREQ5NjQ0MDM5MUJCN0MyREFCRDBGMDVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbChrukiI61BRUCKAJDMywXQDCZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=J7Nz3U7AJVDhR7phrN5S-A&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXPc0BXqxRvt3OmTnDDiF_r_hOWKTZ-l6KRYOwE58IECg&oe=6B0BC826",
-     "media_type": "VIDEO"
     }
    ]
   },
