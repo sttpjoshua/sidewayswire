@@ -2,10 +2,10 @@
  "id": "battle",
  "name": "Battle-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
- "state": "bezig",
- "doing": "turbo · leest: Formula DRIFT · Formula DRIFT Connecticut 2026 - PRO, Round 4 - Top 16 On-Demand",
- "updated": "2026-11-28T16:33:02.543276+00:00",
- "note": "Use kind 'call' only for a judges' decision on a specific run or battle (OMT, split vote, disputed score). Skip commentary chatter, previews, interviews about the season and any explanation of how judging works. Every moment must show the run or battle on track. guest and people are the drivers in the run, never 'Formula DRIFT'. Spell names as in the driver list (James Deane, Odi Bakchis, Conor Shanahan, Ken Gushi). Keep 15-75 s. 15 strong moments beat 30 weak ones.",
+ "state": "pauze",
+ "doing": "pauze: werktijd, de Mac is van jou (weekdagen 08:30-18:00)",
+ "updated": "2026-12-01T08:29:07.142054+00:00",
+ "note": "Only action on track: a qualifying run up to its score, a full battle, a crash, an OMT or the final. Skip driver introductions, car spec readouts, pre-battle talk, interviews and explanations of judging. Use kind 'call' only when the judges announce the decision on a battle. Put every driver in the run in people, full name as in the driver list (James Deane, Fredric Aasbo, Aurimas Bakchis, Conor Shanahan). Keep 15-75 s. This week: split-screen battles and finals from the 2026 FD and DM seasons first; every split needs both complete runs. For the best battles also make a normal 'battle' moment, we need both formats for a test. 15 strong moments beat 30 weak ones.",
  "history": [
   {
    "at": "2026-11-28T16:33:00.938114+00:00",
@@ -134,13 +134,11 @@
   }
  ],
  "errors": [],
- "drops": {
-  "te kort of te lang": 9
- },
+ "drops": {},
  "sample": "",
  "counts": {
-  "day": "2026-11-28",
-  "made": 7
+  "day": "2026-12-01",
+  "made": 0
  },
  "version": "3"
 }
