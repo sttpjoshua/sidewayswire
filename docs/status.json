@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-01T07:46:25.586693+00:00",
+ "updated": "2026-12-01T07:47:15.006966+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 851,
   "skipped": 75,
-  "check": 6,
+  "check": 5,
   "posted": 6,
-  "music": 2
+  "music": 2,
+  "draft": 1
  },
  "collected": "2026-12-01T07:46:19.700689+00:00",
  "instagram": true,
@@ -14498,7 +14499,7 @@
   {
    "id": "2026-12-01-driver-card-conor-shanahan",
    "kind": "card",
-   "status": "check",
+   "status": "draft",
    "post_at": null,
    "posted_at": null,
    "caption": "Driver Card #1: Conor Shanahan 🃏\n\nFormula DRIFT 2026: 1st in the championship, 224 points, 3 wins, 4 podiums.\n\nCollect them all. Who should be next? 👇\n\n#formulad #formuladrift #drifting #sidewayswire",
@@ -14508,8 +14509,8 @@
    "problems": [],
    "results": null,
    "credit": null,
-   "check": true,
-   "check_reason": "nieuw format Driver Card: kloppen de cijfers?",
+   "check": false,
+   "check_reason": "",
    "source": null,
    "platforms": [
     "instagram",
