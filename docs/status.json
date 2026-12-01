@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T07:16:26.469021+00:00",
+ "updated": "2026-12-01T07:31:52.842023+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 852,
+  "ready": 851,
   "skipped": 75,
   "check": 6,
-  "posted": 5,
+  "posted": 6,
   "music": 2
  },
- "collected": "2026-12-01T07:16:20.555589+00:00",
+ "collected": "2026-12-01T07:31:44.954201+00:00",
  "instagram": true,
  "sources": [
   {
@@ -154,7 +154,7 @@
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -167,14 +167,15 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 14,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -201,9 +202,8 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
   },
   {
    "source": "Google News",
@@ -222,9 +222,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
@@ -11651,80 +11650,6 @@
    }
   },
   {
-   "id": "q-20261119-deane-shanahan-prime",
-   "kind": "hook",
-   "status": "ready",
-   "post_at": "2026-12-08T07:30:00+00:00",
-   "posted_at": null,
-   "caption": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#jamesdeane #conorshanahan",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-deane-shanahan-prime__1.png"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": null,
-   "check": null,
-   "check_reason": null,
-   "source": null,
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-11-19T21:24:02.125174+00:00",
-   "built": "2026-11-19T21:24:14.080150+00:00",
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "instagram": "2026-12-09T07:30:00+00:00",
-    "facebook": "2026-12-08T07:30:00+00:00"
-   },
-   "score": null,
-   "captions": {
-    "instagram": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #conorshanahan #sidewayswire",
-    "facebook": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #sidewayswire",
-    "tiktok": "One battle, both at their best, no rules on paper. Who takes it? 👇\n#drift #jamesdeane #conorshanahan #sidewayswire",
-    "youtube_title": "DEANE VS SHANAHAN IN THEIR PRIME?",
-    "youtube": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "jamesdeane130",
-    "conorshanahan79"
-   ],
-   "people": [
-    "James Deane",
-    "Conor Shanahan"
-   ],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": {
-    "type": "whatif"
-   },
-   "evergreen": "deane-shanahan-prime",
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "DEANE VS SHANAHAN IN THEIR PRIME?",
-   "photo": {
-    "mode": "auto",
-    "credit": "@formulad"
-   },
-   "rights": {
-    "r": "eigen",
-    "money": true
-   }
-  },
-  {
    "id": "pod-yt9lxrdzgctgm-38",
    "kind": "stream_clip",
    "status": "ready",
@@ -12119,6 +12044,80 @@
    }
   },
   {
+   "id": "q-20261119-deane-shanahan-prime",
+   "kind": "hook",
+   "status": "ready",
+   "post_at": "2026-12-07T07:30:00+00:00",
+   "posted_at": null,
+   "caption": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#jamesdeane #conorshanahan",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-deane-shanahan-prime__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": null,
+   "check_reason": null,
+   "source": null,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-11-19T21:24:02.125174+00:00",
+   "built": "2026-11-19T21:24:14.080150+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-07T07:30:00+00:00",
+    "facebook": "2026-12-07T07:30:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #conorshanahan #sidewayswire",
+    "facebook": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #sidewayswire",
+    "tiktok": "One battle, both at their best, no rules on paper. Who takes it? 👇\n#drift #jamesdeane #conorshanahan #sidewayswire",
+    "youtube_title": "DEANE VS SHANAHAN IN THEIR PRIME?",
+    "youtube": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "jamesdeane130",
+    "conorshanahan79"
+   ],
+   "people": [
+    "James Deane",
+    "Conor Shanahan"
+   ],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "whatif"
+   },
+   "evergreen": "deane-shanahan-prime",
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "DEANE VS SHANAHAN IN THEIR PRIME?",
+   "photo": {
+    "mode": "auto",
+    "credit": "@formulad"
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
    "id": "pod-3fa7ee22a33c-11",
    "kind": "podcast_clip",
    "status": "ready",
@@ -12357,74 +12356,6 @@
    "rights": {
     "r": "geleend",
     "money": false
-   }
-  },
-  {
-   "id": "q-20261119-fd-or-dm",
-   "kind": "hook",
-   "status": "ready",
-   "post_at": "2026-12-06T07:30:00+00:00",
-   "posted_at": null,
-   "caption": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#formuladrift #driftmasters",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-fd-or-dm__1.png"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": null,
-   "check": null,
-   "check_reason": null,
-   "source": null,
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-11-19T21:24:02.125059+00:00",
-   "built": "2026-11-19T21:24:14.771061+00:00",
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "instagram": "2026-12-07T07:30:00+00:00",
-    "facebook": "2026-12-06T07:30:00+00:00"
-   },
-   "score": null,
-   "captions": {
-    "instagram": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #driftmasters #sidewayswire",
-    "facebook": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
-    "tiktok": "Two series, one weekend, one screen. Which one are you watching first? 👇\n#drift #formuladrift #driftmasters #sidewayswire",
-    "youtube_title": "FORMULA DRIFT OR DRIFT MASTERS?",
-    "youtube": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [],
-   "people": [],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": {
-    "type": "question"
-   },
-   "evergreen": "fd-or-dm",
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "FORMULA DRIFT OR DRIFT MASTERS?",
-   "photo": {
-    "mode": "auto",
-    "credit": "@formulad"
-   },
-   "rights": {
-    "r": "eigen",
-    "money": true
    }
   },
   {
@@ -12962,6 +12893,74 @@
    }
   },
   {
+   "id": "q-20261119-fd-or-dm",
+   "kind": "hook",
+   "status": "ready",
+   "post_at": "2026-12-05T07:30:00+00:00",
+   "posted_at": null,
+   "caption": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#formuladrift #driftmasters",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-fd-or-dm__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": null,
+   "check_reason": null,
+   "source": null,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-11-19T21:24:02.125059+00:00",
+   "built": "2026-11-19T21:24:14.771061+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-05T07:30:00+00:00",
+    "facebook": "2026-12-05T07:30:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #driftmasters #sidewayswire",
+    "facebook": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
+    "tiktok": "Two series, one weekend, one screen. Which one are you watching first? 👇\n#drift #formuladrift #driftmasters #sidewayswire",
+    "youtube_title": "FORMULA DRIFT OR DRIFT MASTERS?",
+    "youtube": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [],
+   "people": [],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "question"
+   },
+   "evergreen": "fd-or-dm",
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "FORMULA DRIFT OR DRIFT MASTERS?",
+   "photo": {
+    "mode": "auto",
+    "credit": "@formulad"
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
    "id": "pod-5687ca1c5a65-10",
    "kind": "podcast_clip",
    "status": "ready",
@@ -13191,74 +13190,6 @@
    "rights": {
     "r": "geleend",
     "money": false
-   }
-  },
-  {
-   "id": "q-20261119-omt-scrapped",
-   "kind": "hook",
-   "status": "ready",
-   "post_at": "2026-12-04T07:30:00+00:00",
-   "posted_at": null,
-   "caption": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\n#formuladrift #drift",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/q-20261119-omt-scrapped__1.png"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": null,
-   "check": null,
-   "check_reason": null,
-   "source": null,
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-11-19T21:24:02.124930+00:00",
-   "built": "2026-11-19T21:24:15.323436+00:00",
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "instagram": "2026-12-05T07:30:00+00:00",
-    "facebook": "2026-12-04T07:30:00+00:00"
-   },
-   "score": null,
-   "captions": {
-    "instagram": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
-    "facebook": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
-    "tiktok": "Best drama in the sport, or the reason events run late? Be honest 👇\n#drift #formuladrift #sidewayswire",
-    "youtube_title": "SHOULD ONE MORE TIMES BE SCRAPPED?",
-    "youtube": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [],
-   "people": [],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": {
-    "type": "debate"
-   },
-   "evergreen": "omt-scrapped",
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "SHOULD ONE MORE TIMES BE SCRAPPED?",
-   "photo": {
-    "mode": "auto",
-    "credit": "@formulad"
-   },
-   "rights": {
-    "r": "eigen",
-    "money": true
    }
   },
   {
@@ -13587,6 +13518,74 @@
    }
   },
   {
+   "id": "q-20261119-omt-scrapped",
+   "kind": "hook",
+   "status": "ready",
+   "post_at": "2026-12-03T07:30:00+00:00",
+   "posted_at": null,
+   "caption": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\n#formuladrift #drift",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/q-20261119-omt-scrapped__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": null,
+   "check_reason": null,
+   "source": null,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-11-19T21:24:02.124930+00:00",
+   "built": "2026-11-19T21:24:15.323436+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-03T07:30:00+00:00",
+    "facebook": "2026-12-03T07:30:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
+    "facebook": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
+    "tiktok": "Best drama in the sport, or the reason events run late? Be honest 👇\n#drift #formuladrift #sidewayswire",
+    "youtube_title": "SHOULD ONE MORE TIMES BE SCRAPPED?",
+    "youtube": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [],
+   "people": [],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "debate"
+   },
+   "evergreen": "omt-scrapped",
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "SHOULD ONE MORE TIMES BE SCRAPPED?",
+   "photo": {
+    "mode": "auto",
+    "credit": "@formulad"
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
    "id": "q-20261119-style-or-grip",
    "kind": "hook",
    "status": "ready",
@@ -13615,7 +13614,6 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "instagram": "2026-12-03T07:30:00+00:00",
     "facebook": "2026-12-02T19:30:00+00:00"
    },
    "score": null,
@@ -14274,15 +14272,18 @@
   {
    "id": "2026-11-26-rumor-jimmy-oakes-fd-2027",
    "kind": "hook",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-01T07:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-01T07:31:50.352156+00:00",
    "caption": "Jimmy Oakes has been building a pro-level 2JZ 240SX and said last year that going pro in Formula DRIFT is on his radar. Nothing is confirmed yet for 2027.\n\nWould you want to see him on the FD grid? 👇\n\nSource: Jimmy Oakes on The Circle of Drift podcast, via Drifted",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-4/2026-11-26-rumor-jimmy-oakes-fd-2027__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "facebook": "dry-run",
+    "instagram": "dry-run"
+   },
    "credit": null,
    "check": false,
    "check_reason": "gerucht: klopt de basis? dan goedkeuren",
@@ -76815,7 +76816,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 2,
+   "posted": 3,
    "mix": {
     "eigen": 9,
     "toestemming": 0,
