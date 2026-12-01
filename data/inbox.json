@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:32:02.444696+00:00",
+ "updated": "2026-12-01T09:46:21.872368+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -977,7 +977,7 @@
     }
    ],
    "scout": {
-    "score": 16,
+    "score": 15,
     "why": [
      "bekende rijder",
      "ruis"
@@ -1005,7 +1005,7 @@
     }
    ],
    "scout": {
-    "score": 41,
+    "score": 40,
     "why": [
      "bekende rijder"
     ],
@@ -1114,7 +1114,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -1247,7 +1247,7 @@
     }
    ],
    "scout": {
-    "score": 21,
+    "score": 20,
     "why": [],
     "skip": false,
     "feature": false
@@ -1435,7 +1435,7 @@
     }
    ],
    "scout": {
-    "score": 49,
+    "score": 48,
     "why": [
      "kalender",
      "bekende rijder"
@@ -2560,8 +2560,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2602,14 +2603,15 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 12,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
