@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:16:35.855524+00:00",
+ "updated": "2026-12-01T00:31:42.651946+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-12-01T00:16:30.950117+00:00",
+ "collected": "2026-12-01T00:31:38.055856+00:00",
  "instagram": true,
  "sources": [
   {
@@ -42,9 +42,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -154,9 +153,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -176,7 +174,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 8,
+   "items": 13,
    "how": "feed"
   },
   {
@@ -203,8 +201,9 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -216,9 +215,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
   },
   {
    "source": "Google News",
@@ -831,6 +829,23 @@
    ]
   },
   {
+   "title": "D1 Next Fuji Series Rd2 結果",
+   "series": "D1GP",
+   "buzz": 1,
+   "published": "2026-12-01T00:29:50+00:00",
+   "items": [
+    {
+     "source": "D1 Grand Prix (D1GP)",
+     "title": "D1 Next Fuji Series Rd2 結果",
+     "url": "https://d1gp.co.jp/27555/",
+     "kind": "article",
+     "published": "2026-12-01T00:29:50+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
    "title": "Take me back to the mountains! #driftappalachia",
    "series": "FD",
    "buzz": 1,
@@ -842,6 +857,23 @@
      "url": "https://www.instagram.com/reel/DgYng4ATXSW/",
      "kind": "instagram",
      "published": "2026-11-30T23:47:04+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "That win felt SOOOOO GOOD!!!!",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-11-30T22:56:34+00:00",
+   "items": [
+    {
+     "source": "@hateleydrift",
+     "title": "That win felt SOOOOO GOOD!!!!",
+     "url": "https://www.instagram.com/reel/DgYhm-HSU6x/",
+     "kind": "instagram",
+     "published": "2026-11-30T22:56:34+00:00",
      "media_url": null,
      "media_type": "VIDEO"
     }
@@ -1732,23 +1764,6 @@
    ]
   },
   {
-   "title": "¿Quién más está desacuerdo? 🤩",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-28T00:56:47+00:00",
-   "items": [
-    {
-     "source": "@luislanz8",
-     "title": "¿Quién más está desacuerdo? 🤩",
-     "url": "https://www.instagram.com/reel/DgRA7G8xlML/",
-     "kind": "instagram",
-     "published": "2026-11-28T00:56:47+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNTt1u44PUbv-l2p7W-krdCyxh6rv7VSsID6k2IGsKMjkieNDFRfXtgwcttX0_xXmaOTeA1NWY86jAGXh8Rb9XHn7xmMib8g5uE17k.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=tySILCuCApIQ7kNvwFpgeMn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ1NDg1MDI0MzQwMjU3MSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=8627c2f04aaf15f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zRDAyNDkyRThFQkY0NDI4QjAzRTBEODY1RDZCQ0FCQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc1RDRGNUNGQzRFODRBREVBMjU2NzFEOEIwODYyRjdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW7az_tsuVBRUCKAJDMywXQCwhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=fMtuBOg_PGtqJEZmwCzbew&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVL0dJBOdRAAg1mrAy3nPyqUjoKFawX0UgUR5MXIfT1RQ&oe=6B0C1240",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
    "title": "Drift Price Today | DRIFT to ZAR Live Price, Market Cap & Chart",
    "series": "FD + DM",
    "buzz": 1,
@@ -1777,23 +1792,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tRDBzTzZzS1Z6eUVhWkl2WFNUWFVSWXhBa3ZmTjBHYi1Hc2JlemtlcnlUczZ0LVdhYXdLcTNlRll0bm1mU29iNzhXcDVJRklOTGlmNG1iU3VacGhpT0pGQkVxcGdDZlXSAWxBVV95cUxOSkZwUXJmNGsyVlNKZ2xJeW1QcW9KaUthUnJDRW1DZjRSVW9MalhxY2hTakFHOUpWV0NNLUdvaHl0OXRFYkJlNXZudjBpT1N1VVFTY2tmRXZLX3hNSnhYMnFMZFM2RWxDbk5JRzQ?oc=5",
      "kind": "article",
      "published": "2026-11-26T13:36:40+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Can You Build the Perfect Crew? Drift Scrappers Demo Is Out Now",
-   "series": "FD + DM",
-   "buzz": 1,
-   "published": "2026-11-26T09:28:35+00:00",
-   "items": [
-    {
-     "source": "Google News · Yahoo Tech",
-     "title": "Can You Build the Perfect Crew? Drift Scrappers Demo Is Out Now",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWd3d1F5TG9sc2pBRzRsSkc0SF9zUFlqdXZxUzZHMWpxelFGVG9SWnJTRDZKaURMdTFZTE0yV2FFUHVkS1VJQU53WHIzeXZQdDBrM2h3WWtObW1MSDQ5QTd2WWNLeGpfTjQwUnJ3RmFmV0VUUmFsdnU5ejZ5T3BIN3d2Rm5fVHhSY3BEWmdXdkg0dw?oc=5",
-     "kind": "article",
-     "published": "2026-11-26T09:28:35+00:00",
      "media_url": null,
      "media_type": null
     }
