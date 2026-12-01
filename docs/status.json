@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T06:16:19.640543+00:00",
+ "updated": "2026-12-01T06:31:58.901494+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 854,
+  "ready": 853,
   "skipped": 75,
   "check": 6,
-  "music": 2,
-  "posted": 3
+  "posted": 4,
+  "music": 2
  },
- "collected": "2026-12-01T06:16:15.682772+00:00",
+ "collected": "2026-12-01T06:31:54.569567+00:00",
  "instagram": true,
  "sources": [
   {
@@ -35,9 +35,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -154,8 +153,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -174,8 +174,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -14412,15 +14413,18 @@
   {
    "id": "2026-11-26-conor-and-jack-shanahan-drove-cusco-racing-toyot",
    "kind": "hook",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-01T06:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-01T06:31:57.587242+00:00",
    "caption": "Guest entry, first time in the CUSCO GR Corolla, and a win: Conor Shanahan beat Naoki Nakamura in the wet final of D1GP Round 10 at Tokyo Drift, Odaiba. Brother Jack raced the sister car. 🇮🇪🇯🇵\n\nSource: D1 Grand Prix\n\nPhoto: @formulad",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/2026-11-26-conor-and-jack-shanahan-drove-cusco-racing-toyot__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "dry-run",
+    "facebook": "dry-run"
+   },
    "credit": null,
    "check": null,
    "check_reason": null,
@@ -76809,7 +76813,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 0,
+   "posted": 1,
    "mix": {
     "eigen": 9,
     "toestemming": 0,
