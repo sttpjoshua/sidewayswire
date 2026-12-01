@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:31:44.105736+00:00",
+ "updated": "2026-12-01T08:46:45.051414+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 852,
@@ -8,7 +8,7 @@
   "posted": 6,
   "music": 2
  },
- "collected": "2026-12-01T08:31:38.617837+00:00",
+ "collected": "2026-12-01T08:46:38.667044+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,14 +36,14 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 9,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "how": "feed"
   },
   {
@@ -155,7 +155,7 @@
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -176,14 +176,15 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 12,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -209,15 +210,15 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
   },
   {
    "source": "Google News",
@@ -292,6 +293,15 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVTdrZEluVFN5dGtmMkMyQm90UFFycmhpVUtILUc4YTVyR1lvMkVkaWNtWTI0TmdET3hJemI5c1hEa1V6VVpSSVRtay1EclBIMFJGMUNGY3Raby1IQm0wWmpSQmtQRWl3LUNfSExEZ2RkUFl1anhvRnIxZXdKOGhpT21rQmJWbzNMNmRRSURRWENLRzJp?oc=5",
      "kind": "article",
      "published": "2026-11-30T09:13:57+00:00",
+     "media_url": null,
+     "media_type": null
+    },
+    {
+     "source": "Google News · NBC Sports Boston",
+     "title": "Three Celtics concerns amid a maddening stretch of losses",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZi13dGZCZ1pMa3lnUWNJbDFqdGN6TEZPRE9NSU9fQUN0TzVTSTh3d1h1LTVqWk5vU18zdTVvNG53QUN6YXV1TnZPd1NweTBQTFYxbnpLM3J1ZkhHcmtlbTluN2dra3pkWEVsdmdBcTZoc1NNN1V2eE5LU2NuaE9NZmhqOWthVWlJVHpfczd0cTRMd0pCbWN4VFB0eWJZS3lPdC1uOE0wWWlpeUt2Z3fSAbYBQVVfeXFMTnBQWHFaVWFzNUFGcU0tQldSeWVyU3d5a3dIemtxVExnRUZUQkNOVUZFakN0am9FLUVxVzI3MUlPWF8tM24xTXJwT3Fnd256LW1PY2stS0FhSHBGV0VXMzdjWmNUNy1xYzdlV1VkWl9wX0hLVFhqTnNYZU1nd3d5N3gxQm5yWDFzczY4TFE3Ti10SmstdG5xcnJLYW56Um8zbkp1LTVqY08zS0RoU0FuRUNWeDgzNnc?oc=5",
+     "kind": "article",
+     "published": "2026-11-30T12:07:03+00:00",
      "media_url": null,
      "media_type": null
     },
