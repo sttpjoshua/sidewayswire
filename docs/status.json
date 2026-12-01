@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T07:01:48.407924+00:00",
+ "updated": "2026-12-01T07:16:26.469021+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 853,
+  "ready": 852,
   "skipped": 75,
   "check": 6,
-  "posted": 4,
+  "posted": 5,
   "music": 2
  },
- "collected": "2026-12-01T07:01:43.016721+00:00",
+ "collected": "2026-12-01T07:16:20.555589+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,14 +21,16 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -172,7 +174,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 8,
+   "items": 14,
    "how": "feed"
   },
   {
@@ -220,8 +222,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   }
  ],
  "inbox": [
@@ -14341,15 +14344,18 @@
   {
    "id": "2026-11-26-formula-drift-announces-2027-schedule-with-excit",
    "kind": "breaking",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-01T07:15:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-01T07:16:24.747354+00:00",
    "caption": "Formula DRIFT is back at Englishtown and fans can see both PRO and PROSPEC finals in Las Vegas.\n\nSource: Formula DRIFT\n\nPhoto: @formulad",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/2026-11-26-formula-drift-announces-2027-schedule-with-excit__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "dry-run",
+    "facebook": "dry-run"
+   },
    "credit": null,
    "check": null,
    "check_reason": null,
@@ -76809,7 +76815,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 1,
+   "posted": 2,
    "mix": {
     "eigen": 9,
     "toestemming": 0,
