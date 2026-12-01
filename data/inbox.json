@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:16:22.420353+00:00",
+ "updated": "2026-12-01T04:31:31.995611+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -29,7 +29,7 @@
     }
    ],
    "scout": {
-    "score": 52,
+    "score": 51,
     "why": [
      "kalender",
      "2 bronnen"
@@ -886,7 +886,7 @@
     }
    ],
    "scout": {
-    "score": 8,
+    "score": 7,
     "why": [
      "Japans"
     ],
@@ -1699,7 +1699,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "bekende rijder"
     ],
@@ -1753,7 +1753,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -1886,7 +1886,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2453,7 +2453,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -2557,8 +2557,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2584,9 +2585,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
@@ -2599,7 +2599,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 8,
    "how": "feed"
   },
   {
