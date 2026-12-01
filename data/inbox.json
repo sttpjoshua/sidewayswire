@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:01:40.759888+00:00",
+ "updated": "2026-12-01T11:16:37.159978+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -66,7 +66,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "2 bronnen"
     ],
@@ -870,7 +870,7 @@
     }
    ],
    "scout": {
-    "score": 71,
+    "score": 70,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -898,7 +898,7 @@
     }
    ],
    "scout": {
-    "score": 26,
+    "score": 25,
     "why": [],
     "skip": false,
     "feature": false
@@ -1380,7 +1380,7 @@
     }
    ],
    "scout": {
-    "score": 54,
+    "score": 53,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1408,7 +1408,7 @@
     }
    ],
    "scout": {
-    "score": 35,
+    "score": 34,
     "why": [
      "bekende rijder"
     ],
@@ -1463,7 +1463,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -1679,7 +1679,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2469,8 +2469,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -2581,7 +2582,7 @@
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2602,7 +2603,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 14,
    "how": "feed"
   },
   {
@@ -2629,20 +2630,23 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
