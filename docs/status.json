@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:16:55.690737+00:00",
+ "updated": "2026-12-01T05:31:35.794838+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-12-01T05:16:49.666154+00:00",
+ "collected": "2026-12-01T05:31:31.855428+00:00",
  "instagram": true,
  "sources": [
   {
@@ -182,8 +182,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
