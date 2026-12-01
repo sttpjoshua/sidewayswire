@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:31:49.864462+00:00",
+ "updated": "2026-12-01T01:46:20.850509+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-12-01T01:31:43.344924+00:00",
+ "collected": "2026-12-01T01:46:15.943746+00:00",
  "instagram": true,
  "sources": [
   {
@@ -133,8 +133,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -827,6 +828,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Celebrate your wins no matter how small they are. The damage tally at thelzcompound is unbelievably high - but I’m thankful that the cars all made it through safely. Uploaded a video with a small upda",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-01T01:12:02+00:00",
+   "items": [
+    {
+     "source": "@adam_lz",
+     "title": "Celebrate your wins no matter how small they are. The damage tally at thelzcompound is unbelievably high - but I’m thankful that the cars all made it through safely. Uploaded a video with a small upda",
+     "url": "https://www.instagram.com/p/DgYxUdZFtE0/",
+     "kind": "instagram",
+     "published": "2026-12-01T01:12:02+00:00",
+     "media_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/935866123_18658090297004585_2385877620882914734_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SbH3K6AeZPkQ7kNvwEOJYK8&_nc_oc=AdqB72724FEEFp6W9OogWpZdXC6miFJ_5Rr7MucDz03Ff0mAS06HBUy6fPSICNrz66I&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7AF5V7M9ykaKD_vxRc4prA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUH1TXudGZBRFV7BYOQklC_iq5YFJpEOn2w5yLzFSnGpQ&oe=6B13FF61",
+     "media_type": "CAROUSEL_ALBUM"
     }
    ]
   },
@@ -1745,23 +1763,6 @@
      "published": "2026-11-28T17:34:41+00:00",
      "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/932870127_18641248489025021_3738617008002607298_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=r5kuXovu4AMQ7kNvwHQoJRT&_nc_oc=AdpV29Ijud2q1MEm7Wg3FKewtMf0dHDrSHHNXgUHYfoHFb0t7hgLmmssDvVp_UJPAcI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=DVyto2v1B4Km_ZbiQQ2cPw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWpviDhA1iRd9tmWcUzSfjkiezfSb35meNgTA0Sve_8wQ&oe=6B10EC8F",
      "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "$3,000 transmission. Cut in half. 😂 #s15 #rotary #13b #jdm #formuladrift",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-28T17:30:01+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "$3,000 transmission. Cut in half. 😂 #s15 #rotary #13b #jdm #formuladrift",
-     "url": "https://www.instagram.com/reel/DgSvab-Aq8_/",
-     "kind": "instagram",
-     "published": "2026-11-28T17:30:01+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
     }
    ]
   },

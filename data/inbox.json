@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:31:43.344924+00:00",
+ "updated": "2026-12-01T01:46:15.943746+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -815,6 +815,34 @@
    }
   },
   {
+   "id": "6de447f3f872525e",
+   "title": "Celebrate your wins no matter how small they are. The damage tally at thelzcompound is unbelievably high - but I’m thankful that the cars all made it through safely. Uploaded a video with a small upda",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-12-01T01:46:11.654539+00:00",
+   "published": "2026-12-01T01:12:02+00:00",
+   "items": [
+    {
+     "source": "@adam_lz",
+     "title": "Celebrate your wins no matter how small they are. The damage tally at thelzcompound is unbelievably high - but I’m thankful that the cars all made it through safely. Uploaded a video with a small upda",
+     "url": "https://www.instagram.com/p/DgYxUdZFtE0/",
+     "kind": "instagram",
+     "published": "2026-12-01T01:12:02+00:00",
+     "media_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/935866123_18658090297004585_2385877620882914734_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SbH3K6AeZPkQ7kNvwEOJYK8&_nc_oc=AdqB72724FEEFp6W9OogWpZdXC6miFJ_5Rr7MucDz03Ff0mAS06HBUy6fPSICNrz66I&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7AF5V7M9ykaKD_vxRc4prA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUH1TXudGZBRFV7BYOQklC_iq5YFJpEOn2w5yLzFSnGpQ&oe=6B13FF61",
+     "media_type": "CAROUSEL_ALBUM"
+    }
+   ],
+   "scout": {
+    "score": 75,
+    "why": [
+     "uitslag",
+     "bekende rijder"
+    ],
+    "skip": false,
+    "feature": true
+   }
+  },
+  {
    "id": "a89d75f39d5b8a02",
    "title": "LZ Compound Flood - Rebuild Phase 1 Begins",
    "series": "FD",
@@ -912,7 +940,7 @@
     }
    ],
    "scout": {
-    "score": 20,
+    "score": 19,
     "why": [
      "bekende rijder",
      "ruis"
@@ -940,7 +968,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -1049,7 +1077,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "bekende rijder"
     ],
@@ -1157,7 +1185,7 @@
     }
    ],
    "scout": {
-    "score": 25,
+    "score": 24,
     "why": [],
     "skip": false,
     "feature": false
@@ -1345,7 +1373,7 @@
     }
    ],
    "scout": {
-    "score": 53,
+    "score": 52,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1400,7 +1428,7 @@
     }
    ],
    "scout": {
-    "score": 33,
+    "score": 32,
     "why": [
      "bekende rijder"
     ],
@@ -2274,33 +2302,6 @@
    }
   },
   {
-   "id": "fef9e284f890159d",
-   "title": "$3,000 transmission. Cut in half. 😂 #s15 #rotary #13b #jdm #formuladrift",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-11-28T18:16:28.422960+00:00",
-   "published": "2026-11-28T17:30:01+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "$3,000 transmission. Cut in half. 😂 #s15 #rotary #13b #jdm #formuladrift",
-     "url": "https://www.instagram.com/reel/DgSvab-Aq8_/",
-     "kind": "instagram",
-     "published": "2026-11-28T17:30:01+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ],
-   "scout": {
-    "score": 25,
-    "why": [
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "f81336077b01892a",
    "title": "when you just wanted to grow old together but he's already old 💔😂 #jokes #relationshiphumor #girlswholovecars",
    "series": "FD",
@@ -2551,8 +2552,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
