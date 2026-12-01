@@ -1,7 +1,7 @@
 [
  {
   "start": 3058.48,
-  "end": 3111.84,
+  "end": 3117.8,
   "kind": "battle",
   "people": [
    "Chris Forsberg",
@@ -15,7 +15,11 @@
   "credit": "@formulad",
   "status": "new",
   "by": "local",
-  "score_hint": 2
+  "score_hint": 2,
+  "run_end": 3111.84,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-0-30585-31178.mp4"
  },
  {
   "start": 3584.7,
@@ -38,11 +42,12 @@
    "end": 3611.04,
    "text": "BRANDON SECURES VICTORY?",
    "why": "lokale redactie"
-  }
+  },
+  "wait_name": "v2-yt8hwmxht0vcu-1-35847-36391.mp4"
  },
  {
   "start": 4068.42,
-  "end": 4158.4,
+  "end": 4158.42,
   "kind": "battle",
   "people": [
    "Jack Shanahan",
@@ -62,7 +67,11 @@
    "end": 4132.98,
    "text": "WHO ADVANCES IN ORLANDO?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 4158.4,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-2-40684-41584.mp4"
  },
  {
   "start": 4159.6,
@@ -80,11 +89,12 @@
   "credit": "@formulad",
   "status": "new",
   "by": "local",
-  "score_hint": 2
+  "score_hint": 2,
+  "wait_name": "v2-yt8hwmxht0vcu-3-41596-41784.mp4"
  },
  {
   "start": 4237.32,
-  "end": 4262.6,
+  "end": 4268.6,
   "kind": "battle",
   "people": [],
   "guest": "Formula DRIFT",
@@ -101,11 +111,15 @@
    "end": 4246.4,
    "text": "TECHNIQUE RIGHT FOR BRANDON?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 4262.6,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-4-42373-42686.mp4"
  },
  {
   "start": 4408.62,
-  "end": 4452.14,
+  "end": 4458.1,
   "kind": "battle",
   "people": [],
   "guest": "Formula DRIFT",
@@ -122,11 +136,15 @@
    "end": 4429.02,
    "text": "WHO SETS THE CAR AND FORGETS IT?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 4452.14,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-5-44086-44581.mp4"
  },
  {
   "start": 4572.02,
-  "end": 4606.94,
+  "end": 4612.9,
   "kind": "battle",
   "people": [
    "Cole Richards",
@@ -146,11 +164,15 @@
    "end": 4591.98,
    "text": "MATT FIELD PULLS HIM AROUND?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 4606.94,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-6-45720-46129.mp4"
  },
  {
   "start": 4816.26,
-  "end": 4864.76,
+  "end": 4870.8,
   "kind": "battle",
   "people": [
    "Adam LZ"
@@ -169,7 +191,11 @@
    "end": 4850.56,
    "text": "JAMES LETS ADAM GET AWAY?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 4864.76,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-7-48163-48708.mp4"
  },
  {
   "start": 5068.2,
@@ -193,7 +219,8 @@
    "end": 5122.24,
    "text": "WHO WILL LEAD THE RUN?",
    "why": "lokale redactie"
-  }
+  },
+  "wait_name": "v2-yt8hwmxht0vcu-8-50682-51237.mp4"
  },
  {
   "start": 5365.36,
@@ -214,11 +241,12 @@
    "end": 5373.34,
    "text": "IS HE ABLE TO KEEP UP?",
    "why": "lokale redactie"
-  }
+  },
+  "wait_name": "v2-yt8hwmxht0vcu-9-53654-53778.mp4"
  },
  {
   "start": 5413.98,
-  "end": 5476.46,
+  "end": 5503.98,
   "kind": "battle",
   "people": [
    "Matt Field",
@@ -238,7 +266,11 @@
    "end": 5461.04,
    "text": "WILL HE KEEP UP?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 5476.46,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-10-54140-55040.mp4"
  },
  {
   "start": 5477.0,
@@ -259,11 +291,12 @@
    "end": 5487.7,
    "text": "WHO GETS THE EDGE?",
    "why": "lokale redactie"
-  }
+  },
+  "wait_name": "v2-yt8hwmxht0vcu-11-54770-54903.mp4"
  },
  {
   "start": 5919.54,
-  "end": 6008.48,
+  "end": 6009.54,
   "kind": "battle",
   "people": [
    "Dylan Hughes"
@@ -282,11 +315,15 @@
    "end": 5986.86,
    "text": "WHO WILL MOVE ON?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 6008.48,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-12-59195-60095.mp4"
  },
  {
   "start": 7916.8,
-  "end": 7973.3,
+  "end": 8003.2,
   "kind": "battle",
   "people": [],
   "guest": "Formula DRIFT",
@@ -303,11 +340,15 @@
    "end": 7967.26,
    "text": "IS THIS THE OLD SCHOOL?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 7973.3,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-13-79168-80032.mp4"
  },
  {
   "start": 8120.68,
-  "end": 8193.72,
+  "end": 8199.7,
   "kind": "battle",
   "people": [
    "Jack Shanahan"
@@ -326,11 +367,15 @@
    "end": 8155.8,
    "text": "WHO WILL WIN THE CLOSE BATTLE?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 8193.72,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-14-81207-81997.mp4"
  },
  {
   "start": 8212.34,
-  "end": 8294.8,
+  "end": 8300.8,
   "kind": "battle",
   "people": [
    "Matt Field",
@@ -344,11 +389,15 @@
   "credit": "@formulad",
   "status": "new",
   "by": "local",
-  "score_hint": 2
+  "score_hint": 2,
+  "run_end": 8294.8,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-15-82123-83008.mp4"
  },
  {
   "start": 10438.54,
-  "end": 10510.0,
+  "end": 10528.54,
   "kind": "battle",
   "people": [],
   "guest": "Formula DRIFT",
@@ -365,7 +414,11 @@
    "end": 10495.08,
    "text": "WILL JAMES DEAN CATCH UP?",
    "why": "lokale redactie"
-  }
+  },
+  "run_end": 10510.0,
+  "result_done": 1,
+  "redo": false,
+  "wait_name": "v2-yt8hwmxht0vcu-16-104385-105285.mp4"
  },
  {
   "start": 10714.54,
@@ -386,6 +439,7 @@
    "end": 10729.28,
    "text": "UNANIMOUS DECISION?",
    "why": "lokale redactie"
-  }
+  },
+  "wait_name": "v2-yt8hwmxht0vcu-17-107145-107369.mp4"
  }
 ]
