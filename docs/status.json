@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:31:58.901494+00:00",
+ "updated": "2026-12-01T06:46:26.911353+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 853,
@@ -8,7 +8,7 @@
   "posted": 4,
   "music": 2
  },
- "collected": "2026-12-01T06:31:54.569567+00:00",
+ "collected": "2026-12-01T06:46:19.861436+00:00",
  "instagram": true,
  "sources": [
   {
@@ -35,8 +35,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -154,7 +155,7 @@
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "how": "feed"
   },
   {
@@ -182,7 +183,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {

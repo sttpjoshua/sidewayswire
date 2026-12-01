@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:31:54.569567+00:00",
+ "updated": "2026-12-01T06:46:19.861436+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -1078,7 +1078,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "bekende rijder"
     ],
@@ -1132,7 +1132,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "kalender"
     ],
@@ -1510,7 +1510,7 @@
     }
    ],
    "scout": {
-    "score": -6,
+    "score": -7,
     "why": [
      "Japans"
     ],
@@ -1537,7 +1537,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "bekende rijder"
     ],
@@ -1699,7 +1699,7 @@
     }
    ],
    "scout": {
-    "score": 51,
+    "score": 50,
     "why": [
      "nieuwe auto",
      "bekende rijder"
@@ -2453,8 +2453,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2572,7 +2573,7 @@
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "how": "feed"
   },
   {
@@ -2600,7 +2601,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
