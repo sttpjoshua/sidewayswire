@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-01-driver-card-conor-shanahan",
+ "kind": "card",
+ "story": "DRIVER CARD #1 · CONOR SHANAHAN",
+ "title": "DRIVER CARD #1 · CONOR SHANAHAN",
+ "slides": [
+  {
+   "template": "driver_card.html",
+   "data": {
+    "badge": [
+     "FD",
+     "2026"
+    ],
+    "number": "",
+    "first": "CONOR",
+    "last": "SHANAHAN",
+    "sub": "TOYOTA GT86",
+    "tiles": [
+     [
+      "CHAMPIONSHIP",
+      "1ST"
+     ],
+     [
+      "POINTS",
+      224
+     ],
+     [
+      "WINS",
+      3
+     ],
+     [
+      "PODIUMS",
+      4
+     ],
+     [
+      "BEST FINISH",
+      "1ST"
+     ],
+     [
+      "AVG FINISH",
+      3.8
+     ]
+    ],
+    "strip": [
+     {
+      "n": 1,
+      "pos": 1
+     },
+     {
+      "n": 2,
+      "pos": 8
+     },
+     {
+      "n": 3,
+      "pos": null
+     },
+     {
+      "n": 4,
+      "pos": 3
+     },
+     {
+      "n": 6,
+      "pos": 1
+     },
+     {
+      "n": 7,
+      "pos": 1
+     },
+     {
+      "n": 8,
+      "pos": 9
+     }
+    ],
+    "nr": 1,
+    "partial": true
+   }
+  }
+ ],
+ "caption": "Driver Card #1: Conor Shanahan 🃏\n\nFormula DRIFT 2026: 1st in the championship, 224 points, 3 wins, 4 podiums.\n\nCollect them all. Who should be next? 👇\n\n#formulad #formuladrift #drifting #sidewayswire",
+ "platforms": [
+  "instagram",
+  "facebook"
+ ],
+ "check": true,
+ "check_reason": "nieuw format Driver Card: kloppen de cijfers?",
+ "status": "check",
+ "created": "2026-12-01T05:02:04.641064+00:00",
+ "by": "formats",
+ "own_format": "card",
+ "want_at": "2026-12-01T17:30:00+00:00",
+ "people": [
+  "Conor Shanahan"
+ ],
+ "series": "FD",
+ "media": [
+  "docs/media/2026-12-01-driver-card-conor-shanahan/1.png"
+ ],
+ "problems": [],
+ "built": "2026-12-01T05:02:15.419568+00:00",
+ "qc": {
+  "hard": [],
+  "soft": [],
+  "at": "2026-12-01T05:02:15.764924+00:00"
+ }
+}
