@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:31:39.182810+00:00",
+ "updated": "2026-12-01T04:46:25.556393+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "music": 2,
   "posted": 3
  },
- "collected": "2026-12-01T04:31:31.995611+00:00",
+ "collected": "2026-12-01T04:46:19.833035+00:00",
  "instagram": true,
  "sources": [
   {
@@ -154,9 +154,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -168,8 +167,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
