@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:47:10.280242+00:00",
+ "updated": "2026-12-02T07:53:53.062412+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 849,
@@ -8,7 +8,7 @@
   "check": 7,
   "music": 2
  },
- "collected": "2026-12-02T07:46:54.256368+00:00",
+ "collected": "2026-12-02T07:53:52.682876+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,9 +21,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -36,7 +35,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -133,8 +132,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -160,28 +160,27 @@
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 5,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -924,6 +923,23 @@
    ]
   },
   {
+   "title": "¿Y si esas señales que aparecen en tu camino no son casualidad?",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-01T21:40:40+00:00",
+   "items": [
+    {
+     "source": "@luislanz8",
+     "title": "¿Y si esas señales que aparecen en tu camino no son casualidad?",
+     "url": "https://www.instagram.com/reel/Dga92mixLSW/",
+     "kind": "instagram",
+     "published": "2026-12-01T21:40:40+00:00",
+     "media_url": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQO6nQ9O_WSW6kylmuq_5f3rkXts3f1W7cY6p0TuEEUDJRAv6LToBuybv9c8N74FgK5o4AAx7BSI83VZpP2_N3Wwvr_Un-hu-b2y83o.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=Fd4zHUZMQoMQ7kNvwEHryJu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzA0MTc2MjAyMjgzNjc0NiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3521cd24414271c2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wRjAzMTM4QUREOTA0NDZEOTYyODg2MDJFRjc2NEZBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0M4QURFMTZGNzAwRTQxMEY5RDZDOTZBMDdEMDVGODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaUqOaN7Z3nChUCKAJDMywXQDBVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=x5GoW8_bmdXCwKLBO5Wr_A&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3EAL7StrID1BSRRF-7E7Sf9DFTbAP11b3Y4rm1XWkXXbvDWIAA_1ZpXQaPTu8YlN2qivLbmcr7BZN0j-gEJz0u-PMviOso4AfQWs1qy7Tr-NP-lFXO9lLG8RjosE6VPPeWX&oh=00_AQVn_jvOyyBNfNFwoQ6HKhzdgLFeDLR1Mogfvvn__FLv_w&oe=6B11BEA8",
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
    "title": "I’m waiting … 😮‍💨 ",
    "series": "FD",
    "buzz": 1,
@@ -936,6 +952,23 @@
      "kind": "instagram",
      "published": "2026-12-01T21:33:34+00:00",
      "media_url": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQNKerjRvyjFT5oFdYO7c4ldFfo21KnxmD84U3ELnEAghatNOUFn9NC0aLHhljYOhrGUEzbUeC5865ums0RDRD4dTPOhKr5_FAQbRxw.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=Dke-KshGKd4Q7kNvwGroM3r&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAyMjgzMDk5NTA1NDcwMCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f65f1e722b93354e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNDQyQTBDRjdDQ0I0RjExQjQ1OENBRjFCNEFCMzhGQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYwRUI0QTAxNTlBQTRENThBNTc2RUYyMUYzODg2NTM4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYgbWuofCXBxUCKAJDMywXQCJZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ilNhbiwJh_cb_Fkm6JSesw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwwp2KgmFezczBHaZVLlyI3Lgd-unOJMRmU5d3wGIpbMcmdFieyzG1XWQqQZ5kWuYiTefvMpsJJ240ILkH5E-fxb_WkREf32dMESoxqY7rCKzXtf3HRNrADNEROd5qTZqiva&oh=00_AQXaQoYwLRN_CCh6aAtm5sD-6LUGDaztZOc3zWtj0HGA7g&oe=6B11B4FB",
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "It’s the off season but she’s ready to rip in 2027! Just a small refresh to the drivetrain, body panels, and the new livery. The new formulad schedule was released and formuladriftprospec season doesn",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-01T21:27:25+00:00",
+   "items": [
+    {
+     "source": "@mattshulmannnn",
+     "title": "It’s the off season but she’s ready to rip in 2027! Just a small refresh to the drivetrain, body panels, and the new livery. The new formulad schedule was released and formuladriftprospec season doesn",
+     "url": "https://www.instagram.com/reel/Dga7PL3JAIH/",
+     "kind": "instagram",
+     "published": "2026-12-01T21:27:25+00:00",
+     "media_url": null,
      "media_type": "VIDEO"
     }
    ]
@@ -1740,57 +1773,6 @@
    ]
   },
   {
-   "title": "MaXpeedingrods Strengthens U.S. Motorsport Connections Through US Drift Circuit Partnership",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-29T15:25:00+00:00",
-   "items": [
-    {
-     "source": "Google News · PRWeb",
-     "title": "MaXpeedingrods Strengthens U.S. Motorsport Connections Through US Drift Circuit Partnership",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZTc1SmN6QWd5ZTZCY25ha0FHeG9IMFlEaldOaEZCbTU2QTFKQVlvcHR0MHpzcmdDZk1zZXFRTHdQU3VweDZwWWF2a0tMa1VvOVNFVEhtX0lvbGRDSmVEbzBhb1dNU0ZzanBYWEpBNDFvUlk0RHVJNE1iZUpUcEo3OTh1eW13TzVnTUdKRjd5R1JvcWFRS2lnZHhNZjRFWk9KZW1uRWJNNlNZel9EWTdINHJQZTNsREZqb09icmFKczNmZFpNWVQ1ZFlEU3VIcVRy?oc=5",
-     "kind": "article",
-     "published": "2026-11-29T15:25:00+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "These deals are on fire 🔥 at FitmentIndustries.com",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-29T15:00:08+00:00",
-   "items": [
-    {
-     "source": "@xtremecjz",
-     "title": "These deals are on fire 🔥 at FitmentIndustries.com",
-     "url": "https://www.instagram.com/reel/DgVGlyayPxK/",
-     "kind": "instagram",
-     "published": "2026-11-29T15:00:08+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "I asked for help with the gauges and this is what I got 😂🔧 #cars #shoplife #formuladrift",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-29T14:30:05+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "I asked for help with the gauges and this is what I got 😂🔧 #cars #shoplife #formuladrift",
-     "url": "https://www.instagram.com/reel/DgU-ljps8Ml/",
-     "kind": "instagram",
-     "published": "2026-11-29T14:30:05+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
    "title": "Racing instinct, Apex Drift Zero demo released",
    "series": "FD + DM",
    "buzz": 1,
@@ -1802,6 +1784,23 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xbDY5Rno1NC0xUlE0MlNQOUd1OXFEQ0FCcFZNRnVsZ1JnNzRWTXRMV3NoOWRPbkVEd0hTM2h5Z3EtY1JYdWZGeUFnMnNhUFVMNHdGMDRENG9jb29N?oc=5",
      "kind": "article",
      "published": "2026-11-29T03:55:35+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Beneath Istanbul: Exploring the Ancient Şerefiye Cistern",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-11-27T22:06:58+00:00",
+   "items": [
+    {
+     "source": "Google News · Drift Travel Magazine",
+     "title": "Beneath Istanbul: Exploring the Ancient Şerefiye Cistern",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5USVFDM256bnpEWV90cnRhTjZaRG1SeTNPZW1vMXhjaEJPZkd6ZEJ6QlVyRWNNZEExT1B1VmNodTlBSXhYTXRPMERmSlNFek5vcmZFa0hlWnNxdHNOYVZpUFVzdlU0M0d3Q3I4ctIBckFVX3lxTFBpUXZuSnE4Mlc5MHFTejFzOFlJOG1YTGhLU21SazMyaWQtTzJHOE9qWUlsQXJtOG9oUkVrVmg4OHdwTE9jZ0NXR3NrV1p4MUxpQU9TOWI3OC1WSjFIcHhucklzWnRXNkdITWZqbW1XbjlRZw?oc=5",
+     "kind": "article",
+     "published": "2026-11-27T22:06:58+00:00",
      "media_url": null,
      "media_type": null
     }
