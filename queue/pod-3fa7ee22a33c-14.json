@@ -1,7 +1,7 @@
 {
  "id": "pod-3fa7ee22a33c-14",
  "kind": "podcast_clip",
- "status": "ready",
+ "status": "posted",
  "slides": [],
  "title": "HOW HE PITCHED MATT FIELD",
  "video": "docs/media/pod-3fa7ee22a33c-14/clip.mp4",
@@ -67,5 +67,12 @@
   "hard": [],
   "soft": [],
   "at": "2026-11-26T19:31:44.193767+00:00"
- }
+ },
+ "results": {
+  "instagram": "dry-run",
+  "facebook": "dry-run",
+  "tiktok": "dry-run",
+  "youtube": "dry-run"
+ },
+ "posted_at": "2026-12-02T07:47:05.229609+00:00"
 }

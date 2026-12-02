@@ -3,10 +3,17 @@
   "calendar:2026-W49": "skip: geen events deze week",
   "month:FD:2026-11": "skip: geen ronde deze maand",
   "month:DM:2026-11": "skip: geen ronde deze maand",
-  "card:2026-12-01": "2026-12-01-driver-card-conor-shanahan"
+  "card:2026-12-01": "2026-12-01-driver-card-conor-shanahan",
+  "question:2026-W49": "2026-12-02-question-of-the-week",
+  "stat:2026-12-02": "2026-12-02-stat-of-the-week"
  },
- "questions_used": [],
+ "questions_used": [
+  "What's the greatest drift car of all time?"
+ ],
  "cards_done": [
   "FD:Conor Shanahan"
+ ],
+ "stats_used": [
+  "Conor Shanahan:FD CHAMPION POINTS:2026"
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-02-question-of-the-week",
+ "kind": "question",
+ "story": "QUESTION OF THE WEEK",
+ "title": "QUESTION OF THE WEEK",
+ "slides": [
+  {
+   "template": "q_ask.html",
+   "data": {
+    "week": "49",
+    "question": "WHAT'S THE GREATEST DRIFT CAR OF ALL TIME?",
+    "qsize": 118
+   }
+  }
+ ],
+ "caption": "Question of the week: What's the greatest drift car of all time? 👇\n\nDrop your answer in the comments. The most liked answers are in Saturday's post, with your name on it.\n\n#drift #drifting #formulad #driftmasters #sidewayswire",
+ "platforms": [
+  "instagram",
+  "facebook"
+ ],
+ "check": true,
+ "check_reason": "nieuw format Vraag van de week: check jij eerst",
+ "status": "check",
+ "created": "2026-12-02T07:46:54.604449+00:00",
+ "by": "formats",
+ "own_format": "question",
+ "want_at": "2026-12-02T19:30:00+00:00",
+ "question": "What's the greatest drift car of all time?",
+ "week": "2026-W49",
+ "media": [
+  "docs/media/2026-12-02-question-of-the-week/1.png"
+ ],
+ "problems": [],
+ "built": "2026-12-02T07:46:57.079919+00:00",
+ "qc": {
+  "hard": [],
+  "soft": [],
+  "at": "2026-12-02T07:46:57.716766+00:00"
+ }
+}
