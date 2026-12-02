@@ -28,7 +28,7 @@
   "instagram",
   "facebook"
  ],
- "status": "posted",
+ "status": "ready",
  "created": "2026-11-26T20:55:58.302340+00:00",
  "source": "https://news.formulad.com/2026/fd-news/formula-drift-announces-2027-schedule-with-exciting-venue-updates/",
  "fresh_hours": 120,
@@ -51,15 +51,5 @@
   "youtube": "Formula DRIFT is back at Englishtown and fans can see both PRO and PROSPEC finals in Las Vegas.\n\nSource: Formula DRIFT\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #sidewayswire"
  },
  "collaborators": [],
- "urgency": 24,
- "plan": {
-  "instagram": "2026-12-02T14:50:00+00:00",
-  "facebook": "2026-12-02T14:50:00+00:00"
- },
- "post_at": "2026-12-02T14:50:00+00:00",
- "results": {
-  "instagram": "ERROR 400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841475791132688/media",
-  "facebook": "ERROR 400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1512717541920881/photos"
- },
- "posted_at": "2026-12-02T15:01:40.644059+00:00"
+ "urgency": 24
 }

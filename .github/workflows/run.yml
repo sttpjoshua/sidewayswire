@@ -8,7 +8,7 @@ concurrency: { group: data, cancel-in-progress: false }
 permissions: { contents: write }
 env:
   LC_DRY_RUN: ${{ vars.LC_DRY_RUN || '0' }}      # live since 2 Dec 2026 (Joshua); repo variable LC_DRY_RUN=1 pauses posting
-  PAGES_URL: ${{ vars.PAGES_URL }}
+  PAGES_URL: ${{ vars.PAGES_URL || 'https://sttpjoshua.github.io/sidewayswire' }}
   GH_TOKEN: ${{ github.token }}
   MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
   META_TOKEN: ${{ secrets.META_TOKEN }}
