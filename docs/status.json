@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-02T20:16:57.212624+00:00",
+ "updated": "2026-12-02T20:32:26.733678+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 855,
+  "ready": 854,
   "skipped": 76,
   "check": 7,
-  "posted": 2,
+  "posted": 3,
   "music": 2
  },
- "collected": "2026-12-02T20:16:49.239572+00:00",
+ "collected": "2026-12-02T20:31:54.817577+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,8 +21,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -160,8 +161,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -174,14 +176,15 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 11,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -878,6 +881,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "When your employee gets the keys to your drift car",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-02T20:28:24+00:00",
+   "items": [
+    {
+     "source": "@ryanhasinsta",
+     "title": "When your employee gets the keys to your drift car",
+     "url": "https://www.instagram.com/reel/DgdaBKWplfy/",
+     "kind": "instagram",
+     "published": "2026-12-02T20:28:24+00:00",
+     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMGH_KVUIn2INKCauDpoNWa1pw-EyUNAsnrRy_HuLnPrzBVh31Ew2WGcTZW9R_EG7Ej4Xk6LgW6Fe5obVKCJM6rxWs07p5J5etF1FU.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=NQhGO3r20s4Q7kNvwGzZDWw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDc3MjY5OTczOTYyOTg3NiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6f17d442474cb44b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9FOUYyOTI3NDA0Q0E0OUVFOEJEMjhERDY5Mjg1NDcwOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlDRjVCQzAwNDJGNDQ4ODg4NzVDMEY1MDY4NDhBRjFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbopM2J2K_6EBUCKAJDMywXQEXEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=vaEORRBhxVauGy5R6URflA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2bWBX39hqp3nZ4VLihSPn5Z0vLh3Lk63d1RlDJzFAhIoRZyN8pvf3OP201SRnCjks7AAwLdn8rT8eYxG3g2wm342j0nVIFBqvQDD8dtyXduzco8HtNltr5p9GByqHEG_xWG&oh=00_AQVXK6NlVodek2T4gNbet5EHxZAfSi8rpROjYIBQdo29Hw&oe=6B124BA9",
+     "media_type": "VIDEO"
     }
    ]
   },
@@ -1795,23 +1815,6 @@
      "kind": "instagram",
      "published": "2026-11-29T21:48:37+00:00",
      "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPbpjk6YOtfnyEhI6FbX0YJXVLOTeuvBY7Oj7Ook05ynyXtTdSGEIyPJ8C6zARYbs3O_U-7jHpowf5T3vULpKmiJg8pwxNFTXGVUYk.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=ZOXav5nRQjAQ7kNvwE4ZCGL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM0OTUzMjgyMjI3NDUyMywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODg0LCJkdXJhdGlvbl9zIjozNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=14d09193219a9ff7&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9DRUQ4QUIxMEI1NUM0Mjc2ODg5ODQzRjRGMzNCRTdCM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q5QkQyQzg5ODNBNjRENDc5Q0I0REMxNUQxOTYyNzQ1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2h5TU57isCBUCKAJDMywXQEEMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZYiqAQA&_nc_gid=zUtfS6kRRyFa0rjaGiVB7Q&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXgp7ns4GnRAOaE5Y_tC3oFNcZgTZFRCJXchoB0lSWTlg&oe=6B0E7C65",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "Your one stop shop 👉 www.Moroso.com ",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-29T19:57:03+00:00",
-   "items": [
-    {
-     "source": "@rudyhansen119",
-     "title": "Your one stop shop 👉 www.Moroso.com ",
-     "url": "https://www.instagram.com/reel/DgVn4FpsfJ6/",
-     "kind": "instagram",
-     "published": "2026-11-29T19:57:03+00:00",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPiqE71KS9VnCLKgFfBfiBsnryuQHlBJFDLDxseM6zCuTzuN8hJMxrWXR9T3OlR1vDcNkNC_TdRwi19qIeGaJUVjSqroShv9RYl9lQ.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=3mWm5XCoInAQ7kNvwGeJ6jB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4Mzg5NjIwOTc4Mjk0MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=39c882d0c729d4be&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDI4MUMwOEMwQTA0MEZGQkRGNjlFMDlBM0Q2Q0QyNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JEQTUxNUIxRDQ5RDRBOTY5MzIxQzU3NTNENUQ1REQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa44uG21N_9BRUCKAJDMywXQEeu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=KmPgknP5gPf-fJd5cGcaWQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U26QUSYbsuLEVCEIlSSoFClZH24VbiCptHQoOwUaPwqGSR8rzwxOVbdkWR5c2m0CSvYXU4g5rg3TvftVT8L8yBN8zmDaAwE2_JO9AbXD2QsunFmNzP_hXDXXqOpEHAJvhnR0&oh=00_AQVZNI7kLb7wz9xhLIFFxw_MEVlsJ-4FfVY4YkBAxT3vyw&oe=6B0EA796",
      "media_type": "VIDEO"
     }
    ]
@@ -3170,7 +3173,120 @@
     "credit": "",
     "event": "MY ABANDONED JAPAN PROJECT CAR...",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 83.48,
+      "end": 101.98,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "REUNITING WITH FAVORITE CAR",
+      "quote": "and that's why I've come all the way here, to be reunited with one of my favorite cars that I own and hang out with all of my friends. This is Ebisu in Japan, my favorite place in the whole entire world. This fed up with all the boys. Is Grant explaining to Chelsea what Toe is? Yes, he is.",
+      "why": "Strong reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 138.12,
+      "end": 157.46,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "CAR CRASHED BEFORE",
+      "quote": "I'm a little bit nervous about the condition of the car, it's like I don't remember what it was like when I left, but I remember crashing at Togay and blowing up my intercooler and a few different things. So if you guys don't know I'm talking about you'll see it in just a few minutes because my cars in the area I literally become everybody's helper boy grants been trying to get big dents out of his door and it hasn't been very successful",
+      "why": "Surprising reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 168.1,
+      "end": 189.14,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "CAR COLOR DISPUTE",
+      "quote": "Can we go drive up there grant all of our cars episode are pretty beat up? You only see them a couple times in here What do you mean our cars are clean up? My cars are, Yeah, it's kind of brand new looking. What do you mean no way? You got an old paint job, a body kit, wide body. Wide body? British racing green? No. I should have painted it British racing green. No, it's a red rocket, a little red, red paint job.",
+      "why": "Funny debate",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 202.94,
+      "end": 221.42,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "BULLYING",
+      "quote": "and Grant at the same time. We're gonna bully the shiz-hit out of you. Yeah, right. It's like you had one older brother that picked on you, now you got two. You guys ain't gonna be able to keep up, my little red rocket. I got nitrous in mind. You were on stock boost for two trips to the road. I had Psydex install some horsepower mods. Yeah, whatever, dude. I bet you did. Adam, you're on Power FC. I don't want to hear it.",
+      "why": "Emotional and competitive",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 248.74,
+      "end": 265.04,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "E36 CAR",
+      "quote": "No one's running away except for Adam because he pro monitored his car out But de nova brought over an e36 left-hand drive. I don't know how long that's been here thing It's been here for a minute. He's like the only person that's not on a similar car And after waiting for a few hours my car was finally delivered.",
+      "why": "Unique car setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 333.52,
+      "end": 350.08,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "TIRES ARE OLD",
+      "quote": "The tires are pretty old and dry rotted, but I don't know. It's a little hectic right now. I need to like calm down internally, sort the car, make sure it's good, go all the way back down, sort out all of our spares, put all of our stuff down. I forgot I bought all this stuff.",
+      "why": "Expresses uncertainty about car condition",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 374.62,
+      "end": 392.68,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "SMALL WHEEL HATE",
+      "quote": "It might look cool, but this is the smallest steering wheel I've ever driven with, and I absolutely hate it. So let's swap this out for the new 300 wheel. [\"All the Ola\"]",
+      "why": "Strong opinion on car setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 403.32,
+      "end": 425.08,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "SIMPLE CAR SETUP",
+      "quote": "It has the front bumper, side skirts, front fenders, rear overs, and it has a rear bumper on it, although it's not on it right now. We do have a rear bumper for the car. It's on Origin Lab wheels, and it's a very simple car. It still has the 1J. It just literally has a Boostie mod, so I'm making about a bar of Boost. Bride seats, some harnesses, no interior in the car,",
+      "why": "Reveals car's power setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yt12ek9clvcc8",
@@ -13926,81 +14042,11 @@
    }
   },
   {
-   "id": "q-20261119-style-or-grip",
-   "kind": "hook",
-   "status": "ready",
-   "post_at": "2026-12-05T07:30:00+00:00",
-   "posted_at": "2026-12-02T19:31:43.540321+00:00",
-   "caption": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\n#formuladrift #drift",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-style-or-grip__1.png"
-   ],
-   "problems": [],
-   "results": {
-    "facebook": "122114431821544525"
-   },
-   "credit": null,
-   "check": null,
-   "check_reason": null,
-   "source": null,
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-11-19T21:24:02.124751+00:00",
-   "built": "2026-11-19T21:24:15.946658+00:00",
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "instagram": "2026-12-07T07:30:00+00:00",
-    "facebook": "2026-12-05T07:30:00+00:00"
-   },
-   "score": null,
-   "captions": {
-    "instagram": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
-    "facebook": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
-    "tiktok": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n#drift #formuladrift #sidewayswire",
-    "youtube_title": "STYLE OR GRIP: WHAT SHOULD JUDGES REWARD?",
-    "youtube": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [],
-   "people": [],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": {
-    "type": "debate"
-   },
-   "evergreen": "style-or-grip",
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "STYLE OR GRIP: WHAT SHOULD JUDGES REWARD?",
-   "photo": {
-    "mode": "auto",
-    "credit": "@formulad"
-   },
-   "rights": {
-    "r": "eigen",
-    "money": true
-   }
-  },
-  {
    "id": "pod-5687ca1c5a65-0",
    "kind": "podcast_clip",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-02T20:30:00+00:00",
-   "posted_at": "2026-12-02T16:31:52.358663+00:00",
+   "posted_at": "2026-12-02T20:31:59.132307+00:00",
    "caption": "Adam LZ has picked up more Irish than you'd think. The Long Beach podium on the American who speaks fluent Irish slang.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#FormulaDRIFT #AdamLZ #JamesDeane #JackShanahan #sidewayswire",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-0__clip.mp4"
@@ -14008,7 +14054,8 @@
    "problems": [],
    "results": {
     "instagram": "17969078961236457",
-    "facebook": "1906650057186329"
+    "facebook": "1906650057186329",
+    "tiktok": "draft:v_inbox_file~v2.7714807073116243990"
    },
    "credit": "@formulad",
    "check": false,
@@ -14080,6 +14127,76 @@
    "rights": {
     "r": "geleend",
     "money": false
+   }
+  },
+  {
+   "id": "q-20261119-style-or-grip",
+   "kind": "hook",
+   "status": "ready",
+   "post_at": "2026-12-05T07:30:00+00:00",
+   "posted_at": "2026-12-02T19:31:43.540321+00:00",
+   "caption": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\n#formuladrift #drift",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-style-or-grip__1.png"
+   ],
+   "problems": [],
+   "results": {
+    "facebook": "122114431821544525"
+   },
+   "credit": null,
+   "check": null,
+   "check_reason": null,
+   "source": null,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-11-19T21:24:02.124751+00:00",
+   "built": "2026-11-19T21:24:15.946658+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-07T07:30:00+00:00",
+    "facebook": "2026-12-05T07:30:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
+    "facebook": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
+    "tiktok": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n#drift #formuladrift #sidewayswire",
+    "youtube_title": "STYLE OR GRIP: WHAT SHOULD JUDGES REWARD?",
+    "youtube": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [],
+   "people": [],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "debate"
+   },
+   "evergreen": "style-or-grip",
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "STYLE OR GRIP: WHAT SHOULD JUDGES REWARD?",
+   "photo": {
+    "mode": "auto",
+    "credit": "@formulad"
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
    }
   },
   {
@@ -77070,7 +77187,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 2,
+   "posted": 3,
    "mix": {
     "eigen": 9,
     "toestemming": 0,
