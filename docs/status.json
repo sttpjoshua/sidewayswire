@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:01:57.447753+00:00",
+ "updated": "2026-12-02T19:17:08.581968+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 2,
   "music": 2
  },
- "collected": "2026-12-02T19:01:49.418557+00:00",
+ "collected": "2026-12-02T19:17:02.623350+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,8 +21,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -34,14 +35,16 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -172,8 +175,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 11,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -4370,7 +4374,120 @@
     "credit": "@adam_lz",
     "event": "MAKING 900HP ACTUALLY USABLE IN MY R32 S",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 4.98,
+      "end": 27.48,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "BOOMERS TALK TURBO TRACTION",
+      "quote": "I think it makes 900 horsepower, R32 sedan, and if you remember the last time we drove it, we talked about adding traction control. And even though that sounds like something boomers would talk about in pretty much any high horsepower, half mile drag car, especially the stuff that runs on the street, you implement a traction control strategy with your standalone ECU. For the entirety of my existence, I've never had traction control on any car, because you've never gone through the effort of setting it up. Now this car, what we needed,",
+      "why": "Surprising opinion on a common setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 39.14,
+      "end": 63.02,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "NEW FRONT WHEEL SENSORS",
+      "quote": "because there were no provisions and there were no rings on the knuckles that I had on this car before. It actually had a GK Tech angle kit. And I kind of gave up after trying to source a set for a while because it only came on R34 rear wheel drive cars that had, I guess, some sort of ABS system that used the front wheel speed sensors until Prism mic came and visited, I saw you had an angle kit on his car, I said, yo, let me get your stock knuckles. So even though you can't see the ring,",
+      "why": "Reveal of a key upgrade",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 74.72,
+      "end": 94.04,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "TCS BY GEAR SPEED",
+      "quote": "And the idea is you don't want to lean on it too hard, you want to do boost by gear, by speed, and all these other things, and then just have it as kind of like a safety if you hit a wet patch or something happens that you're not expected. The link ECU can do all that, We'll let Freddy's come by and we're about to test it any minute. Yankee Yankee",
+      "why": "Strong opinion on setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 114.66,
+      "end": 137.42,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "MATTRESS FOR DRIVERS",
+      "quote": "Aurora Lux cooling mattress. Now silly me, I did a dumb move and I opened it up in the shop at first when it would've been way smarter to bring the box inside my house and open it there. I was just way too excited. Now personally, I'm a side sleeper and my previous mattress was way too firm. So right off the bat getting to select a soft mattress and having the cloud pillow top, oh, I was lounging, it felt good. Now you guys hear me complain about my bad back quite often",
+      "why": "Personal story with emotional hook",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 172.28,
+      "end": 186.98,
+      "kind": "rumor",
+      "guest": "Adam LZ",
+      "topic": "30% OFF MATTRESS",
+      "quote": "But I could do you one better. They've given me a code You can visit Brooklyn bedding comm forward slash Adam Lz and use code Adam Lz and you'll get 30% off So if you guys happen to be shopping for a new mattress And now is the time to pull a trigger Brooklyn bedding was kind enough to reach out and wanted to support the channel and what",
+      "why": "Exclusive offer for fans",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 226.58,
+      "end": 244.72,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "TUNING OPINIONS",
+      "quote": "Amateurs think that their tune is bad. Pros know that their tune is good. The first step is calibrating the wheel speed sensors. We've got a GPS speed out and we'll be able to match them all up together. Calibrate wheel speed. Yup. Then we need to come to a stop, calibrate one through six gear ratios. Then I need to make a boost by gear table. Got it.",
+      "why": "Strong opinion contrast",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 312.92,
+      "end": 357.9,
+      "kind": "moment",
+      "guest": "Adam LZ",
+      "topic": "DRIVING HOOK",
+      "quote": "then it could recover it so I smacked the looker. One, two, three. It's trying to pull it in but it's not. So in second gear we're just on the limiter with very little wheelspin to intervene sooner. Yeah, it didn't intervene at all So that's the area do I just click for through the traction control Let it like catch the wheel speed up like you're driving a Honda.",
+      "why": "Technical setup and reaction",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 367.32,
+      "end": 395.02,
+      "kind": "crash",
+      "guest": "Adam LZ",
+      "topic": "HEAD GASKET WARNING",
+      "quote": "Try leaving it on there and see what that does. It says, good bye head gasket on my dash. What the f**k? Dude is that actually a good buyer? That was just like a safety. Well let's see how bad the coolant pressure went. That's the funniest warning I've ever gotten.",
+      "why": "Funny and unexpected",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yte6sy0bdgu5c",
@@ -5199,7 +5316,120 @@
     "credit": "@adam_lz",
     "event": "WHY I QUIT FD",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 2.14,
+      "end": 22.2,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "PERSONAL VLOG REVEAL",
+      "quote": "This may feel a little bit strange, a little bit weird because it's probably the most personal I've been in a video in a very long time. For those of you that have been following me on my journey for 10 plus years, you've probably seen over the past couple of years, I've shifted a little bit more towards compartmentalizing my personal life away from what I make in the shop, away from the content. And although I miss a certain extent of that vlogging,",
+      "why": "Strong personal reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 53.52,
+      "end": 85.92,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "SUCCESS VS CONTENT",
+      "quote": "and I started to pour a lot of time into the YouTube side of things. Around that time is when I started figuring out a lot of personal goals as it related to growth, as it related to cars, financials, you name it, I became dead set on a vision and from that point forward is basically like I'm always chasing a moving target. Now it's good in the sense that it keeps you driven, it keeps you passionate and when the bar keeps raising and you keep chasing it you're inadvertently going to be successful. But the problem is when you're always chasing a moving target you never feel like you've accomplished anything and despite much of the success I've had over the years I definitely did did not take the time to appreciate where I was at",
+      "why": "Surprising opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 85.92,
+      "end": 99.58,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "LIVING IN THE MOMENT",
+      "quote": "and smell the roses. Now let's fast forward to the past year or so. Whatever it was, maybe it was turning 30, 31, 31 is how old I am now. I've subconsciously made the decision to start appreciating where I'm at, to start enjoying the things that I've worked so hard to achieve.",
+      "why": "Emotional story",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 118.52,
+      "end": 135.38,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "NEED FOR CHANGE",
+      "quote": "to be in three, five, 10 years, and for whatever reason, again, maybe it's crossing that 30 plateau. I've been really as of recently, let's call it like the past six months, just laser honed in and focused on where I want my life to be in the next three to five years. If I keep doing exactly what I'm doing, it's not gonna change anything.",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 141.78,
+      "end": 161.54,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "INSANITY DEFINED",
+      "quote": "So insanity is the definition of doing the same thing over and over again and expecting different results. If I want to be somewhere that I'm not in three to five years, I got to do something different. A lot of changes need to be made, but the first public facing decision that I've made that you guys have felt and seen is what I recently announced at the last round of FD that I would be taking a step back",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 161.54,
+      "end": 180.26,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "STEP BACK FROM FD",
+      "quote": "and no longer competing in Formula Drift next season. And I think I've mentioned this a few times, but when I first came into Formula Drift, it was not intentional. I had the honor of having a pro level car built for me by Injuku Racing because I wanted to go drive with other pro level builds at some of these festivals like Hyperfest until I realized that people use demo cars, not their pro cars, and that the only place",
+      "why": "Big reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 182.82,
+      "end": 213.6,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "HATED FD",
+      "quote": "I was so unbelievably lucky that I could drive wherever I want, but I think at the time, both myself personally and the people around me wanted a bit of a challenge, something to work towards, a common goal, and Formula Drift became that for me. I think before officially competing in Formula Drift, I had never even watched a live stream of Formula Drift. I'd been to one round myself personally, it was Orlando, and I think I was going there to support one of my friends, but I was by no means a big fan of FD. If anything, coming from BMX and like a subculture, counterculture sport, I hated everything that FD stood for.",
+      "why": "Surprising opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 258.2,
+      "end": 277.72,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "FRIENDS IN FD",
+      "quote": "And it was sad for me at the last round of Formula Drift to think that I won't be seeing them next year. Now as with everything, every great chapter needs to come to an end. That is the point of this video. There's been a lot of questions, a lot of speculation. My goal of this video is to answer everything and anything that I possibly can. The why, the how, the when. And I'm gonna apologize in advance because I tried to script out this video",
+      "why": "Emotional story",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytivv0pokxzru",
