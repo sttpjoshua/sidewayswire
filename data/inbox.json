@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:53:52.682876+00:00",
+ "updated": "2026-12-02T08:01:47.114690+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -1069,6 +1069,35 @@
    }
   },
   {
+   "id": "0d1a18e2ce71c869",
+   "title": "🚨 As the 2026 season comes to an end, we’re getting ready for a new chapter at osullyracingteam !! 🚨 ⬇️⬇️We’re rebranding the entire program for 2027 and have been working hard behind the scenes tryin",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-12-02T08:01:42.554890+00:00",
+   "published": "2026-12-01T21:00:08+00:00",
+   "items": [
+    {
+     "source": "@connor_osully",
+     "title": "🚨 As the 2026 season comes to an end, we’re getting ready for a new chapter at osullyracingteam !! 🚨 ⬇️⬇️We’re rebranding the entire program for 2027 and have been working hard behind the scenes tryin",
+     "url": "https://www.instagram.com/p/Dga5Gw6piCF/",
+     "kind": "instagram",
+     "published": "2026-12-01T21:00:08+00:00",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939592084_18648265630035812_9065533356706018240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ijyqWVyrAsEQ7kNvwHc1WEF&_nc_oc=Adou1KkJZe7GHLd2dtT9zmP4YoUC5NxAktV8b5xM9NGHsz-M2ne_y1zJQRLpTzubkLM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Cl9srSJ8Gs81p5G-IyrPQQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXMsFjGptwfAvC9bE-t9CI66JxVZ7x6D-ghBVlxlq3hsA&oe=6B15942F",
+     "media_type": "IMAGE"
+    }
+   ],
+   "scout": {
+    "score": 33,
+    "why": [
+     "kalender",
+     "bekende rijder",
+     "ruis"
+    ],
+    "skip": false,
+    "feature": true
+   }
+  },
+  {
    "id": "63809e885c96a214",
    "title": "When you're too short for your own drift car 😂 Sliding seat + pedal spacers = problem solved. #throwback #rx7 #driftcar #girlswholovecars #racingseats",
    "series": "FD",
@@ -1141,7 +1170,7 @@
     }
    ],
    "scout": {
-    "score": 57,
+    "score": 56,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1600,7 +1629,7 @@
     }
    ],
    "scout": {
-    "score": 28,
+    "score": 27,
     "why": [
      "bekende rijder"
     ],
@@ -1652,7 +1681,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -1785,7 +1814,7 @@
     }
    ],
    "scout": {
-    "score": 26,
+    "score": 25,
     "why": [
      "bekende rijder"
     ],
@@ -2310,33 +2339,6 @@
    }
   },
   {
-   "id": "77825d8b5358ed57",
-   "title": "Racing instinct, Apex Drift Zero demo released",
-   "series": "FD + DM",
-   "buzz": 1,
-   "first_seen": "2026-11-29T18:46:27.943599+00:00",
-   "published": "2026-11-29T03:55:35+00:00",
-   "items": [
-    {
-     "source": "Google News · 게임메카",
-     "title": "Racing instinct, Apex Drift Zero demo released",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xbDY5Rno1NC0xUlE0MlNQOUd1OXFEQ0FCcFZNRnVsZ1JnNzRWTXRMV3NoOWRPbkVEd0hTM2h5Z3EtY1JYdWZGeUFnMnNhUFVMNHdGMDRENG9jb29N?oc=5",
-     "kind": "article",
-     "published": "2026-11-29T03:55:35+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ],
-   "scout": {
-    "score": 28,
-    "why": [
-     "evenement"
-    ],
-    "skip": true,
-    "feature": false
-   }
-  },
-  {
    "id": "2ad9a4bab2431e93",
    "title": "Beneath Istanbul: Exploring the Ancient Şerefiye Cistern",
    "series": "FD + DM",
@@ -2448,8 +2450,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -2462,7 +2465,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -2587,15 +2590,15 @@
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
@@ -2607,7 +2610,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 8,
+   "items": 5,
    "how": "feed"
   },
   {
@@ -2628,7 +2631,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
