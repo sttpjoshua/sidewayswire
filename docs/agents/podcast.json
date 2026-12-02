@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: Adam LZ · My 4.0L Porsche 964 Is Back With Bigger Cams and a Secret Mod!",
- "updated": "2026-12-02T20:00:14.323797+00:00",
+ "doing": "leest: Adam LZ · We Destroyed the 4 Rotor Supra to Win This Event",
+ "updated": "2026-12-02T20:02:11.280101+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-02T20:02:10.447388+00:00",
+   "text": "8 momenten uit My 4.0L Porsche 964 Is Back With Bigger Cams and a Secret Mod!",
+   "ref": "ytha0olbpf9pg"
+  },
   {
    "at": "2026-12-02T20:00:13.540773+00:00",
    "text": "8 momenten uit My 1000HP Cosmo Build Just Got Serious",
@@ -126,22 +131,17 @@
    "at": "2026-11-26T19:26:10.576227+00:00",
    "text": "0 momenten uit Missed My Goal In Long Beach!!",
    "ref": "ytarmnx6zwdgw"
-  },
-  {
-   "at": "2026-11-26T19:26:06.617450+00:00",
-   "text": "0 momenten uit BACK ON TOP | DRIFTMASTERS ROUND 4 | FINLAND",
-   "ref": "ytmirwf227rg"
   }
  ],
  "errors": [],
  "drops": {
-  "te kort of te lang": 1,
+  "te kort of te lang": 4,
   "buiten het stuk": 1
  },
  "sample": "",
  "counts": {
   "day": "2026-12-02",
-  "made": 10
+  "made": 11
  },
  "version": "3"
 }
