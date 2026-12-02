@@ -28,7 +28,7 @@
   "instagram",
   "facebook"
  ],
- "status": "posted",
+ "status": "ready",
  "created": "2026-11-26T20:55:58.302340+00:00",
  "source": "https://news.formulad.com/2026/fd-news/formula-drift-announces-2027-schedule-with-exciting-venue-updates/",
  "fresh_hours": 120,
@@ -37,16 +37,11 @@
   "docs/media/2026-11-26-formula-drift-announces-2027-schedule-with-excit/1.png"
  ],
  "problems": [],
- "post_at": "2026-12-01T07:15:00+00:00",
  "built": "2026-11-26T21:15:59.710110+00:00",
  "qc": {
   "hard": [],
   "soft": [],
   "at": "2026-11-26T21:16:00.682751+00:00"
- },
- "plan": {
-  "instagram": "2026-12-01T07:15:00+00:00",
-  "facebook": "2026-12-01T07:15:00+00:00"
  },
  "captions": {
   "instagram": "Formula DRIFT is back at Englishtown and fans can see both PRO and PROSPEC finals in Las Vegas.\n\nSource: Formula DRIFT\n\nPhoto: @formulad\n\n#drift #sidewayswire",
@@ -56,10 +51,5 @@
   "youtube": "Formula DRIFT is back at Englishtown and fans can see both PRO and PROSPEC finals in Las Vegas.\n\nSource: Formula DRIFT\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #sidewayswire"
  },
  "collaborators": [],
- "urgency": 35,
- "results": {
-  "instagram": "dry-run",
-  "facebook": "dry-run"
- },
- "posted_at": "2026-12-01T07:16:24.747354+00:00"
+ "urgency": 35
 }
