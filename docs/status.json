@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:10:34.974167+00:00",
+ "updated": "2026-12-02T22:16:38.982300+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-02T22:10:24.244548+00:00",
+ "collected": "2026-12-02T22:16:30.522663+00:00",
  "instagram": true,
  "sources": [
   {
@@ -29,7 +29,7 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
@@ -154,16 +154,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
@@ -176,7 +174,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -203,9 +201,8 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
   },
   {
    "source": "Google News",
@@ -224,9 +221,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
@@ -1081,6 +1077,23 @@
    ]
   },
   {
+   "title": "Soflo Wheelie Life",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-12-02T12:55:31+00:00",
+   "items": [
+    {
+     "source": "Drifted.com",
+     "title": "Soflo Wheelie Life",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pWXBJbVo4QnVSZVFoTGpjSlRZRmpEbk5ISy1LRFZ4STVTZ25sQWxxY05XY3pCMDk5YjN1RXIxeFRURTg2R3pyRkMtR3VjSmN3bG5sSFRn?oc=5",
+     "kind": "article",
+     "published": "2026-12-02T12:55:31+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
    "title": "Drift Masters 2027 Calendar Revealed!",
    "series": "DM",
    "buzz": 1,
@@ -1791,23 +1804,6 @@
      "published": "2026-11-30T03:41:17+00:00",
      "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/935838419_18658593061003337_4306833746041275399_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9Fy5V1p_pYsQ7kNvwGyifPv&_nc_oc=AdpI_qqrDEJ9jT0KaLnCEhHfL1kEoErR5Ub1Zw5ZyFI38IL-GWoGbDqfim0WwIAoiQI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vyiulnMwJ4bwUy3AgEvDQA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXWjTjXJFkmZLy1MHtPvZFxmtyAxqretpVfGxnsy9oIpw&oe=6B12D6F9",
      "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "Time is running out, 15% off on everything and free shipping on coilovers through Monday! #fealsuspension",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-30T01:05:59+00:00",
-   "items": [
-    {
-     "source": "@odidrift",
-     "title": "Time is running out, 15% off on everything and free shipping on coilovers through Monday! #fealsuspension",
-     "url": "https://www.instagram.com/p/DgWLs-eP4gm/",
-     "kind": "instagram",
-     "published": "2026-11-30T01:05:59+00:00",
-     "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/934073028_18658450297006007_7752710636892147606_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=chx9IjIBBUcQ7kNvwF571qG&_nc_oc=Adr8_3hrkBVtEjtHAYIbwuaDhGulp0Xf4MNGwTNj_d3k98_yut3n-FvC4PCw5KFbB4U&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Svk2B2-JvxcnWN4dUkS0Uw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUC6-_tkXmYkEt3BtuB2wykVxpueApAW-8pKQFyMvSFzg&oe=6B12A94D",
-     "media_type": "IMAGE"
     }
    ]
   },
