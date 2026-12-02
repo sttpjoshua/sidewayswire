@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:46:41.918035+00:00",
+ "updated": "2026-12-02T23:02:02.275262+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -984,7 +984,7 @@
     }
    ],
    "scout": {
-    "score": 63,
+    "score": 62,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1012,7 +1012,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "bekende rijder"
     ],
@@ -1174,7 +1174,7 @@
     }
    ],
    "scout": {
-    "score": 46,
+    "score": 45,
     "why": [
      "kalender"
     ],
@@ -1282,7 +1282,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "kalender"
     ],
@@ -1309,7 +1309,7 @@
     }
    ],
    "scout": {
-    "score": 24,
+    "score": 23,
     "why": [],
     "skip": false,
     "feature": false
@@ -1633,7 +1633,7 @@
     }
    ],
    "scout": {
-    "score": 26,
+    "score": 25,
     "why": [
      "kalender",
      "bekende rijder",
@@ -1799,7 +1799,7 @@
     }
    ],
    "scout": {
-    "score": 16,
+    "score": 15,
     "why": [],
     "skip": false,
     "feature": false
@@ -2498,15 +2498,14 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -2638,14 +2637,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -2666,15 +2665,14 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
   },
   {
    "source": "Google News",
