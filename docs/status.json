@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:31:53.420456+00:00",
+ "updated": "2026-12-02T19:46:41.128313+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 2,
   "music": 2
  },
- "collected": "2026-12-02T19:31:38.909319+00:00",
+ "collected": "2026-12-02T19:46:31.790199+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,14 +28,15 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -146,8 +147,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -173,8 +175,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 11,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -5883,7 +5886,120 @@
     "credit": "@adam_lz",
     "event": "MY LAST ROUND OF FD",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 82.08,
+      "end": 118.98,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "LOVE BREAKING RULES",
+      "quote": "I'll break the rules. I love breaking rules. Just play. Good morning baby. Good morning doggy.",
+      "why": "Strong personal opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 232.86,
+      "end": 282.24,
+      "kind": "crash",
+      "guest": "Adam LZ",
+      "topic": "THROTTLE STICKING",
+      "quote": "Hey, we have a huge problem the throttle sticking open somehow I completed the lap but it's like some every other corner the throttle is just sticking pinned I don't think it was nitrous but it could be that was scary but it was kind of fun because it was like I was just driving with a foot to the floor the only challenge was sometimes it stuck and then other times they didn't so like I couldn't rely on that completely Alright so we weren't able to figure out why my throttle was sticking.",
+      "why": "Unexpected and exciting",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 403.2,
+      "end": 438.46,
+      "kind": "moment",
+      "guest": "Adam LZ",
+      "topic": "NITROUS ISSUE",
+      "quote": "Oh, shit. Alright guys, first chase of the day. We still don't know if the throttle issue is fixed or we're trying nitrous on. Hopefully it's all good, or it's good so I'll just use my clutch pedal. Just a little freaky last time on entry.",
+      "why": "Action and suspense",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 479.56,
+      "end": 564.52,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "NITROUS ISSUES",
+      "quote": "Yeah, it's definitely a nitrous issue. It was doing it in the chase. I made it work, but it was a lot harder just because I can't hear my own car, so I really didn't know when it was happening. so it kind of made my chase s*** because I was just clutching in all the time as a safety. We're going to go back to driving without nitrous. Good news is I got used to driving laggy cars between the SR and the floor rotor.",
+      "why": "Strong opinion on car setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 576.7,
+      "end": 627.22,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "DRIVING WITHOUT NITROUS",
+      "quote": "No nitrous, all driver mod. I want to put it through the bases and give him a really good chase. That way we kind of know what we're getting into once we get into battles. Yeah, if I have to drive like that, I'm going to smoke my clutch.",
+      "why": "Big reveal about car setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 796.04,
+      "end": 815.6,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "RB DRIVING TIPS",
+      "quote": "to manage the wheelspeed instead of the throttle, just to keep it woke. And I actually had a lot of fun. It was really exciting to drive, but then we learned that driving like that used too much tire, so I had to kind of dial it back a little bit. Made it work, and I think I did a really, really good qualifying lap. I had some pretty solid chases, but I just still feel that we're losing",
+      "why": "Funny and emotional story",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 817.52,
+      "end": 838.48,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "NITROUS ADVANTAGE",
+      "quote": "because the nitrous really is there almost as like when sh** goes wrong. If someone does a weird brake check in front of you, if you put yourself in a place where you don't want to be, there's less chance of bogging the car. Also following loud cars was another challenge because you're like I rely on sound a lot and when a car is so loud you don't know if you're about to bog. But I had fun. I think I honestly like when there's like some sort of deficit or challenge",
+      "why": "Strong opinion on car setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 874.74,
+      "end": 940.42,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "VEGUS NITROUS",
+      "quote": "Which is your hypothesis, sir? I don't have one, but I don't think the throttle body is bad. Yeah. I don't know. My hypothesis is magic. Something's going on. Maybe the nitrous is extra spicy. The vegus nitrous, we actually got it filled in vegus. Oh, s***. We got that gambler still in us. I had a feeling it was this guy.",
+      "why": "reveals new info",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yt4dkkaui4u8o",
@@ -12223,6 +12339,80 @@
    }
   },
   {
+   "id": "q-20261119-deane-shanahan-prime",
+   "kind": "hook",
+   "status": "ready",
+   "post_at": "2026-12-07T07:30:00+00:00",
+   "posted_at": null,
+   "caption": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#jamesdeane #conorshanahan",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-deane-shanahan-prime__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": null,
+   "check_reason": null,
+   "source": null,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-11-19T21:24:02.125174+00:00",
+   "built": "2026-11-19T21:24:14.080150+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-09T07:30:00+00:00",
+    "facebook": "2026-12-07T07:30:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #conorshanahan #sidewayswire",
+    "facebook": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #sidewayswire",
+    "tiktok": "One battle, both at their best, no rules on paper. Who takes it? 👇\n#drift #jamesdeane #conorshanahan #sidewayswire",
+    "youtube_title": "DEANE VS SHANAHAN IN THEIR PRIME?",
+    "youtube": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "jamesdeane130",
+    "conorshanahan79"
+   ],
+   "people": [
+    "James Deane",
+    "Conor Shanahan"
+   ],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "whatif"
+   },
+   "evergreen": "deane-shanahan-prime",
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "DEANE VS SHANAHAN IN THEIR PRIME?",
+   "photo": {
+    "mode": "auto",
+    "credit": "@formulad"
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
    "id": "pod-da5d8825120e-0",
    "kind": "podcast_clip",
    "status": "ready",
@@ -12541,27 +12731,28 @@
    }
   },
   {
-   "id": "q-20261119-deane-shanahan-prime",
-   "kind": "hook",
+   "id": "2026-11-16-fd-final-standings",
+   "kind": "standings",
    "status": "ready",
    "post_at": "2026-12-05T19:30:00+00:00",
    "posted_at": null,
-   "caption": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#jamesdeane #conorshanahan",
+   "caption": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
    "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-deane-shanahan-prime__1.png"
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/2026-11-16-fd-final-standings__1.png",
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/2026-11-16-fd-final-standings__2.png"
    ],
    "problems": [],
    "results": null,
    "credit": null,
-   "check": null,
-   "check_reason": null,
+   "check": false,
+   "check_reason": "eerste post met dit format: check jij eerst",
    "source": null,
    "platforms": [
     "instagram",
     "facebook"
    ],
-   "created": "2026-11-19T21:24:02.125174+00:00",
-   "built": "2026-11-19T21:24:14.080150+00:00",
+   "created": "2026-11-16T21:54:13.895590+00:00",
+   "built": "2026-11-16T21:56:41.507121+00:00",
    "want_at": null,
    "video": null,
    "tags": null,
@@ -12569,25 +12760,23 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "instagram": "2026-12-07T07:30:00+00:00",
+    "instagram": "2026-12-06T07:30:00+00:00",
     "facebook": "2026-12-05T19:30:00+00:00"
    },
    "score": null,
    "captions": {
-    "instagram": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #conorshanahan #sidewayswire",
-    "facebook": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #sidewayswire",
-    "tiktok": "One battle, both at their best, no rules on paper. Who takes it? 👇\n#drift #jamesdeane #conorshanahan #sidewayswire",
-    "youtube_title": "DEANE VS SHANAHAN IN THEIR PRIME?",
-    "youtube": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
+    "instagram": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\n#drift #formulad #formuladrift #conorshanahan #sidewayswire",
+    "facebook": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\n#drift #formulad #sidewayswire",
+    "tiktok": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n#drift #formulad #formuladrift #sidewayswire",
+    "youtube_title": "FD 2026 FINAL STANDINGS",
+    "youtube": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formulad #sidewayswire"
    },
    "ig": null,
-   "collaborators": [
-    "jamesdeane130",
-    "conorshanahan79"
-   ],
+   "collaborators": [],
    "people": [
+    "Conor Shanahan",
     "James Deane",
-    "Conor Shanahan"
+    "Jhonnattan Castro"
    ],
    "moment_kind": null,
    "pinned_at": null,
@@ -12595,20 +12784,15 @@
    "short_len": null,
    "thumb": null,
    "preview": null,
-   "hook": {
-    "type": "whatif"
-   },
-   "evergreen": "deane-shanahan-prime",
+   "hook": null,
+   "evergreen": null,
    "tiktok_done": null,
    "poll": null,
    "tiktok_draft": null,
    "series": null,
    "short": null,
-   "title": "DEANE VS SHANAHAN IN THEIR PRIME?",
-   "photo": {
-    "mode": "auto",
-    "credit": "@formulad"
-   },
+   "title": "FD 2026 FINAL STANDINGS",
+   "photo": null,
    "rights": {
     "r": "eigen",
     "money": true
@@ -12981,74 +13165,6 @@
    "rights": {
     "r": "geleend",
     "money": false
-   }
-  },
-  {
-   "id": "2026-11-16-fd-final-standings",
-   "kind": "standings",
-   "status": "ready",
-   "post_at": "2026-12-05T07:30:00+00:00",
-   "posted_at": null,
-   "caption": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/2026-11-16-fd-final-standings__1.png",
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/2026-11-16-fd-final-standings__2.png"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": null,
-   "check": false,
-   "check_reason": "eerste post met dit format: check jij eerst",
-   "source": null,
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-11-16T21:54:13.895590+00:00",
-   "built": "2026-11-16T21:56:41.507121+00:00",
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "instagram": "2026-12-06T07:30:00+00:00",
-    "facebook": "2026-12-05T07:30:00+00:00"
-   },
-   "score": null,
-   "captions": {
-    "instagram": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\n#drift #formulad #formuladrift #conorshanahan #sidewayswire",
-    "facebook": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\n#drift #formulad #sidewayswire",
-    "tiktok": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n#drift #formulad #formuladrift #sidewayswire",
-    "youtube_title": "FD 2026 FINAL STANDINGS",
-    "youtube": "Three wins, the title clinched in Top 32 at Long Beach, and just 6 points ahead of James Deane. Conor Shanahan is the 2026 Formula DRIFT champion. 🇮🇪\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formulad #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [],
-   "people": [
-    "Conor Shanahan",
-    "James Deane",
-    "Jhonnattan Castro"
-   ],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "FD 2026 FINAL STANDINGS",
-   "photo": null,
-   "rights": {
-    "r": "eigen",
-    "money": true
    }
   },
   {
@@ -13816,7 +13932,7 @@
    "id": "q-20261119-style-or-grip",
    "kind": "hook",
    "status": "ready",
-   "post_at": "2026-12-02T19:30:00+00:00",
+   "post_at": "2026-12-05T07:30:00+00:00",
    "posted_at": "2026-12-02T19:31:43.540321+00:00",
    "caption": "We'll say it: big angle and smoke win hearts. But should they win battles? Pick a side 👇\n\nPhoto: @formulad\n\n#formuladrift #drift",
    "media": [
@@ -13843,7 +13959,8 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "facebook": "2026-12-02T19:30:00+00:00"
+    "instagram": "2026-12-07T07:30:00+00:00",
+    "facebook": "2026-12-05T07:30:00+00:00"
    },
    "score": null,
    "captions": {
