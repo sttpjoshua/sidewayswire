@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:31:49.262578+00:00",
+ "updated": "2026-12-02T09:46:25.754528+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -896,7 +896,7 @@
     }
    ],
    "scout": {
-    "score": 59,
+    "score": 58,
     "why": [
      "kalender",
      "bekende rijder"
@@ -924,7 +924,7 @@
     }
    ],
    "scout": {
-    "score": 41,
+    "score": 40,
     "why": [
      "bekende rijder"
     ],
@@ -978,7 +978,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -1005,7 +1005,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -1438,7 +1438,7 @@
     }
    ],
    "scout": {
-    "score": 4,
+    "score": 3,
     "why": [
      "bekende rijder",
      "ruis"
@@ -1466,7 +1466,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -1575,7 +1575,7 @@
     }
    ],
    "scout": {
-    "score": 28,
+    "score": 27,
     "why": [
      "bekende rijder"
     ],
@@ -1708,7 +1708,7 @@
     }
    ],
    "scout": {
-    "score": 9,
+    "score": 8,
     "why": [],
     "skip": true,
     "feature": false
@@ -2450,14 +2450,16 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2574,8 +2576,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2602,15 +2605,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 11,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
@@ -2622,8 +2624,9 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Red Bull",
