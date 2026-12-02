@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:16:29.912895+00:00",
+ "updated": "2026-12-02T11:19:54.803222+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 849,
@@ -8,7 +8,7 @@
   "check": 7,
   "music": 2
  },
- "collected": "2026-12-02T11:16:24.017019+00:00",
+ "collected": "2026-12-02T11:19:48.989042+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,8 +21,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -203,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
