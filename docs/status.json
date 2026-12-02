@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:16:38.982300+00:00",
+ "updated": "2026-12-02T22:31:55.361728+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-02T22:16:30.522663+00:00",
+ "collected": "2026-12-02T22:31:47.682264+00:00",
  "instagram": true,
  "sources": [
   {
@@ -29,14 +29,14 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -140,9 +140,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
@@ -154,34 +153,34 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
-  },
-  {
-   "source": "Google News",
-   "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
    "ok": true,
    "items": 0,
    "how": "feed"
   },
   {
    "source": "Google News",
+   "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+  },
+  {
+   "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -201,15 +200,15 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
   },
   {
    "source": "Google News",
@@ -221,8 +220,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   }
  ],
  "inbox": [
@@ -890,6 +890,23 @@
    ]
   },
   {
+   "title": "I answer questions you commented with, while I gracefully install this awetuningofficial exhaust system 😅. You know where to find it.  #aweexhaust",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-02T21:48:59+00:00",
+   "items": [
+    {
+     "source": "@odidrift",
+     "title": "I answer questions you commented with, while I gracefully install this awetuningofficial exhaust system 😅. You know where to find it.  #aweexhaust",
+     "url": "https://www.instagram.com/p/DgdjSKHhJfc/",
+     "kind": "instagram",
+     "published": "2026-12-02T21:48:59+00:00",
+     "media_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/936709689_18659265745006007_6586806435324849413_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gbZ3ZLckb9EQ7kNvwFCTFZh&_nc_oc=AdouCu-cGNH4AVDPBRYCMJAL5cUX-vUQ5JwFOi8YAagxaWo6HcGpjCgbJmNsWFmGDbU&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Br77_oudvga8-rzL7ierLg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUe7L5wRQkgGUWr8npMCDZUE88Y3Y98u787Tj-Ldr1erQ&oe=6B166B1D",
+     "media_type": "IMAGE"
+    }
+   ]
+  },
+  {
    "title": "I answer questions you commented with, while installing a AWE exhaust.",
    "series": "FD",
    "buzz": 1,
@@ -902,6 +919,57 @@
      "kind": "video",
      "published": "2026-12-02T21:45:08+00:00",
      "media_url": "https://i4.ytimg.com/vi/3zTDDXmThEc/hqdefault.jpg",
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "Alright everybody! Finally some updates on the C6 competition car. It is currently getting the pwradvancedcoolingtechnology radiator placement changed. ",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-02T21:32:18+00:00",
+   "items": [
+    {
+     "source": "@mattfield777",
+     "title": "Alright everybody! Finally some updates on the C6 competition car. It is currently getting the pwradvancedcoolingtechnology radiator placement changed. ",
+     "url": "https://www.instagram.com/p/Dgdhwu9n_ck/",
+     "kind": "instagram",
+     "published": "2026-12-02T21:32:18+00:00",
+     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/940006475_18659560774003337_251636884110288306_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=B0Lf7jMieNoQ7kNvwHzeZUz&_nc_oc=AdopeBPDw1XLhxOqfakDVF6BMhBXpA8AlvYU3QCVlv4Kwk179S-1ypm7iRrRbHlLkDI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZefnxtcZthV8ap2MibqSWA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW2FTxKPfp7mEL_fJJZBYNcKq2yuSDLZ9NThCEZ0pqExA&oe=6B165DC9",
+     "media_type": "CAROUSEL_ALBUM"
+    }
+   ]
+  },
+  {
+   "title": "So pumped for the return of E-Town next season! #pennzoil",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-02T21:00:05+00:00",
+   "items": [
+    {
+     "source": "@benhobson213",
+     "title": "So pumped for the return of E-Town next season! #pennzoil",
+     "url": "https://www.instagram.com/reel/DgdeBsWuSmL/",
+     "kind": "instagram",
+     "published": "2026-12-02T21:00:05+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "Little bit of Molls gap having some fun in the mats_performance E30 M3, could drive this thing all day, ahayesnav firing out notes! #79",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-12-02T20:56:40+00:00",
+   "items": [
+    {
+     "source": "@conorshanahan79",
+     "title": "Little bit of Molls gap having some fun in the mats_performance E30 M3, could drive this thing all day, ahayesnav firing out notes! #79",
+     "url": "https://www.instagram.com/reel/DgddiAXKXDh/",
+     "kind": "instagram",
+     "published": "2026-12-02T20:56:40+00:00",
+     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPEm4OR6uQNE2AfApE8jajYHN5ESwktLIFuES9fnaHeuiRfJnecPP5DRJVW9laNXO6jq6IXOS7qJv_VeXtF9aWyUSeMPbRDdKIQIeo.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=Kh-pb6DtHfEQ7kNvwFaUj8N&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTI0NC5kYXNoX2Jhc2VsaW5lXzFfdjEiLCJ4cHZfYXNzZXRfaWQiOjExNjY0MzYxNjIzOTcxNTAsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTY5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ddbdaab972aa69f0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wOEZDQUUyODlDRjk0NENGOEE3RkMxQ0FCQTc5NjBFQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzFEMDExN0U2MkMyMzQ5MkVCQkZDNERERjE5MDA0NkM0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8j-fRwreSBBUCKAJDMywXQGU4gxJul40YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=mbpMNXHcG6C0OCnb7EnNnQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U27HtyYATfreubt56yyIi8pRh7aB32tuJgcbnpVRQiKkixdoD9yXv32gqSUDEgKOlaHEVy-rhXuA3knSgnNfKOYV1kUPaE4Dd48ZRMVYiGeoFQ1VJmB8ykmBzOzVrml9PoH_&oh=00_AQWtDH8tcErZhpTV_5B2hncrQWsyNscciY9OVMpkcCtwcA&oe=6B12963D",
      "media_type": "VIDEO"
     }
    ]
@@ -1774,57 +1842,6 @@
    ]
   },
   {
-   "title": "I think the neighbors will miss me ",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-30T13:09:11+00:00",
-   "items": [
-    {
-     "source": "@ryanhasinsta",
-     "title": "I think the neighbors will miss me ",
-     "url": "https://www.instagram.com/reel/DgXeUtztNrO/",
-     "kind": "instagram",
-     "published": "2026-11-30T13:09:11+00:00",
-     "media_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQPJL9twGJr9LgpoE8GmR9oMeN_3gGYVEsLmvULQzOd0PcKMfHnCZl_FOqPrMD_BDc3OzEJ2TEloJrKocxe8Ov_S5xs0u6r4KcQgCws.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=YraLQqG8VvMQ7kNvwHHPf42&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2NjM4ODAzNzcwMDg3NCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d926c4a8de21fd3&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC84MTg0NEU3ODFBMTg0MDI1OUY2OUJCNzI2QTZFOUJCQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlDMDhGRDNFNEM4RDRCRTRBQzgxRjI2NkNEQTVFODk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaUtIDAit7QBhUCKAJDMywXQD_EGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=fgksqSepmvSpCwxA2mQIVA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8AetTUzblaphUHY2Q5QtnwHbAVq983A0VJqZdnTerT5737shcXKEjr_fUbyNeqss1u9V2SxMCkGqq-MgTecPtOIfknNp1z4_gjXkMuriVmeEoyh6Ibv7nPOdD1qlKgRji5V&oh=00_AQXXvOVSAg16OgECuEhcCmmzsVdViC2mXVqg7Y1z7M3geQ&oe=6B0F7F9A",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "The countdown to the start of the 2027 formulad is officially on! Now that the new schedule is out, which round are you most excited for?",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-30T03:41:17+00:00",
-   "items": [
-    {
-     "source": "@mattfield777",
-     "title": "The countdown to the start of the 2027 formulad is officially on! Now that the new schedule is out, which round are you most excited for?",
-     "url": "https://www.instagram.com/p/DgWdmn5lXJ0/",
-     "kind": "instagram",
-     "published": "2026-11-30T03:41:17+00:00",
-     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/935838419_18658593061003337_4306833746041275399_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9Fy5V1p_pYsQ7kNvwGyifPv&_nc_oc=AdpI_qqrDEJ9jT0KaLnCEhHfL1kEoErR5Ub1Zw5ZyFI38IL-GWoGbDqfim0WwIAoiQI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vyiulnMwJ4bwUy3AgEvDQA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXWjTjXJFkmZLy1MHtPvZFxmtyAxqretpVfGxnsy9oIpw&oe=6B12D6F9",
-     "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "Send this to a Creed fan. 🎥 by frozoneproductions",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-29T23:31:58+00:00",
-   "items": [
-    {
-     "source": "@knapikracing",
-     "title": "Send this to a Creed fan. 🎥 by frozoneproductions",
-     "url": "https://www.instagram.com/reel/DgWAZZ6BwPj/",
-     "kind": "instagram",
-     "published": "2026-11-29T23:31:58+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
    "title": "Beneath Istanbul: Exploring the Ancient Şerefiye Cistern",
    "series": "FD + DM",
    "buzz": 1,
@@ -1836,23 +1853,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5USVFDM256bnpEWV90cnRhTjZaRG1SeTNPZW1vMXhjaEJPZkd6ZEJ6QlVyRWNNZEExT1B1VmNodTlBSXhYTXRPMERmSlNFek5vcmZFa0hlWnNxdHNOYVZpUFVzdlU0M0d3Q3I4ctIBckFVX3lxTFBpUXZuSnE4Mlc5MHFTejFzOFlJOG1YTGhLU21SazMyaWQtTzJHOE9qWUlsQXJtOG9oUkVrVmg4OHdwTE9jZ0NXR3NrV1p4MUxpQU9TOWI3OC1WSjFIcHhucklzWnRXNkdITWZqbW1XbjlRZw?oc=5",
      "kind": "article",
      "published": "2026-11-27T22:06:58+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "Drift Price Today | DRIFT to ZAR Live Price, Market Cap & Chart",
-   "series": "FD + DM",
-   "buzz": 1,
-   "published": "2026-11-27T09:25:00+00:00",
-   "items": [
-    {
-     "source": "Google News · Binance",
-     "title": "Drift Price Today | DRIFT to ZAR Live Price, Market Cap & Chart",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vcEozSjFGUU1ydHdLemZfdGFVMzBXMVJ3SnhnXzFEa3hFWlpCVkJubkZfNHZnUURLdkk0bV9qUVB0OWRROEhvNlJvSUluWHdIWHM4?oc=5",
-     "kind": "article",
-     "published": "2026-11-27T09:25:00+00:00",
      "media_url": null,
      "media_type": null
     }
