@@ -24,7 +24,7 @@ def media_urls(post: dict) -> list[str]:
     """Site address when the file is staged on the site (Meta prefers that), else the release address."""
     from . import mediastore
     base = os.environ.get("PAGES_URL", "").rstrip("/")
-    return [f"{base}/{m.removeprefix('docs/')}" if (ROOT / m).exists() else mediastore.url(m) for m in post["media"]]
+    return [f"{base}/{m.removeprefix('docs/')}" if (ROOT / m).exists() else mediastore.url(m) for m in (post.get("media") or ([post["video"]] if post.get("video") else []))]
 
 
 def post_facebook(urls: list[str], caption: str) -> str:
@@ -80,8 +80,10 @@ def run(folder: Path = q.QUEUE, now: datetime | None = None) -> dict:
         caps = p.get("captions") or {}
         for platform in due:
             caption = caps.get(platform) or p["caption"]
-            urls = _urls(p, platform)
             try:
+                urls = _urls(p, platform)
+                if not urls:
+                    raise ValueError("no media")
                 if dry:
                     results[platform] = "dry-run"
                 elif platform == "instagram":

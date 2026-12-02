@@ -4,69 +4,83 @@
  "where": "Claude, elke ochtend 08:41",
  "state": "aandacht",
  "doing": null,
- "updated": "2026-12-01T07:47:06.906170+00:00",
+ "updated": "2026-12-02T07:45:19.768666+00:00",
  "note": "Probeer opnieuw wat er fout ging",
- "briefing": "GitHub draait goed (alle runs van het afgelopen etmaal gelukt, sleutels ok), maar de Mac draait nog hulpversie 21 en blijft video's ophalen die de volle opslag weigert, dus de redacteuren liggen sinds zaterdag 16:30 stil.\nAfgelopen nacht: 0 momenten en 0 posts van de redacteuren; wel 3 nieuwe clips en Driver Card #1 (Conor Shanahan) van het formats-script. Sterkst klaar: de split van James Deane vs Matt Field in Seattle, Deane vs Conor Shanahan lead vs lead, en Cotrone die Matt Field koud benadert.\nVandaag: het posten liep vanaf 07:30 maar nog in testmodus, dus de Shanahans in D1GP, de FD 2027-kalender en het Jimmy Oakes-gerucht zijn als geplaatst gemarkeerd zonder online te gaan. Nog gepland: 12:30 Deane vs Field (split), 17:30 Deane vs Conor Shanahan en de Cotrone-clip, 20:30 de DM-stand van Korpulinski, en de Driver Card schuift erbij.\nWeekplan: van de 32 geplande posts tot en met 7 december zijn er 26 reels (81%, plan 50%) en 6 beeldposts; op 4 en 6 december is er geen beeldpost om 08:30, en experiment 1 heeft alleen split-battles in de planning (32 tegen 0). Bijgestuurd: nieuws krijgt het Conor Falvey-verhaal (DM 2027) als eerste open verhaal en de opdracht beeldposts te maken voor 4 en 6 december; 1 post goedgekeurd (Driver Card: kampioen, 224 punten en 3 zeges kloppen met het archief en de officiele uitslagen), 0 afgekeurd. Jouw Sean Booth-voorrang blijft staan. Zie de keuzes hieronder.",
+ "briefing": "Het posten lag sinds gisteren 16:30 stil: elke ronde van run crashte op 69 klare clips zonder media-veld; dat heb ik gerepareerd en getest, de ronde van 09:00 draait weer, maar de Mac is sinds 23:42 niet meer gezien en de opslag video-sources is nog vol (998 van 1000).\nAfgelopen nacht: de battle-redacteur maakte 75 momenten uit de Top 16 van FD Long Beach, Atlanta en Orlando 2026, geen posts van nieuws of community. Sterkst: Higa tegen Deane op Long Beach (contact en angle), de Shanahan-broers tegen elkaar in Atlanta, en Forsberg tegen Cole Richards met OMT in Atlanta. Zwak: 0 splits, 27 jurybeslissingen, veel momenten van 90 seconden en namen fout of leeg (James Dean, Odie Bocces, alleen 'Formula DRIFT').\nVandaag (nog in testmodus): 08:30 FD-eindstand 2026, 12:30 split Aasbo tegen Field, 17:30 Adam LZ goes full Irish, 20:30 de vraagpost Style or grip op Facebook.\nWeekplan: tot en met 7 december staan op Instagram en Facebook 18 reels tegen 9 beeldposts (67 procent reels, plan 50), op 4, 6 en 7 december ontbreken beeldposts en alle 11 geplande stream-reels zijn splits. Bijgestuurd: battle krijgt strengere regels (beide coureurs met juiste naam, max 75 s, eerst splits, max 3 calls per stream) en nieuws de opdracht om vannacht minstens 4 kop- of nieuwskaarten te maken (Falvey, FD- en DM-kalender 2027). Jouw Sean Booth-voorrang blijft staan; 0 posts goed- of afgekeurd (de 5 wachtende posts wachten op jouw foto). Zie de keuzes hieronder.",
  "counts": {
-  "goedgekeurd": 1,
+  "goedgekeurd": 0,
   "afgekeurd": 0,
-  "bijgestuurd": 1,
+  "bijgestuurd": 2,
   "problemen": 5
  },
  "problems": [
   {
    "id": "testmodus-1-december",
    "agent": "qc",
-   "text": "Het posten begon vanochtend, maar LC_DRY_RUN staat nog aan: drie ochtendposts (Shanahans in D1GP, FD 2027-kalender, Jimmy Oakes) staan op geplaatst zonder dat ze online gingen.",
-   "why": "Elke testronde verbruikt een klare post; vandaag gaan er zo nog 4 verloren en het weekplan meet niets.",
+   "text": "Posten zou sinds 1 december live zijn, maar de laatste geplaatste posts kregen 'dry-run' en ik kan de instelling LC_DRY_RUN niet lezen; door de crash ging er bovendien sinds gisteren 16:30 helemaal niets uit.",
+   "why": "Zolang de testmodus aan staat verbruikt elke ronde een klare post zonder meting, en het weekplan wil deze week de eerste 5 metingen per soort.",
    "options": [
     {
      "label": "LIVE ZETTEN",
      "do": "open",
      "to": "#kanalen",
-     "hint": "Zet in GitHub de repovariabele LC_DRY_RUN op 0; vanaf de volgende ronde gaat alles echt online (Instagram en Facebook zijn gekoppeld)."
+     "hint": "Zet in GitHub de repovariabele LC_DRY_RUN op 0; vanaf de volgende ronde gaat alles echt online."
     },
     {
      "label": "BEWUST NOG TESTEN",
      "do": "open",
      "to": "#planning",
-     "hint": "De testmodus blijft; zet de drie ochtendposts zelf terug in de planning als je ze later echt wil plaatsen."
+     "hint": "De testmodus blijft; de gemiste posts van gisteren en vanochtend gaan bij de volgende ronde als test door."
     }
    ]
   },
   {
-   "id": "video-sources-vol",
+   "id": "mac-stil",
    "agent": "battle",
-   "text": "De opslag video-sources staat nog op 1000 van 1000 en de Mac draait nog versie 21, die in een eindeloze ronde video's ophaalt die GitHub weigert (422), zodat versie 22 en de redacteuren niet aan de beurt komen.",
-   "why": "520 momenten wachten op beeld en er komen geen nieuwe momenten, nieuws- of kopposts bij, terwijl de beeldslots van 4 en 6 december leeg zijn.",
+   "text": "De Mac-helper is sinds 23:42 niet meer gezien en video-sources staat nog op 998 van 1000 bestanden ('eerst ruimte maken').",
+   "why": "Zonder Mac komen er vanavond geen nieuwe momenten, kop- of nieuwskaarten, en zonder ruimte geen nieuwe bronvideo's.",
    "options": [
     {
-     "label": "BRONNEN VAN KLARE CLIPS OPRUIMEN",
-     "do": "agent_note",
-     "agent": "hoofdredacteur",
-     "note": "Maak ruimte in video-sources: laat lc/prune ook bronvideo's verwijderen van clips die al gemaakt zijn (moment queued, post ready, geen redo) en laat de Mac-helper die niet opnieuw downloaden. Test het, en ruim daarna op.",
-     "hint": "Morgenochtend bouw en test ik dit; er komt ruim 900 plek vrij, de ronde op de Mac loopt dan af en versie 22 neemt het over."
-    },
-    {
-     "label": "MAC HERSTARTEN",
+     "label": "MAC NAKIJKEN",
      "do": "open",
      "to": "#systeem",
-     "hint": "Herstart de Mac of het hulpprogramma: dan laadt versie 22, die bij een volle opslag stopt, en werken de redacteuren vanavond weer (nieuwe clips blijven wel wachten op ruimte)."
+     "hint": "Kijk of de Mac aan staat en het hulpprogramma draait (versie 22); vanaf 18:00 pakken de redacteuren het weer op."
     },
     {
-     "label": "TWEEDE OPSLAG ERBIJ",
+     "label": "BRONNEN OPRUIMEN",
      "do": "agent_note",
      "agent": "hoofdredacteur",
-     "note": "Maak een tweede release video-sources-2 voor nieuwe uploads van de Mac en laat lc/podclips, lc/prune en de Mac-helper beide releases lezen. Test het eerst.",
-     "hint": "Niets wordt verwijderd; ik bouw morgenochtend een tweede opslag van 1000 bestanden."
+     "note": "Maak ruimte in video-sources: laat lc/prune bronvideo's verwijderen van clips die al gemaakt zijn (moment queued, post ready, geen redo) en laat de Mac-helper die niet opnieuw downloaden. Test het, en ruim daarna op.",
+     "hint": "Morgenochtend bouw en test ik dit, zodat er weer honderden plekken vrij komen."
+    }
+   ]
+  },
+  {
+   "id": "beeldslots-leeg",
+   "agent": "nieuws",
+   "text": "Op 4, 6 en 7 december staat er op Facebook geen beeldpost om 08:30 of 20:30, en op Instagram ontbreekt 08:30 op 5 en 7 december; de nieuwsredacteur maakte gisteravond niets.",
+   "why": "Het weekplan noemt beeldposts de bottleneck en experiment 2 (vraagposts om 20:30) heeft zo te weinig metingen.",
+   "options": [
+    {
+     "label": "NIEUWS LATEN MAKEN",
+     "do": "agent_note",
+     "agent": "nieuws",
+     "note": "Tonight make at least 4 hook or news cards for the empty image slots on 4 to 7 December: Conor Falvey in Drift Masters 2027, the FD 2027 calendar with the Las Vegas finale, and one question hook without fact claims. Stick to what the source says.",
+     "hint": "Dit staat al in de opdracht van nieuws; kies dit om hem als jouw eigen instructie vast te zetten."
+    },
+    {
+     "label": "ZELF INPLANNEN",
+     "do": "open",
+     "to": "#planning",
+     "hint": "Zet zelf een vraag- of nieuwspost uit de voorraad op de lege slots."
     }
    ]
   },
   {
    "id": "experiment-split",
    "agent": "strateeg",
-   "text": "Tot 13 december staan 32 split-battles ingepland en geen enkele gewone battleclip, terwijl er 160 klaarliggen: de planner geeft split-battles voorrang.",
-   "why": "Experiment 1 van het weekplan (5 of meer van elk) kan zo niet gemeten worden.",
+   "text": "Alle 11 stream-reels die tot en met 7 december op Instagram en Facebook staan zijn split-battles; er staat geen enkele gewone battleclip ingepland.",
+   "why": "Experiment 1 (5 of meer van elk tot 13 december) kan zo niet gemeten worden.",
    "options": [
     {
      "label": "ZELF 5 OMWISSELEN",
@@ -78,7 +92,7 @@
      "label": "STRATEEG LATEN AANPASSEN",
      "do": "agent_note",
      "agent": "strateeg",
-     "note": "Experiment 1 has 32 split battles and 0 normal battle clips planned until 13 Dec, because the planner scores splits higher. Adjust the experiment or propose a planner change so both groups get 5+ posts.",
+     "note": "Experiment 1 still has only split battles planned (11 of 11 stream reels until 7 Dec) because the planner scores splits higher. Adjust the experiment or propose a planner change so both groups get 5+ posts by 13 Dec.",
      "hint": "De strateeg past het experiment of de mix aan bij zijn volgende plan."
     }
    ]
@@ -87,8 +101,14 @@
    "id": "wachten-op-jou",
    "agent": "nieuws",
    "text": "5 nieuwsposts wachten sinds 17 november op een foto (Sobakiri D1GP-kampioen, Cirba FIA IDC, Car Park Drift Jeddah, Jack Shanahan in China, boek van Vaughn Gittin Jr.).",
-   "why": "De uitslagen zijn twee weken oud en Car Park Drift Jeddah is op 4 en 5 december, daarna is die post niets meer waard.",
+   "why": "Car Park Drift Jeddah is op 4 en 5 december; daarna is die post niets meer waard, en de uitslagen zijn al twee weken oud.",
    "options": [
+    {
+     "label": "ALLEEN JEDDAH BEKIJKEN",
+     "do": "open",
+     "to": "#beoordelen/2026-11-17-car-park-drift-jeddah",
+     "hint": "De enige met een deadline: vandaag of morgen een foto of afkeuren."
+    },
     {
      "label": "OUDE UITSLAGEN AFKEUREN",
      "do": "agent_note",
@@ -100,58 +120,33 @@
      "label": "FOTO'S TOEVOEGEN",
      "do": "open",
      "to": "#beoordelen",
-     "hint": "Voeg een foto toe of keur ze zelf af in BEOORDELEN."
-    },
-    {
-     "label": "ALLEEN JEDDAH BEKIJKEN",
-     "do": "open",
-     "to": "#beoordelen/2026-11-17-car-park-drift-jeddah",
-     "hint": "De enige met een deadline: het evenement is op 4 en 5 december."
-    }
-   ]
-  },
-  {
-   "id": "voorrang-weekplan",
-   "agent": "battle",
-   "text": "Jouw voorrang (Sean Booth en de FD-rondes) wijkt af van de focus van het weekplan (DM- en FD-kalender 2027, Conor Falvey, split-battles en finales).",
-   "why": "De redacteuren lezen eerst jouw lijst, dus de onderwerpen waarop de strateeg deze week wil meten krijgen minder aandacht zodra ze weer draaien.",
-   "options": [
-    {
-     "label": "SEAN BOOTH EN WEEKPLAN SAMEN",
-     "do": "priority",
-     "first": [
-      "Sean Booth",
-      "Conor Falvey",
-      "final",
-      "drift masters",
-      "fd2026r8",
-      "James Deane",
-      "Shanahan",
-      "Piotr Więcek"
-     ],
-     "why": "Sean Booth blijft eerst, daarna de focus van het weekplan: Falvey, finales, Drift Masters en de topcoureurs.",
-     "hint": "Sean Booth blijft bovenaan, de weekplan-onderwerpen komen er direct achter."
-    },
-    {
-     "label": "WEEKPLAN VOORRANG",
-     "do": "priority",
-     "first": [
-      "Conor Falvey",
-      "final",
-      "fd2026r8",
-      "drift masters",
-      "James Deane",
-      "Shanahan",
-      "Piotr Więcek"
-     ],
-     "why": "Weekplan W49: finales en split-battles van 2026, Conor Falvey en de topcoureurs eerst.",
-     "hint": "Jouw Sean Booth-lijst vervalt deze week."
+     "hint": "Voeg zelf foto's toe of keur ze af in BEOORDELEN."
     }
    ]
   }
  ],
  "errors": [],
  "history": [
+  {
+   "at": "2026-12-02T07:45:19.768666+00:00",
+   "text": "Controle: run crashte sinds gisteren 16:30 elke ronde (KeyError 'media' in lc/publish.py), daardoor geen posts, geen planning en geen nieuwe status."
+  },
+  {
+   "at": "2026-12-02T07:45:19.768666+00:00",
+   "text": "Jouw opdracht opnieuw geprobeerd: publish valt nu terug op de video van een clip en één kapotte post stopt de ronde niet meer; getest, 11 tests groen."
+  },
+  {
+   "at": "2026-12-02T07:45:19.768666+00:00",
+   "text": "Gezien: Mac-helper (versie 22) sinds 23:42 stil, video-sources nog vol (998 van 1000)."
+  },
+  {
+   "at": "2026-12-02T07:45:19.768666+00:00",
+   "text": "Battle bijgestuurd: beide coureurs met juiste naam, max 75 s, eerst splits, max 3 calls per stream."
+  },
+  {
+   "at": "2026-12-02T07:45:19.768666+00:00",
+   "text": "Nieuws bijgestuurd: minstens 4 kop- of nieuwskaarten voor de lege beeldslots van 4 tot 7 december."
+  },
   {
    "at": "2026-12-01T07:47:06.906170+00:00",
    "text": "Controle: alle GitHub-runs gelukt, sleutels ok, Mac wakker maar nog op versie 21 en video-sources vol (1000 van 1000)."
@@ -232,20 +227,6 @@
   {
    "at": "2026-11-27T07:44:28.487454+00:00",
    "text": "Battle-redacteur bijgestuurd: call alleen voor jurybeslissingen, juiste namen, minder maar sterker."
-  },
-  {
-   "at": "2026-11-27T07:44:28.487454+00:00",
-   "text": "Voorrang gezet op Drift Masters-livestreams."
-  },
-  {
-   "at": "2026-11-27T07:44:28.487454+00:00",
-   "text": "Afgekeurd: dubbel OMT-moment.",
-   "ref": "pod-ytfoarlpj6qji-10"
-  },
-  {
-   "at": "2026-11-27T07:44:28.487454+00:00",
-   "text": "Afgekeurd: dubbel OMT-moment met foute naam.",
-   "ref": "pod-ytfoarlpj6qji-14"
   }
  ]
 }
