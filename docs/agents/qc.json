@@ -4,9 +4,13 @@
  "where": "GitHub",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-02T14:32:43.504333+00:00",
+ "updated": "2026-12-02T14:45:47.200073+00:00",
  "note": "",
  "history": [
+  {
+   "at": "2026-12-02T14:45:47.199746+00:00",
+   "text": "ronde: 861 goed, 3 met opmerking, 0 tegengehouden"
+  },
   {
    "at": "2026-12-02T08:01:47.921364+00:00",
    "text": "ronde: 853 goed, 3 met opmerking, 0 tegengehouden"
@@ -104,14 +108,10 @@
    "at": "2026-11-27T02:02:02.217162+00:00",
    "text": "tegengehouden: pod-ytfoarlpj6qji-10",
    "ref": "pod-ytfoarlpj6qji-10"
-  },
-  {
-   "at": "2026-11-27T02:02:02.217162+00:00",
-   "text": "ronde: 722 goed, 3 met opmerking, 1 tegengehouden"
   }
  ],
  "counts": {
-  "goed": 853,
+  "goed": 861,
   "opmerking": 3,
   "tegengehouden": 0
  }
