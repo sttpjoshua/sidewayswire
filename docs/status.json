@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:31:38.323550+00:00",
+ "updated": "2026-12-02T08:46:20.769084+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 849,
@@ -8,7 +8,7 @@
   "check": 7,
   "music": 2
  },
- "collected": "2026-12-02T08:31:32.844539+00:00",
+ "collected": "2026-12-02T08:46:17.021692+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -113,7 +113,7 @@
    "source": "Nürburgring Drift Cup",
    "url": "https://nuerburgring.de/news",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "how": "page"
   },
   {
@@ -154,9 +154,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -168,8 +167,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -182,7 +182,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 5,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -203,7 +203,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
@@ -223,8 +223,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   }
  ],
  "inbox": [
@@ -1964,19 +1965,19 @@
     "podcast": "Formula DRIFT",
     "title": "The Wildest Runs of Formula DRIFT 2026 | Full Season Highlights Presented by Type S Auto",
     "published": "2026-12-01",
-    "status": "new",
+    "status": "transcribed",
     "youtube": "PJqHmSQlTNo",
     "audio": null,
     "link": null,
     "art": null,
-    "seconds": null,
+    "seconds": 9610.0,
     "error": null,
-    "transcribed": null,
+    "transcribed": "2026-12-02T08:35:59.168954+00:00",
     "tries": null,
     "kind": "stream",
     "credit": "@formulad",
     "event": "THE WILDEST RUNS OF FD 2026 | FULL SEASO",
-    "has_transcript": false,
+    "has_transcript": true,
     "moments": []
    },
    {
@@ -1984,19 +1985,19 @@
     "podcast": "Jimmy Oakes",
     "title": "The FATE of my DIY ‘SUPER CAR’.. ",
     "published": "2026-12-01",
-    "status": "new",
+    "status": "transcribed",
     "youtube": "A0XIQtaGRTg",
     "audio": null,
     "link": null,
     "art": null,
-    "seconds": null,
+    "seconds": 1230.0,
     "error": null,
-    "transcribed": null,
+    "transcribed": "2026-12-02T08:36:48.291516+00:00",
     "tries": null,
     "kind": "vlog",
     "credit": "@jimmyoakes",
     "event": "THE FATE OF MY DIY ‘SUPER CAR’.. ",
-    "has_transcript": false,
+    "has_transcript": true,
     "moments": []
    },
    {
@@ -5491,9 +5492,9 @@
  },
  "streams": {
   "total": 208,
-  "transcribed": 185,
+  "transcribed": 187,
   "moments": 170,
-  "next": "The Wildest Runs of Formula DRIFT 2026 | Full Season Highlights Presented by Type S Auto",
+  "next": "High Stakes 2026 · round 7",
   "series": {
    "Adam LZ": {
     "total": 17,
@@ -5509,11 +5510,11 @@
    },
    "Formula DRIFT": {
     "total": 46,
-    "transcribed": 38
+    "transcribed": 39
    },
    "Jimmy Oakes": {
     "total": 16,
-    "transcribed": 15
+    "transcribed": 16
    },
    "The Shanahans": {
     "total": 14,
