@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:16:57.692628+00:00",
+ "updated": "2026-12-02T16:33:42.439125+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 2,
   "music": 2
  },
- "collected": "2026-12-02T16:16:50.592074+00:00",
+ "collected": "2026-12-02T16:31:48.930273+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -181,15 +181,15 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 4,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -201,9 +201,8 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
   },
   {
    "source": "Google News",
@@ -215,8 +214,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -12670,13 +12670,16 @@
    "kind": "podcast_clip",
    "status": "ready",
    "post_at": "2026-12-02T16:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-02T16:31:52.358663+00:00",
    "caption": "Adam LZ has picked up more Irish than you'd think. The Long Beach podium on the American who speaks fluent Irish slang.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#FormulaDRIFT #AdamLZ #JamesDeane #JackShanahan #sidewayswire",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-5687ca1c5a65-0__clip.mp4"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "17969078961236457",
+    "facebook": "1906650057186329"
+   },
    "credit": "@formulad",
    "check": false,
    "check_reason": "",
@@ -12754,13 +12757,15 @@
    "kind": "stream_clip",
    "status": "ready",
    "post_at": "2026-12-02T16:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-02T16:31:52.358663+00:00",
    "caption": "Both runs side by side: Lauri Heinonen and Raman Kandrasenka in Spain.\n\n🎥 Footage: OFFICIAL HIGHLIGHTS | DRIFT MASTERS 2026\n@lauriheinonen18 @driftmasters.gp\n\n#driftmasters #drifting #spain #battle #sidewayswire",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-ythcpensbcsdc-6__clip.mp4"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "tiktok": "draft:v_inbox_file~v2.7714745423168325654"
+   },
    "credit": "@driftmasters.gp",
    "check": false,
    "check_reason": "",
