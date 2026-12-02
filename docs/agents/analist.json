@@ -4,28 +4,88 @@
  "where": "GitHub, elke dag",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-02T19:46:40.927887+00:00",
+ "updated": "2026-12-02T20:03:13.006308+00:00",
  "note": "",
  "history": [
+  {
+   "at": "2026-12-02T20:03:12.962605+00:00",
+   "text": "Nog te weinig gemeten posts (1). Conclusies pas vanaf 5 posts per groep; posten start 1 december."
+  },
   {
    "at": "2026-11-26T19:42:52.815497+00:00",
    "text": "Nog te weinig gemeten posts (0). Conclusies pas vanaf 5 posts per groep; posten start 1 december."
   }
  ],
  "summary": [
-  "Nog te weinig gemeten posts (0). Conclusies pas vanaf 5 posts per groep; posten start 1 december.",
+  "Nog te weinig gemeten posts (1). Conclusies pas vanaf 5 posts per groep; posten start 1 december.",
   "Instagram: 2 volgers, +0 in 7 dagen."
  ],
  "report": {
-  "gemeten_posts": 0,
+  "gemeten_posts": 1,
   "volgers_instagram": 2,
   "groei_7_dagen": 0,
-  "per": {},
-  "beste": [],
+  "per": {
+   "format": [
+    {
+     "key": "breaking",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
+    }
+   ],
+   "soort": [
+    {
+     "key": "breaking",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
+    }
+   ],
+   "serie": [
+    {
+     "key": "?",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
+    }
+   ],
+   "uur": [
+    {
+     "key": "16:00",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
+    }
+   ],
+   "dag": [
+    {
+     "key": "wo",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
+    }
+   ]
+  },
+  "beste": [
+   {
+    "id": "2026-11-26-formula-drift-announces-2027-schedule-with-excit",
+    "title": "FD 2027 SCHEDULE IS OUT",
+    "score": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "reach": 2,
+    "format": "breaking",
+    "soort": "breaking",
+    "serie": "?",
+    "uur": "16:00",
+    "dag": "wo"
+   }
+  ],
   "zwakste": []
  },
  "counts": {
-  "gemeten posts": 0,
+  "gemeten posts": 1,
   "volgers": 2
  }
 }

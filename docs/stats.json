@@ -157,12 +157,12 @@
   "2026-12-02": {
    "instagram": {
     "followers": 2,
-    "media": 0,
-    "reach": 0,
-    "views": 0,
-    "profile_views": 0,
-    "accounts_engaged": 0,
-    "total_interactions": 0
+    "media": 2,
+    "reach": 115,
+    "views": 147,
+    "profile_views": 2,
+    "accounts_engaged": 2,
+    "total_interactions": 2
    },
    "facebook": {
     "followers": 0
@@ -210,9 +210,19 @@
    "title": "FD 2027 SCHEDULE IS OUT",
    "kind": "breaking",
    "format": "breaking",
-   "posted_at": "2026-12-01T07:16:24.747354+00:00",
+   "posted_at": "2026-12-02T15:09:13.038927+00:00",
    "score": null,
-   "people": []
+   "people": [],
+   "instagram": {
+    "reach": 2,
+    "views": 5,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   },
+   "facebook": {}
   },
   "2026-11-26-rumor-jimmy-oakes-fd-2027": {
    "title": "IS JIMMY OAKES GOING PRO IN 2027?",
@@ -240,7 +250,7 @@
    "title": "DRIVER CARD #1 · CONOR SHANAHAN",
    "kind": "card",
    "format": "card",
-   "posted_at": "2026-12-02T07:47:05.229609+00:00",
+   "posted_at": "2026-12-02T14:45:50.914037+00:00",
    "score": null,
    "people": [
     "Conor Shanahan"
@@ -258,6 +268,15 @@
    ]
   }
  },
- "by_format": {},
- "updated": "2026-12-02T14:02:07.940763+00:00"
+ "by_format": {
+  "breaking": {
+   "posts": 1,
+   "likes": 1.0,
+   "comments": 0.0,
+   "shares": 0.0,
+   "engagement": 1.0,
+   "enough": false
+  }
+ },
+ "updated": "2026-12-02T20:03:03.320732+00:00"
 }
