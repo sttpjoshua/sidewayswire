@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:46:42.318686+00:00",
+ "updated": "2026-12-02T19:01:57.447753+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 2,
   "music": 2
  },
- "collected": "2026-12-02T18:46:32.696856+00:00",
+ "collected": "2026-12-02T19:01:49.418557+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,9 +21,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -35,16 +34,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -175,15 +172,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 11,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 8,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -204,7 +200,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2847,7 +2843,120 @@
     "credit": "@adam_lz",
     "event": "I DESTROYED MY JZX100 ON THE MINAMI JUMP",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 21.2,
+      "end": 43.54,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "CAR DAMAGE REVEAL",
+      "quote": "That was a- Adam's gonna ride his car off today, buy a new car. That was a lot more than two words. Adam's got that YouTuber money. Shut up. Look at this guy with his self-tap. I am the self-tap king today Today's morning project includes a little bit of bumper repair actually damage caused by your boy TJ over there over yonder again",
+      "why": "Surprising reveal of car damage",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 57.12,
+      "end": 70.56,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "DRIVERS' ATTITUDE",
+      "quote": "This track back here is where you see all the crazy trains, all the crazy carnage. Half the fun is just dodging people crashing and doing crazy stuff. All the boys are here, we're going out for a session. We got Chelsea, Grant, TJ, Jimmy Oaks.",
+      "why": "Strong opinion on driving attitude",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 91.48,
+      "end": 105.12,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "DOOR SWAPPING",
+      "quote": "But now, we get to exchange some door marks. I heard TJ is ready for some door. Oh he's locked in. Jimmy was just buttering me up on the last hour zone. Did you leave us maybe today for once? I led us three times.",
+      "why": "Teasing hint of upcoming action",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 234.92,
+      "end": 258.52,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "CAR WORKING",
+      "quote": "I feel like this likely happens at most Matt's series, but I'm feeling very overwhelmed and very over-stimmed today. I don't know if it's the crowd, the people. I got so many good laps in with the boys and honestly like I feel like most trips my car is broken for 50% of the trip so the fact that my car has been working the whole time I've driven enough where like I could go home now and I'd be",
+      "why": "Positive reveal about car condition",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 303.46,
+      "end": 321.28,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "NIGHT SESSIONS",
+      "quote": "Pits are more packed than I've ever seen it. This isn't even everyone see if we can find Jimmy Sky fucking lean back Ready to go do some night Andes we got a showdown have you been up here this whole time We've been waiting in line at the bottom of the hill. Oh, I gotta go. YouTuber-ness.",
+      "why": "Excitement for upcoming action",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 532.12,
+      "end": 582.58,
+      "kind": "crash",
+      "guest": "Adam LZ",
+      "topic": "RUN OUT OF GAS",
+      "quote": "Unfortunately, I had to come to an end because I don't like to put gas in my cars, any of them. I like to let them run all out of gas. It's what I like to do. So... The gas station was out of gas when I went there and I said, you know what? Half a tank will be enough for all the night drifting And coincidentally as I was doing my last lap I was like I'm gonna do one more run with Messcher and I just didn't want to run out of gas and then like cause a pile up As I'm going up the hill my tires start like kicking loose and I noticed there's a giant strip of oil Someone oiled down all of Northcourse So I think it worked out perfectly We're like me running out of gas the tracks probably about to get shut down for a very long time We got a bunch of really good runs in and usually what happens is you just keep driving until you get in a pile up and then your car doesn't work anymore. Didn't happen tonight, so great night, great success, good way to end a very stressful day.",
+      "why": "Action-packed crash moment",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 585.14,
+      "end": 608.26,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "RUSSIAN JOKES",
+      "quote": "The hardest part of driving was just getting out of your own pit space, kinda crazy. But thankfully, there are a bunch of, I think, Russian Japanese drivers, and I know one word in Russian, and it's Nazdrovia, and I just kept saying it to them when they moved and they made them chuckle. I also offended some Polish people until they realized I wasn't Polish, because all I know is really bad Polish phrases, and then they laughed once they realized I was American. So, it's my story for the night.",
+      "why": "Funny personal story",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 631.46,
+      "end": 643.62,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "MINAMI TRACK TRANSFORMED",
+      "quote": "We are going on Minami, which was actually turned into like a rally track because they like cut it down and put a layer of dirt on it But it's raining and it looks like it washed a lot of the dirt off So I'm wondering how close it feels to the old asphalt",
+      "why": "Surprising track change",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytheirtxu7udq",
@@ -2927,7 +3036,120 @@
     "credit": "@adam_lz",
     "event": "EBISU CIRCUIT YOUTUBER TAKEOVER",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 5.04,
+      "end": 35.98,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "LONGEST VIDEO HIATUS",
+      "quote": "I should say a big apology. I think this is the longest I have gone without uploading a video in many years, quite possibly all time. And it was not intentional. I had a video stashed, the Tommy video, the last video you guys saw it to upload was at SEMA, but I went straight from SEMA to Japan. We did some thirsty stuff and the whole plan was I had a pretty cool rental car and I was gonna go rip some toge and that was going to be a video that was uploaded here. But the rental car company canceled because the previous renter broke the car so alas I was not able to film anything until we got to Ebisu. We're here for four days",
+      "why": "strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 55.64,
+      "end": 76.9,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "E36 DRIFT CAR",
+      "quote": "In fact, this is almost the 10th year I've been coming here. As of spring, it'll be 10 years. I show up this morning. There's a truck behind me with an E36. Who could it be? I'm not the only E36 here now. Really? Yeah. I'm kind of jealous. There's two more this trip. So, this is Chelsea's 1J wagon. Very cool, very uncommon here, but he just likes to be different and you know he loves",
+      "why": "reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 77.98,
+      "end": 91.34,
+      "kind": "moment",
+      "guest": "Adam LZ",
+      "topic": "ALL FRIENDS TOGETHER",
+      "quote": "But this trip is cool because I've been here with so many of our friends, but never everyone at the same time. Yeah, this is pretty good. It's literally like we got Jimmy, TJ, Grant, Chelsea, Danofa, Jordan, RK Toons. It's like if you took everyone that you've seen",
+      "why": "emotional",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 114.8,
+      "end": 129.3,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "CAR NEEDS WORK",
+      "quote": "Alright, there's a couple new things with the car. I guess to start off, this is actually the bestest look even though I haven't been here in like a year. It's not covered in mold. There's no mushrooms growing on the inside. Old girls almost going on 10 years and it still looks like a car. Chelsea had a thing to say about my front ride height.",
+      "why": "strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 136.2,
+      "end": 157.96,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "NEW SHOCKS",
+      "quote": "It is the highest this car's ever been. So for the first time I think the first time I came here I put a set of shocks on this car I'd never ridden passenger last time ever passenger with Jimmy my car I was like damn these things are definitely blown out from all the crashing I've done So now with what I've learned I finally got some new shocks some different springs on this car There yeah, they're up there. I don't remember what they were they might be",
+      "why": "reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 173.24,
+      "end": 191.58,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "CAR FEELS BROKEN",
+      "quote": "The whole time I've been driving this car, it's been messed up the past couple trips. I feel like I always say that, but fingers crossed it's gonna feel like a new car today. The good news is you can lower your car without even jacking it up. You can just reach in there and lower it. You're kinda not wrong. Oh, look who the cat dragged in. This is the first time we've ever been at Ebisu together, Teage. I know. Yeah. That's crazy.",
+      "why": "Strong opinion on car condition",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 222.02,
+      "end": 246.36,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "ASTON MARTIN",
+      "quote": "I didn't get to talk to you about the Aston Martin. I think you did a really good job on it. You're smirking behind the camera. No, I actually mean it. That's what happens. Adam compliments me and the world hates it. No, no, everything flies. No, I thought it was really cool. I did. I don't know if I see the Aston Martin Lite as like a car, But I think as a build it's very pretty and a good color choice. What do you mean Aspar as a car?",
+      "why": "Surprising question about car identity",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 278.32,
+      "end": 292.24,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "HARNESS MODS",
+      "quote": "Tell them why you're doing it. Yeah, because my harnesses would always slide to the side like this, and then they would get loose, like mid-pass. So I'd be like fumbling with my harnesses while I'm driving. So this is like my harness stops, and now I can't slide. What about the other side? You don't need it on that side? Well, I want to make sure it works first. I think it worked.",
+      "why": "Innovative safety measure",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yt6h3gkv5grxi",
@@ -3369,7 +3591,120 @@
     "credit": "@adam_lz",
     "event": "RIPPING THE WORLD'S MOST EXPENSIVE R32 G",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 4.14,
+      "end": 20.64,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "RARE R32 GTR",
+      "quote": "This Skyline GTR R32 is extremely special. If you don't remember some of my videos from the old days, you may not remember this car. But this is Tommy's OG R32 GTR and it may be one of the nicest 32s on the planet and I'll tell you why.",
+      "why": "Strong opinion about car quality.",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 58.4,
+      "end": 82.22,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "UNLIMITED BUDGET",
+      "quote": "I took it apart with high hopes. So before you open the hood, I need to explain that this car is a product of someone who loved Skylines, had almost 10 years to collect every rare part imaginable, unlimited budget, his own Skyline machine shop for engines, part out cars, anything you could possibly ever imagine. This is the culmination of all of that.",
+      "why": "Reveal of car's rarity.",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 82.38,
+      "end": 103.98,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "EIGHT YEAR BUILD",
+      "quote": "And just like when you have eight years to build a car, you obsess over every little thing. So like to begin I found stuff that like you couldn't get new so every piece bolted in this car besides like doors and hood Is new so like new grille impossible to find new bumpers easy lip Fenders were brand new wing skirts, you know, everything's new the spats were new",
+      "why": "Strong opinion on build quality.",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 114.32,
+      "end": 132.58,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "COLOR CHOICE",
+      "quote": "this is actually the same color as my R32 sedan back home. We both opted to paint our cars, not the original R32 white, because it has like a little bit of like a yellowish tinge to it. It's like, it's like yellow, it's like tan. So what is this color code? This is QM1, so same as 34. Now, body wise, it's almost identical to my 32.",
+      "why": "Surprising color choice.",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 162.56,
+      "end": 200.3,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "SMART MECHANIC",
+      "quote": "I've actually been putting quite a few miles on the X3M and I've been keeping it stock for now. So there's no check engine lights, knock on wood. I've just been using her to get around town, but there are some cool features of the carly device We can still take advantage of plug her in right down here funny the last car found on here is my e46 very bad 26 issues, so I don't think it'll come up with anything, but diagnostics is huge. That's how you're gonna read your codes For surprisingly this car actually has a bunch of issues I didn't know about well It's very cool is inside the app there's actually a smart mechanic feature that will explain to you what certain codes mean and even gives you tips and tricks if you want to fix it yourself, saving time and money.",
+      "why": "Reveal of car diagnostics.",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 200.4,
+      "end": 219.72,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "NO CHECK ENGINE LIGHT",
+      "quote": "Because no one wants to get taken advantage of by my camera. But what I expected to do with this car since it doesn't have a check engine light is just take advantage of the coding features within Carly, where there's a ton of cool features inside the app depending on your vehicle that let you customize and update your ride to your preferences. If you guys don't own one already, now is the time because Carly, in addition to sponsoring this video, they've given me a code to share with you guys,",
+      "why": "Surprising opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 233.98,
+      "end": 246.18,
+      "kind": "moment",
+      "guest": "Adam LZ",
+      "topic": "ENGINE SETUP",
+      "quote": "All right, so under the hood, that's what I'm curious to like. I've tried not to look at this car because obviously I want to drive it and we're going to do that in a few minutes, but we got to look at the eye candy for a second. So I'm guessing 2.8, V cam. Twin turbos?",
+      "why": "Strong reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 252.3,
+      "end": 279.4,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "NEW TURBOS",
+      "quote": "So the issue, we found a better turbo since then, But because of this insane carbon setup that HKS built, this is the advanced heritage carbon air box piping setup. The intakes actually are very close to the wastegate actuators. And so normally we'd run those other turbos and modify the intakes, but we couldn't with the carbon. So I was stuck with 2530s, but they're kind of my restrictor because I didn't want to make much power with this car. Make 650.",
+      "why": "Future hint",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytm5jsytyfiak",
