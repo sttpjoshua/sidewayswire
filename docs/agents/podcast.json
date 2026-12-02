@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: Chelsea DeNofa · Why Japan Is the Best Place to Drift - The Final Day I Will Never Forget",
- "updated": "2026-12-02T23:40:25.982845+00:00",
+ "doing": "leest: Collete Davis · I Raced Cleetus McFarland’s LeMullets… Our Car Got DESTROYED!",
+ "updated": "2026-12-02T23:42:51.184573+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-02T23:42:50.559160+00:00",
+   "text": "8 momenten uit Why Japan Is the Best Place to Drift - The Final Day I Will Never Forget",
+   "ref": "yt238gnot2fqo"
+  },
   {
    "at": "2026-12-02T23:40:25.239879+00:00",
    "text": "8 momenten uit This Is What a Life in Drifting Looks Like | 2025",
@@ -126,19 +131,17 @@
    "at": "2026-12-02T19:58:13.892953+00:00",
    "text": "8 momenten uit I bought a “sleeper” SUV",
    "ref": "ytzmcpwxlywga"
-  },
-  {
-   "at": "2026-12-02T19:56:44.662766+00:00",
-   "text": "8 momenten uit I Made My Porsche 964 Even FASTER - The Ultimate Smokies Test!",
-   "ref": "ytoa9uijuowfw"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 5,
+  "buiten het stuk": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-02",
-  "made": 32
+  "made": 33
  },
  "version": "3"
 }
