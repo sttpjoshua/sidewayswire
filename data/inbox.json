@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:01:52.237330+00:00",
+ "updated": "2026-12-02T17:16:34.710218+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -124,7 +124,7 @@
     "why": [
      "2 bronnen"
     ],
-    "skip": false,
+    "skip": true,
     "feature": false
    }
   },
@@ -878,6 +878,33 @@
    }
   },
   {
+   "id": "016fea261b54bda5",
+   "title": "Season stills. 📸",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-12-02T17:16:29.730798+00:00",
+   "published": "2026-12-02T17:01:04+00:00",
+   "items": [
+    {
+     "source": "@formulad",
+     "title": "Season stills. 📸",
+     "url": "https://www.instagram.com/p/DgdCs4gDW9A/",
+     "kind": "instagram",
+     "published": "2026-12-02T17:01:04+00:00",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/942098392_18659027788017966_7448580881754128912_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bWUYLO6fszYQ7kNvwE1S-Aj&_nc_oc=AdrRMztSi21Ma5k9z7rCRPghEwDwqonqtkWm5pLEXG6tkzbC1EddmevBloWgMWQMeKo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vnJ1AeMyvA_tmsFmVQEJ6A&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWpwXyarjKiPo9mWhv6G2C3W_A-uEZBjDP4N3nupd6XRw&oe=6B16357F",
+     "media_type": "IMAGE"
+    }
+   ],
+   "scout": {
+    "score": 48,
+    "why": [
+     "kalender"
+    ],
+    "skip": false,
+    "feature": false
+   }
+  },
+  {
    "id": "a84868575179ae23",
    "title": "Who's already booked their flights and hotels? Here's your cheat sheet for the coming months, so you have everything you need at your fingertips. The 2027 season is coming! 🔥⁠",
    "series": "DM",
@@ -923,7 +950,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -1004,7 +1031,7 @@
     }
    ],
    "scout": {
-    "score": 50,
+    "score": 49,
     "why": [
      "nieuwe auto"
     ],
@@ -1031,7 +1058,7 @@
     }
    ],
    "scout": {
-    "score": 63,
+    "score": 62,
     "why": [
      "aankondiging"
     ],
@@ -1058,7 +1085,7 @@
     }
    ],
    "scout": {
-    "score": 39,
+    "score": 38,
     "why": [
      "bekende rijder"
     ],
@@ -1167,7 +1194,7 @@
     }
    ],
    "scout": {
-    "score": 37,
+    "score": 36,
     "why": [
      "bekende rijder"
     ],
@@ -1276,7 +1303,7 @@
     }
    ],
    "scout": {
-    "score": 36,
+    "score": 35,
     "why": [
      "bekende rijder"
     ],
@@ -1547,7 +1574,7 @@
     }
    ],
    "scout": {
-    "score": 56,
+    "score": 55,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1575,7 +1602,7 @@
     }
    ],
    "scout": {
-    "score": 11,
+    "score": 10,
     "why": [],
     "skip": true,
     "feature": false
@@ -2176,33 +2203,6 @@
    }
   },
   {
-   "id": "b90710ea3551d2d7",
-   "title": "It'll buff out 🥴 #cardetailing #fitment #carcare #formuladrift",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-11-29T23:46:47.528066+00:00",
-   "published": "2026-11-29T23:30:01+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "It'll buff out 🥴 #cardetailing #fitment #carcare #formuladrift",
-     "url": "https://www.instagram.com/reel/DgV9VKgsVwv/",
-     "kind": "instagram",
-     "published": "2026-11-29T23:30:01+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ],
-   "scout": {
-    "score": 25,
-    "why": [
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "305fa4be2255012a",
    "title": "Only a few hours left!! DONT miss your chance to score on these Black Friday deals!! Fitmentindustries.com",
    "series": "FD",
@@ -2477,8 +2477,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -2588,20 +2589,23 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2627,22 +2631,22 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 8,
+   "items": 5,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
   },
   {
    "source": "Google News",
@@ -2655,14 +2659,15 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
