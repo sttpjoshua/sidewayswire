@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:16:34.710218+00:00",
+ "updated": "2026-12-02T17:31:45.850430+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -923,7 +923,7 @@
     }
    ],
    "scout": {
-    "score": 48,
+    "score": 47,
     "why": [
      "kalender"
     ],
@@ -1275,7 +1275,7 @@
     }
    ],
    "scout": {
-    "score": 58,
+    "score": 57,
     "why": [
      "nieuwe auto",
      "bekende rijder"
@@ -1441,7 +1441,7 @@
     }
    ],
    "scout": {
-    "score": 34,
+    "score": 33,
     "why": [
      "bekende rijder"
     ],
@@ -1468,7 +1468,7 @@
     }
    ],
    "scout": {
-    "score": 69,
+    "score": 68,
     "why": [
      "aankondiging",
      "bekende rijder"
@@ -1546,7 +1546,7 @@
     }
    ],
    "scout": {
-    "score": 53,
+    "score": 52,
     "why": [
      "crash",
      "bekende rijder"
@@ -2638,15 +2638,15 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2658,23 +2658,20 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
   },
   {
    "source": "Google News",
