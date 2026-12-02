@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:16:22.644147+00:00",
+ "updated": "2026-12-02T13:32:39.519440+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -1086,7 +1086,7 @@
     }
    ],
    "scout": {
-    "score": 60,
+    "score": 59,
     "why": [
      "nieuwe auto",
      "bekende rijder"
@@ -1252,7 +1252,7 @@
     }
    ],
    "scout": {
-    "score": 36,
+    "score": 35,
     "why": [
      "bekende rijder"
     ],
@@ -1279,7 +1279,7 @@
     }
    ],
    "scout": {
-    "score": 71,
+    "score": 70,
     "why": [
      "aankondiging",
      "bekende rijder"
@@ -1357,7 +1357,7 @@
     }
    ],
    "scout": {
-    "score": 55,
+    "score": 54,
     "why": [
      "crash",
      "bekende rijder"
@@ -1547,7 +1547,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -1629,7 +1629,7 @@
     }
    ],
    "scout": {
-    "score": 26,
+    "score": 25,
     "why": [
      "bekende rijder"
     ],
@@ -2465,7 +2465,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -2597,21 +2597,23 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 11,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2631,7 +2633,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
