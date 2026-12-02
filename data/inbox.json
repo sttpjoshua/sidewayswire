@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:31:54.817577+00:00",
+ "updated": "2026-12-02T20:50:45.264592+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -948,7 +948,7 @@
     }
    ],
    "scout": {
-    "score": 75,
+    "score": 74,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1247,7 +1247,7 @@
     }
    ],
    "scout": {
-    "score": 0,
+    "score": -1,
     "why": [
      "Japans"
     ],
@@ -1984,7 +1984,7 @@
     "why": [
      "kalender"
     ],
-    "skip": false,
+    "skip": true,
     "feature": false
    }
   },
@@ -2631,14 +2631,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
