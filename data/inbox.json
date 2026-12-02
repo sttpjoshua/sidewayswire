@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:02:40.198247+00:00",
+ "updated": "2026-12-02T11:16:24.017019+00:00",
  "stories": [
   {
    "id": "058fa1366597b22d",
@@ -824,6 +824,33 @@
    }
   },
   {
+   "id": "4a6f3c5e380d0384",
+   "title": "Drift Masters 2027 Calendar Revealed!",
+   "series": "DM",
+   "buzz": 1,
+   "first_seen": "2026-12-02T11:16:12.257869+00:00",
+   "published": "2026-12-02T11:05:21+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "Drift Masters 2027 Calendar Revealed!",
+     "url": "https://www.youtube.com/watch?v=CU6P70vh5As",
+     "kind": "video",
+     "published": "2026-12-02T11:05:21+00:00",
+     "media_url": "https://i4.ytimg.com/vi/CU6P70vh5As/hqdefault.jpg",
+     "media_type": "VIDEO"
+    }
+   ],
+   "scout": {
+    "score": 52,
+    "why": [
+     "nieuwe auto"
+    ],
+    "skip": false,
+    "feature": false
+   }
+  },
+  {
    "id": "b3a421b9b35edf20",
    "title": "Third place, last one from the FPV folder. 👇",
    "series": "FD",
@@ -842,7 +869,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "bekende rijder"
     ],
@@ -951,7 +978,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -1060,7 +1087,7 @@
     }
    ],
    "scout": {
-    "score": 39,
+    "score": 38,
     "why": [
      "bekende rijder"
     ],
@@ -1331,7 +1358,7 @@
     }
    ],
    "scout": {
-    "score": 59,
+    "score": 58,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -2258,33 +2285,6 @@
    }
   },
   {
-   "id": "7cbfbdff67faee78",
-   "title": "My C6 Corvette burst into flames at Hyperfest 🔥",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-11-29T19:31:59.465245+00:00",
-   "published": "2026-11-29T18:30:01+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "My C6 Corvette burst into flames at Hyperfest 🔥",
-     "url": "https://www.instagram.com/reel/DgVbYMsFSaN/",
-     "kind": "instagram",
-     "published": "2026-11-29T18:30:01+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ],
-   "scout": {
-    "score": 25,
-    "why": [
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "093e82d8646b4e88",
    "title": "Best noise in the Formula Drift paddock. Sound on 🔊 #formuladrift #2jz #e46 #drift #bmw",
    "series": "FD",
@@ -2450,9 +2450,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -2605,7 +2604,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -2633,7 +2632,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {

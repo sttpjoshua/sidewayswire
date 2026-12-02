@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:02:44.829077+00:00",
+ "updated": "2026-12-02T11:16:29.912895+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 849,
@@ -8,7 +8,7 @@
   "check": 7,
   "music": 2
  },
- "collected": "2026-12-02T11:02:40.198247+00:00",
+ "collected": "2026-12-02T11:16:24.017019+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,9 +21,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -176,7 +175,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -204,7 +203,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -837,6 +836,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Drift Masters 2027 Calendar Revealed!",
+   "series": "DM",
+   "buzz": 1,
+   "published": "2026-12-02T11:05:21+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "Drift Masters 2027 Calendar Revealed!",
+     "url": "https://www.youtube.com/watch?v=CU6P70vh5As",
+     "kind": "video",
+     "published": "2026-12-02T11:05:21+00:00",
+     "media_url": "https://i4.ytimg.com/vi/CU6P70vh5As/hqdefault.jpg",
+     "media_type": "VIDEO"
     }
    ]
   },
@@ -1737,23 +1753,6 @@
      "kind": "instagram",
      "published": "2026-11-29T19:57:03+00:00",
      "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPiqE71KS9VnCLKgFfBfiBsnryuQHlBJFDLDxseM6zCuTzuN8hJMxrWXR9T3OlR1vDcNkNC_TdRwi19qIeGaJUVjSqroShv9RYl9lQ.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=3mWm5XCoInAQ7kNvwGeJ6jB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4Mzg5NjIwOTc4Mjk0MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=39c882d0c729d4be&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDI4MUMwOEMwQTA0MEZGQkRGNjlFMDlBM0Q2Q0QyNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JEQTUxNUIxRDQ5RDRBOTY5MzIxQzU3NTNENUQ1REQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa44uG21N_9BRUCKAJDMywXQEeu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=KmPgknP5gPf-fJd5cGcaWQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U26QUSYbsuLEVCEIlSSoFClZH24VbiCptHQoOwUaPwqGSR8rzwxOVbdkWR5c2m0CSvYXU4g5rg3TvftVT8L8yBN8zmDaAwE2_JO9AbXD2QsunFmNzP_hXDXXqOpEHAJvhnR0&oh=00_AQVZNI7kLb7wz9xhLIFFxw_MEVlsJ-4FfVY4YkBAxT3vyw&oe=6B0EA796",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "My C6 Corvette burst into flames at Hyperfest 🔥",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-29T18:30:01+00:00",
-   "items": [
-    {
-     "source": "@colletedavis",
-     "title": "My C6 Corvette burst into flames at Hyperfest 🔥",
-     "url": "https://www.instagram.com/reel/DgVbYMsFSaN/",
-     "kind": "instagram",
-     "published": "2026-11-29T18:30:01+00:00",
-     "media_url": null,
      "media_type": "VIDEO"
     }
    ]
