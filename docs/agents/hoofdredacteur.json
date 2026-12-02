@@ -6,7 +6,7 @@
  "doing": null,
  "updated": "2026-12-02T07:45:19.768666+00:00",
  "note": "Probeer opnieuw wat er fout ging",
- "briefing": "Het posten lag sinds gisteren 16:30 stil: elke ronde van run crashte op 69 klare clips zonder media-veld; dat heb ik gerepareerd en getest, de ronde van 09:00 draait weer, maar de Mac is sinds 23:42 niet meer gezien en de opslag video-sources is nog vol (998 van 1000).\nAfgelopen nacht: de battle-redacteur maakte 75 momenten uit de Top 16 van FD Long Beach, Atlanta en Orlando 2026, geen posts van nieuws of community. Sterkst: Higa tegen Deane op Long Beach (contact en angle), de Shanahan-broers tegen elkaar in Atlanta, en Forsberg tegen Cole Richards met OMT in Atlanta. Zwak: 0 splits, 27 jurybeslissingen, veel momenten van 90 seconden en namen fout of leeg (James Dean, Odie Bocces, alleen 'Formula DRIFT').\nVandaag (nog in testmodus): 08:30 FD-eindstand 2026, 12:30 split Aasbo tegen Field, 17:30 Adam LZ goes full Irish, 20:30 de vraagpost Style or grip op Facebook.\nWeekplan: tot en met 7 december staan op Instagram en Facebook 18 reels tegen 9 beeldposts (67 procent reels, plan 50), op 4, 6 en 7 december ontbreken beeldposts en alle 11 geplande stream-reels zijn splits. Bijgestuurd: battle krijgt strengere regels (beide coureurs met juiste naam, max 75 s, eerst splits, max 3 calls per stream) en nieuws de opdracht om vannacht minstens 4 kop- of nieuwskaarten te maken (Falvey, FD- en DM-kalender 2027). Jouw Sean Booth-voorrang blijft staan; 0 posts goed- of afgekeurd (de 5 wachtende posts wachten op jouw foto). Zie de keuzes hieronder.",
+ "briefing": "Het posten lag sinds gisteren 16:30 stil: elke ronde van run crashte op 69 klare clips zonder media-veld; dat heb ik gerepareerd en getest, de ronde van 08:45 is weer gelukt, maar de Mac is sinds 23:42 niet meer gezien en de opslag video-sources is nog vol (998 van 1000).\nAfgelopen nacht: de battle-redacteur maakte 75 momenten uit de Top 16 van FD Long Beach, Atlanta en Orlando 2026, geen posts van nieuws of community. Sterkst: Higa tegen Deane op Long Beach (contact en angle), de Shanahan-broers tegen elkaar in Atlanta, en Forsberg tegen Cole Richards met OMT in Atlanta. Zwak: 0 splits, 27 jurybeslissingen, veel momenten van 90 seconden en namen fout of leeg (James Dean, Odie Bocces, alleen 'Formula DRIFT').\nVandaag (nog in testmodus): 08:30 FD-eindstand 2026, 12:30 split Aasbo tegen Field, 17:30 Adam LZ goes full Irish, 20:30 de vraagpost Style or grip op Facebook.\nWeekplan: tot en met 7 december staan op Instagram en Facebook 18 reels tegen 9 beeldposts (67 procent reels, plan 50), op 4, 6 en 7 december ontbreken beeldposts en alle 11 geplande stream-reels zijn splits. Bijgestuurd: battle krijgt strengere regels (beide coureurs met juiste naam, max 75 s, eerst splits, max 3 calls per stream) en nieuws de opdracht om vannacht minstens 4 kop- of nieuwskaarten te maken (Falvey, FD- en DM-kalender 2027). Jouw Sean Booth-voorrang blijft staan; 0 posts goed- of afgekeurd (de 5 wachtende posts wachten op jouw foto). Zie de keuzes hieronder.",
  "counts": {
   "goedgekeurd": 0,
   "afgekeurd": 0,
@@ -17,7 +17,7 @@
   {
    "id": "testmodus-1-december",
    "agent": "qc",
-   "text": "Posten zou sinds 1 december live zijn, maar de laatste geplaatste posts kregen 'dry-run' en ik kan de instelling LC_DRY_RUN niet lezen; door de crash ging er bovendien sinds gisteren 16:30 helemaal niets uit.",
+   "text": "LC_DRY_RUN staat nog aan: de ronde van 08:45 zette de 6 gemiste posts van gisteren en vanochtend (onder meer de FD-eindstand en Driver Card Conor Shanahan) op 'dry-run' zonder dat ze online gingen.",
    "why": "Zolang de testmodus aan staat verbruikt elke ronde een klare post zonder meting, en het weekplan wil deze week de eerste 5 metingen per soort.",
    "options": [
     {
@@ -30,7 +30,7 @@
      "label": "BEWUST NOG TESTEN",
      "do": "open",
      "to": "#planning",
-     "hint": "De testmodus blijft; de gemiste posts van gisteren en vanochtend gaan bij de volgende ronde als test door."
+     "hint": "De testmodus blijft; zet de gemiste posts zelf terug in de planning als je ze later echt wil plaatsen."
     }
    ]
   },
@@ -129,7 +129,7 @@
  "history": [
   {
    "at": "2026-12-02T07:45:19.768666+00:00",
-   "text": "Controle: run crashte sinds gisteren 16:30 elke ronde (KeyError 'media' in lc/publish.py), daardoor geen posts, geen planning en geen nieuwe status."
+   "text": "Controle: run crashte sinds gisteren 16:30 elke ronde (KeyError 'media' in lc/publish.py), daardoor geen posts, geen planning en geen nieuwe status. De ronde van 08:45 is weer gelukt."
   },
   {
    "at": "2026-12-02T07:45:19.768666+00:00",
