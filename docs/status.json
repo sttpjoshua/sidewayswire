@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:01:57.196133+00:00",
+ "updated": "2026-12-02T21:16:52.280085+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-02T21:01:49.469247+00:00",
+ "collected": "2026-12-02T21:16:46.100771+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,8 +21,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -35,14 +36,15 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -180,14 +182,16 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -200,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
@@ -5518,7 +5522,120 @@
     "credit": "",
     "event": "I SECRETLY LISTED SABRINA'S CAR FOR SALE",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 99.06,
+      "end": 125.28,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "R34 GIVEAWAY",
+      "quote": "boys we have like less than three days left for you guys to get your chance to enter to win the R34 and right now we're doing double entries So every one dollar on the site gets you two entries all the way to the very end which is this Tuesday It's really wild because I don't think we're ever gonna have this crazy of a giveaway car ever again shout out to reboot this 34 is an example of the",
+      "why": "Exciting update on giveaway",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 175.82,
+      "end": 211.12,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "IRIS FOR SALE",
+      "quote": "Damn. Now one of the worst things about owning a bunch of cars There's like the upkeep in maintenance, which is no surprise But you know what car sucks to upkeep the most is this iris We've had this car for almost five years and I brought it for Sabrina It was like her ultimate dream car and as you guys know she has the 992 Porsche which actually she didn't drive today She drove my m4, but she has two cars and ever since she got the Porsche I don't blame her she hasn't driven the iris at all. I've been telling her I'm like Sabrina get rid of the car Let's sell it and she goes. I don't know. I you know Maybe after a few moments of driving the 992,",
+      "why": "Personal and revealing",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 220.4,
+      "end": 257.12,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "EXPENSIVE TIRES",
+      "quote": "One, this car needs two tires. When you have a 6,000 pound vehicle on like supercar tires, like the only tire size that fits on these HREs because they are 23 inch wheels are Pirelli PZeros. And when the tires start to ball or even wear down to the wear marks, the entire alignment goes to crap and the car starts to feel and drive and handle like crap. And these tires don't even look that bald yet, but like they're down to their wear marks. These tires cost $4,500 to replace. It's like 1200 or 1300 tires. It's ridiculous. So I ordered a new tires, I'm gonna go and drop this car off.",
+      "why": "Surprising and expensive detail",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 259.72,
+      "end": 279.42,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "WRAP OFF",
+      "quote": "because I'm bringing my golf clubs to Vegas and we're gonna be golfing as much as we can. So for this instance, It's gonna be nice to have this car, but I'm gonna get tires replaced I think it's time to take this wrap off as well It is just starting to get pretty beat up the material is starting to get a little crusty now What's gonna be unfortunate is that when I take the wrap off this car, which Sabrina doesn't know I'm doing this",
+      "why": "Reveal of future action",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 289.52,
+      "end": 308.04,
+      "kind": "rumor",
+      "guest": "TJ Hunt",
+      "topic": "URUS FOR SALE",
+      "quote": "She's gonna get pissed when she finds out if she finds out you need payback I'm gonna list Sabrina's Urus for sale and she has no idea. It's sick. So I want us to take the, we'll take the wrap off because if I'm gonna sell it, I wanna sell it in it's nicest condition, which will be without this wrap because it's starting to get a little bit old.",
+      "why": "Surprising reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 316.06,
+      "end": 333.04,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "MILEAGE MILESTONE",
+      "quote": "This car, do you know how many miles around this car? 63,000. 83,000. I'm close. It's probably one of the highest mileage urses, but I've spent even, I've spent a disgusting amount of money on all the maintenance and upkeep and all the services.",
+      "why": "Big reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 341.06,
+      "end": 361.66,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "TEAM SPIRIT",
+      "quote": "and it's gonna send it to her and she's gonna be freaking out and it's gonna be pissed because she's gonna find out that I listed it. Guys, don't do that. If you're, if we're all, it's gonna happen. If we're all gonna be a team, if we're gonna be a team right now, the one time I asked you to be a team right now, don't do it. It's gonna be overcast tomorrow and when the car's in the sun it's way easier to unwrap.",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 452.1,
+      "end": 473.74,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "SELLING SECRETLY",
+      "quote": "The wrap will come off really easily once the sun comes out and it's sitting outside, but I'm going to try to get the tires done first and then we'll try to take this stuff off, make the listing and we'll see how long it takes. Hopefully, what if I just sell it and she doesn't even know it. I'm like, oh, it's gone. How about we just don't, how about we, you don't report us, first of all. Second, see how long it takes for her to notice that it doesn't exist.",
+      "why": "Funny and surprising",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytgningczcsic",
@@ -6241,7 +6358,120 @@
     "credit": "",
     "event": "I HOPE I DON'T REGRET THIS...",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 13.24,
+      "end": 32.84,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "ASPERN CAR RETURNS",
+      "quote": "For the last 45 days, the Aspern has been gone, it's been at paint, it's been getting bodywork, I showed you guys a brief little snippet in the last video, today we're gonna go pick it up and bring it back, because we got how many days, Cal, Talsima? Not enough! I don't like that! Let's go! Get in the truck baby, get in the ass man. We're the ass team today just for the hype",
+      "why": "Excitement about a new car reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 45.82,
+      "end": 65.68,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "TEXTING WHILE DRIVING",
+      "quote": "Oh, he was an accident. He was texting again while driving and he almost drove off without. Andrew, I was just teeing up. He was like this. I was teeing up the address. Just like this I Always like to have like a map location of where we're going even though I know where we're going I like to have like the location just so I could am I the only one that's like that",
+      "why": "Funny and relatable moment",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 75.24,
+      "end": 102.44,
+      "kind": "moment",
+      "guest": "TJ Hunt",
+      "topic": "SUDDEN RAIN",
+      "quote": "It's only been a 20-minute drive Calvin actually fell asleep and you're lucky cuz I was about to mess with you know You heard it. You're subconscious. It just started raining like in a weird little pocket. Look, there's blue sky right there. Blue sky right there. We caught just a little bit of rain that was coming through. Dude, it was sunny like 20 minutes ago and literally I was like, oh one o'clock's about and it just starts dumping. I was like, okay. Super sunny. It's beautiful. We come here. We're raining. Do you want to see it now?",
+      "why": "Unexpected weather change",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 116.18,
+      "end": 135.08,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "FIRST LOOK",
+      "quote": "Okay, but first off, how are you? Are you happy with how the advantage looks? Oh yeah. It looks sick. This is the first time I'm seeing it complete right now. Really? Yeah, I haven't been here. So this is like me and you are seeing it right now. I saw it earlier and I was like, these guys pumped it up. This is the mastermind behind it. This is senior. Thank you so much. We brought you guys some gifts. Oh, thank you.",
+      "why": "Excitement and anticipation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 170.74,
+      "end": 192.66,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "SICK LOOK",
+      "quote": "So it's on, it's so, it has the hood on, the body kit on, but the stock wheels still obviously. Stock wheels on there, no rockers, no rear bumper. That shit is sick. Now the color's very reactive, so in the shade, it looks good, but in the sun, which we don't have, it's wildly amazing. Oh my God.",
+      "why": "Strong positive reaction",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 258.4,
+      "end": 280.54,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "COLOR REVEAL",
+      "quote": "Holy shit. Wow you guys it is Color oh my god that color was it I'm so I've been saving this color for something and I'm so happy Patrick this looks amazing. We did it. We did it incredible",
+      "why": "Excitement over color",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 289.36,
+      "end": 322.94,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "BODY LINES",
+      "quote": "She like back and forth molding it the view from the front is crazy. I just I didn't give you much to work with Dude the body lines are so hot Wow that front end shot I'll just wait till we get the bumper on and it wow guys some 300 has sent me all the photos to the whole vents are I'm right right now, which I'll probably still Drop off for clear next week, but You guys know how much attention we put into all of our cars",
+      "why": "Praise for body lines",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 353.9,
+      "end": 374.8,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "URIC ACID LEVELS",
+      "quote": "One thing was my uric acid. It came back at a 3.2 level, which is below the labs reference page. And I wouldn't even have known that had I not done this test. I got to see other things like my vitamin D, my cholesterol, and my hormones. There's a bunch of different markers that you can go and check. And the best thing about this is once you have an idea of things that might be below or above the average range, you can actually start taking action at correcting those things.",
+      "why": "Surprising health fact",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytz0wfxwbxkpu",
