@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: Adam LZ · I Made My Porsche 964 Even FASTER - The Ultimate Smokies Test!",
- "updated": "2026-12-02T19:55:30.973599+00:00",
+ "doing": "leest: Adam LZ · I bought a “sleeper” SUV",
+ "updated": "2026-12-02T19:56:45.334286+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-02T19:56:44.662766+00:00",
+   "text": "8 momenten uit I Made My Porsche 964 Even FASTER - The Ultimate Smokies Test!",
+   "ref": "ytoa9uijuowfw"
+  },
   {
    "at": "2026-12-02T19:35:08.555100+00:00",
    "text": "8 momenten uit My Mint Porsche 964 Gets a Complete Interior Transformation",
@@ -126,19 +131,16 @@
    "at": "2026-11-26T19:25:59.304239+00:00",
    "text": "0 momenten uit From High Hopes to out in Top 32 | DRIFT MASTERS RIGA",
    "ref": "ytgqsbndx9s94"
-  },
-  {
-   "at": "2026-11-26T19:25:55.517343+00:00",
-   "text": "0 momenten uit WE SHOULD HAVE BROUGHT A BOAT TO FORMULA DRIFT INDIANAPOLIS",
-   "ref": "yt10pw5bhbjma"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-02",
-  "made": 7
+  "made": 8
  },
  "version": "3"
 }
