@@ -2,10 +2,10 @@
  "id": "battle",
  "name": "Battle-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
- "state": "bezig",
- "doing": "nog 2 video's te lezen",
- "updated": "2026-12-01T21:32:26.213061+00:00",
- "note": "Only action on track: a qualifying run up to its score, a full battle, a crash, an OMT or the final. Skip driver introductions, car spec readouts, pre-battle talk, interviews and explanations of judging. Use kind 'call' only when the judges announce the decision on a battle. Put every driver in the run in people, full name as in the driver list (James Deane, Fredric Aasbo, Aurimas Bakchis, Conor Shanahan). Keep 15-75 s. This week: split-screen battles and finals from the 2026 FD and DM seasons first; every split needs both complete runs. For the best battles also make a normal 'battle' moment, we need both formats for a test. 15 strong moments beat 30 weak ones.",
+ "state": "pauze",
+ "doing": "pauze: werktijd, de Mac is van jou (weekdagen 08:30-18:00)",
+ "updated": "2026-12-02T08:40:54.476513+00:00",
+ "note": "Only action on track: a qualifying run up to its score, a full battle, a crash, an OMT or the final. Skip intros, interviews and judging explanations. People: BOTH drivers of every battle, full names as in the driver list (James Deane not James Dean, Aurimas Bakchis for Odi, Fredric Aasbo, Vaughn Gittin Jr.); never use 'Formula DRIFT' as guest and never leave people empty. Hard limit 75 s. For every battle with two complete runs make a split moment first, plus a normal 'battle' moment for the best ones (we test both). Use 'call' only for the judges' decision, at most 3 per stream. 15 strong moments beat 30 weak ones.",
  "history": [
   {
    "at": "2026-12-01T21:31:43.782811+00:00",
@@ -134,14 +134,11 @@
   }
  ],
  "errors": [],
- "drops": {
-  "te kort of te lang": 20,
-  "buiten het stuk": 2
- },
+ "drops": {},
  "sample": "",
  "counts": {
-  "day": "2026-12-01",
-  "made": 3
+  "day": "2026-12-02",
+  "made": 0
  },
  "version": "3"
 }
