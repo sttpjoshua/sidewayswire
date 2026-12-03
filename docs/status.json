@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:16:35.928633+00:00",
+ "updated": "2026-12-03T16:33:39.789628+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 6,
   "music": 2
  },
- "collected": "2026-12-03T16:16:28.157370+00:00",
+ "collected": "2026-12-03T16:31:47.888815+00:00",
  "instagram": true,
  "sources": [
   {
@@ -35,8 +35,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -112,7 +113,7 @@
    "source": "Nürburgring Drift Cup",
    "url": "https://nuerburgring.de/news",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "how": "page"
   },
   {
@@ -132,14 +133,16 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -172,21 +175,22 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 10,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -200,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -16807,13 +16811,16 @@
    "kind": "podcast_clip",
    "status": "ready",
    "post_at": "2026-12-03T16:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-03T16:31:51.447814+00:00",
    "caption": "A drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#FormulaDRIFT #LongBeach #TireSmoke #sidewayswire",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-5687ca1c5a65-2__clip.mp4"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "17897620218436427",
+    "facebook": "1506908384987721"
+   },
    "credit": "@formulad",
    "check": false,
    "check_reason": "namen nakijken",
@@ -16891,13 +16898,15 @@
    "kind": "stream_clip",
    "status": "ready",
    "post_at": "2026-12-03T16:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-03T16:31:51.447814+00:00",
    "caption": "Both runs side by side: Duane McKeever and Nasser Habali in Spain.\n\n🎥 Footage: OFFICIAL HIGHLIGHTS | DRIFT MASTERS 2026\n@duanemckeever25 @nasseralharbali @driftmasters.gp\n\n#driftmasters #drifting #spain #battle #sidewayswire",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-ythcpensbcsdc-7__clip.mp4"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "tiktok": "draft:v_inbox_file~v2.7715116509344909334"
+   },
    "credit": "@driftmasters.gp",
    "check": false,
    "check_reason": "",
