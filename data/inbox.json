@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:46:37.318013+00:00",
+ "updated": "2026-12-03T15:02:31.992001+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -988,7 +988,7 @@
     }
    ],
    "scout": {
-    "score": 61,
+    "score": 60,
     "why": [
      "aankondiging"
     ],
@@ -1308,7 +1308,7 @@
     }
    ],
    "scout": {
-    "score": 55,
+    "score": 54,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1336,7 +1336,7 @@
     }
    ],
    "scout": {
-    "score": 35,
+    "score": 34,
     "why": [
      "bekende rijder"
     ],
@@ -1498,7 +1498,7 @@
     }
    ],
    "scout": {
-    "score": 38,
+    "score": 37,
     "why": [
      "kalender"
     ],
@@ -1606,7 +1606,7 @@
     }
    ],
    "scout": {
-    "score": 36,
+    "score": 35,
     "why": [
      "kalender"
     ],
@@ -1633,7 +1633,7 @@
     }
    ],
    "scout": {
-    "score": 16,
+    "score": 15,
     "why": [],
     "skip": false,
     "feature": false
@@ -2523,7 +2523,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2662,21 +2662,22 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
-  },
-  {
-   "source": "Google News",
-   "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
    "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
+   "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
+   "ok": true,
+   "items": 3,
+   "how": "feed"
+  },
+  {
+   "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
