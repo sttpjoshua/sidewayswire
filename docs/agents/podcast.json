@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: Vaughn Gittin Jr. · Does the Mustang RTR Beat the CRX?!",
- "updated": "2026-12-03T04:44:50.587814+00:00",
+ "doing": "leest: Vaughn Gittin Jr. · T-Pain Gives Hert A Mustang We Built!!",
+ "updated": "2026-12-03T04:47:05.233568+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-03T04:47:04.535370+00:00",
+   "text": "8 momenten uit Does the Mustang RTR Beat the CRX?!",
+   "ref": "ytd9xcaqlofvm"
+  },
   {
    "at": "2026-12-03T04:24:40.020546+00:00",
    "text": "8 momenten uit This Is Just The Beginning!",
@@ -126,19 +131,16 @@
    "at": "2026-12-03T01:44:40.364398+00:00",
    "text": "8 momenten uit Engine FINALLY in my R34 GTR - LOOKS INCREDIBLE ",
    "ref": "ytfumd9vslozu"
-  },
-  {
-   "at": "2026-12-03T01:42:04.806087+00:00",
-   "text": "8 momenten uit Time to FINISH my R34 GTR!",
-   "ref": "ytzitm1bolpy"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 41
+  "made": 42
  },
  "version": "3"
 }
