@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-03T11:31:52.844260+00:00",
+ "updated": "2026-12-03T11:46:31.267736+00:00",
  "stories": [
+  {
+   "id": "3d2cd01116a64031",
+   "title": "Red Bull Drift Masters Grand Finale 2027 – tickets on sale now!",
+   "series": "DM",
+   "buzz": 2,
+   "first_seen": "2026-12-03T11:16:08.407666+00:00",
+   "published": "2026-12-03T11:08:08+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "Red Bull Drift Masters Grand Finale 2027 – tickets on sale now!",
+     "url": "https://www.youtube.com/shorts/njOe_p0-gVM",
+     "kind": "video",
+     "published": "2026-12-03T11:05:35+00:00",
+     "media_url": "https://i3.ytimg.com/vi/njOe_p0-gVM/hqdefault.jpg",
+     "media_type": "VIDEO"
+    },
+    {
+     "source": "@driftmasters.gp",
+     "title": "Red Bull Drift Masters Grand Finale 2027 – tickets on sale now!⁠",
+     "url": "https://www.instagram.com/reel/Dge-yZPI0gR/",
+     "kind": "instagram",
+     "published": "2026-12-03T11:08:08+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ],
+   "scout": {
+    "score": 31,
+    "why": [
+     "kalender",
+     "2 bronnen",
+     "ruis"
+    ],
+    "skip": true,
+    "feature": false
+   }
+  },
   {
    "id": "9e5db310c2ea19e5",
    "title": "Drift Masters Riga 2027",
@@ -56,7 +94,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "2 bronnen"
     ],
@@ -896,34 +934,6 @@
    }
   },
   {
-   "id": "3d2cd01116a64031",
-   "title": "Red Bull Drift Masters Grand Finale 2027 – tickets on sale now!",
-   "series": "DM",
-   "buzz": 1,
-   "first_seen": "2026-12-03T11:16:08.407666+00:00",
-   "published": "2026-12-03T11:05:35+00:00",
-   "items": [
-    {
-     "source": "Drift Masters",
-     "title": "Red Bull Drift Masters Grand Finale 2027 – tickets on sale now!",
-     "url": "https://www.youtube.com/shorts/njOe_p0-gVM",
-     "kind": "video",
-     "published": "2026-12-03T11:05:35+00:00",
-     "media_url": "https://i3.ytimg.com/vi/njOe_p0-gVM/hqdefault.jpg",
-     "media_type": "VIDEO"
-    }
-   ],
-   "scout": {
-    "score": 23,
-    "why": [
-     "kalender",
-     "ruis"
-    ],
-    "skip": true,
-    "feature": false
-   }
-  },
-  {
    "id": "b6a50fc96de5205d",
    "title": "Red Bull Drift Masters Confirms Return to Mondello Park in 2027",
    "series": "FD + DM",
@@ -996,7 +1006,7 @@
     }
    ],
    "scout": {
-    "score": 41,
+    "score": 40,
     "why": [
      "bekende rijder"
     ],
@@ -1185,7 +1195,7 @@
     }
    ],
    "scout": {
-    "score": 24,
+    "score": 23,
     "why": [],
     "skip": false,
     "feature": false
@@ -1210,7 +1220,7 @@
     }
    ],
    "scout": {
-    "score": 22,
+    "score": 21,
     "why": [],
     "skip": false,
     "feature": false
@@ -1235,7 +1245,7 @@
     }
    ],
    "scout": {
-    "score": 39,
+    "score": 38,
     "why": [
      "bekende rijder"
     ],
@@ -1720,7 +1730,7 @@
     }
    ],
    "scout": {
-    "score": 46,
+    "score": 45,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1748,7 +1758,7 @@
     }
    ],
    "scout": {
-    "score": 28,
+    "score": 27,
     "why": [
      "bekende rijder"
     ],
@@ -1802,7 +1812,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -1829,7 +1839,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2623,9 +2633,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -2645,14 +2654,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 9,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2672,8 +2681,9 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2685,8 +2695,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
