@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:31:50.589943+00:00",
+ "updated": "2026-12-03T05:46:32.104709+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T05:31:42.043805+00:00",
+ "collected": "2026-12-03T05:46:23.309869+00:00",
  "instagram": true,
  "sources": [
   {
@@ -29,14 +29,15 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -175,7 +176,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 9,
    "how": "feed"
   },
   {
