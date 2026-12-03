@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:46:48.207129+00:00",
+ "updated": "2026-12-03T20:02:59.974266+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -943,6 +943,31 @@
    }
   },
   {
+   "id": "a9158dca1304ed14",
+   "title": "MOLLS GAP | Killarney Historics Rally",
+   "series": "FD + DM",
+   "buzz": 1,
+   "first_seen": "2026-12-03T20:02:15.483624+00:00",
+   "published": "2026-12-03T20:00:01+00:00",
+   "items": [
+    {
+     "source": "Conor Shanahan",
+     "title": "MOLLS GAP | Killarney Historics Rally",
+     "url": "https://www.youtube.com/watch?v=1h4iobKfujI",
+     "kind": "video",
+     "published": "2026-12-03T20:00:01+00:00",
+     "media_url": "https://i2.ytimg.com/vi/1h4iobKfujI/hqdefault.jpg",
+     "media_type": "VIDEO"
+    }
+   ],
+   "scout": {
+    "score": 28,
+    "why": [],
+    "skip": false,
+    "feature": false
+   }
+  },
+  {
    "id": "457a8e1545f62193",
    "title": "#TeamToyota The homie larry_chen_foto captured some great shots of the #FormulaSupra before it was loaded up to head home after the 2026 semashow with kwautomotivegmbh 💪🏼",
    "series": "FD",
@@ -988,7 +1013,7 @@
     }
    ],
    "scout": {
-    "score": 5,
+    "score": 4,
     "why": [
      "ruis"
     ],
@@ -1385,7 +1410,7 @@
     }
    ],
    "scout": {
-    "score": 35,
+    "score": 34,
     "why": [
      "bekende rijder"
     ],
@@ -1571,7 +1596,7 @@
     }
    ],
    "scout": {
-    "score": 17,
+    "score": 16,
     "why": [],
     "skip": false,
     "feature": false
@@ -2439,31 +2464,6 @@
    }
   },
   {
-   "id": "fe62ce5b815a6326",
-   "title": "INSTANT REACTION: Celtics ‘SUPER DISAPPOINTING' once again as they fall to Warriors",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-12-01T04:16:18.623206+00:00",
-   "published": "2026-11-23T18:42:12+00:00",
-   "items": [
-    {
-     "source": "Google News · Yahoo Sports",
-     "title": "INSTANT REACTION: Celtics ‘SUPER DISAPPOINTING' once again as they fall to Warriors",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQk1rQ0M2UnZSSFE2d2lPdlByZVUzNTg3VkJld0hNZlFkRWx2bmw3NExpT0RQNFJXamJJS3p2TFBJTFMwaURITTM5YTh0OVlnOVRSS196STE3VEpVTWU0djdJZE0tSGRmLVpSaDRwazhWNzRwOTZlWnRHZ2ltdTlyeTVieXJOT2EwWnhxa3lzazd5TkFtMUE?oc=5",
-     "kind": "article",
-     "published": "2026-11-23T18:42:12+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ],
-   "scout": {
-    "score": 10,
-    "why": [],
-    "skip": true,
-    "feature": false
-   }
-  },
-  {
    "id": "6c099050e718b1d6",
    "title": "Are the Celtics True CONTENDERS After Impressive Start? | Still Poddable",
    "series": "FD",
@@ -2500,16 +2500,14 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
@@ -2576,9 +2574,8 @@
   {
    "source": "D1 Grand Prix (D1GP)",
    "url": "https://d1gp.co.jp",
-   "ok": true,
-   "items": 10,
-   "how": "feed"
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='d1gp.co.jp', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<"
   },
   {
    "source": "auto sport web · drift",
@@ -2626,7 +2623,7 @@
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
@@ -2661,7 +2658,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2682,14 +2679,14 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "how": "feed"
   },
   {

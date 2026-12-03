@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:47:02.074870+00:00",
+ "updated": "2026-12-03T20:03:11.435866+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 856,
@@ -8,7 +8,7 @@
   "posted": 8,
   "music": 2
  },
- "collected": "2026-12-03T19:46:48.207129+00:00",
+ "collected": "2026-12-03T20:02:59.974266+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,16 +21,14 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
@@ -97,9 +95,8 @@
   {
    "source": "D1 Grand Prix (D1GP)",
    "url": "https://d1gp.co.jp",
-   "ok": true,
-   "items": 10,
-   "how": "feed"
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='d1gp.co.jp', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<"
   },
   {
    "source": "auto sport web · drift",
@@ -147,7 +144,7 @@
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
@@ -182,7 +179,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -203,14 +200,14 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -933,6 +930,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "MOLLS GAP | Killarney Historics Rally",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-12-03T20:00:01+00:00",
+   "items": [
+    {
+     "source": "Conor Shanahan",
+     "title": "MOLLS GAP | Killarney Historics Rally",
+     "url": "https://www.youtube.com/watch?v=1h4iobKfujI",
+     "kind": "video",
+     "published": "2026-12-03T20:00:01+00:00",
+     "media_url": "https://i2.ytimg.com/vi/1h4iobKfujI/hqdefault.jpg",
+     "media_type": "VIDEO"
     }
    ]
   },
@@ -1883,23 +1897,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5USVFDM256bnpEWV90cnRhTjZaRG1SeTNPZW1vMXhjaEJPZkd6ZEJ6QlVyRWNNZEExT1B1VmNodTlBSXhYTXRPMERmSlNFek5vcmZFa0hlWnNxdHNOYVZpUFVzdlU0M0d3Q3I4ctIBckFVX3lxTFBpUXZuSnE4Mlc5MHFTejFzOFlJOG1YTGhLU21SazMyaWQtTzJHOE9qWUlsQXJtOG9oUkVrVmg4OHdwTE9jZ0NXR3NrV1p4MUxpQU9TOWI3OC1WSjFIcHhucklzWnRXNkdITWZqbW1XbjlRZw?oc=5",
      "kind": "article",
      "published": "2026-11-27T22:06:58+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
-   "title": "INSTANT REACTION: Celtics ‘SUPER DISAPPOINTING' once again as they fall to Warriors",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-23T18:42:12+00:00",
-   "items": [
-    {
-     "source": "Google News · Yahoo Sports",
-     "title": "INSTANT REACTION: Celtics ‘SUPER DISAPPOINTING' once again as they fall to Warriors",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQk1rQ0M2UnZSSFE2d2lPdlByZVUzNTg3VkJld0hNZlFkRWx2bmw3NExpT0RQNFJXamJJS3p2TFBJTFMwaURITTM5YTh0OVlnOVRSS196STE3VEpVTWU0djdJZE0tSGRmLVpSaDRwazhWNzRwOTZlWnRHZ2ltdTlyeTVieXJOT2EwWnhxa3lzazd5TkFtMUE?oc=5",
-     "kind": "article",
-     "published": "2026-11-23T18:42:12+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -16663,7 +16660,7 @@
    "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
    "kind": "breaking",
    "status": "ready",
-   "post_at": "2026-12-03T19:50:00+00:00",
+   "post_at": "2026-12-03T20:05:00+00:00",
    "posted_at": "2026-12-03T19:23:53.628285+00:00",
    "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad",
    "media": [
@@ -16691,7 +16688,7 @@
    "format": null,
    "plan": {
     "facebook": "2026-12-03T20:15:00+00:00",
-    "instagram": "2026-12-03T19:50:00+00:00"
+    "instagram": "2026-12-03T20:05:00+00:00"
    },
    "score": null,
    "captions": {
