@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:15:26.446945+00:00",
+ "updated": "2026-12-03T22:17:49.552388+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 12,
   "music": 2
  },
- "collected": "2026-12-03T22:02:03.461864+00:00",
+ "collected": "2026-12-03T22:16:35.925953+00:00",
  "instagram": true,
  "sources": [
   {
@@ -42,8 +42,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -146,8 +147,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -166,8 +168,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -187,26 +190,29 @@
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2003,19 +2009,19 @@
     "podcast": "The Shanahans",
     "title": "MOLLS GAP | Killarney Historics Rally",
     "published": "2026-12-03",
-    "status": "transcribing",
+    "status": "transcribed",
     "youtube": "1h4iobKfujI",
     "audio": null,
     "link": null,
     "art": null,
     "seconds": 616.0,
     "error": null,
-    "transcribed": null,
+    "transcribed": "2026-12-03T22:12:42.132053+00:00",
     "tries": null,
     "kind": "vlog",
     "credit": "@conorshanahan79",
     "event": "MOLLS GAP | KILLARNEY HISTORICS RALLY",
-    "has_transcript": false,
+    "has_transcript": true,
     "moments": []
    },
    {
@@ -9350,9 +9356,9 @@
  },
  "streams": {
   "total": 212,
-  "transcribed": 190,
+  "transcribed": 191,
   "moments": 171,
-  "next": "MOLLS GAP | Killarney Historics Rally",
+  "next": "High Stakes 2026 · round 7",
   "series": {
    "Collete Davis": {
     "total": 16,
@@ -9364,7 +9370,7 @@
    },
    "The Shanahans": {
     "total": 16,
-    "transcribed": 15
+    "transcribed": 16
    },
    "Adam LZ": {
     "total": 17,
