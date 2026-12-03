@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:01:57.583675+00:00",
+ "updated": "2026-12-03T01:16:29.469087+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T01:01:50.308780+00:00",
+ "collected": "2026-12-03T01:16:21.642958+00:00",
  "instagram": true,
  "sources": [
   {
@@ -29,14 +29,15 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -181,8 +182,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -201,14 +203,16 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -6717,7 +6721,120 @@
     "credit": "",
     "event": "MY R34 GTR IS FINALLY TOGETHER!! ",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 65.84,
+      "end": 84.38,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "ENGINE HOLE RUMOR",
+      "quote": "and well, the boys found the problem. There was a huge hole in the engine. No, just kidding. So actually, let's just do this. Here it is, RB stuff. It goes on. That's RB things. It was a way, you keep it in throttle. You need a new AC compressor. When they restored it,",
+      "why": "Surprising reveal and humor",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 116.62,
+      "end": 136.92,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "COIN BALANCE TEST",
+      "quote": "Get this thing on the dyno. So you could balance a coin dude. You could put a penny on that put a coin on it I think I'll fall right over a Couple small bits that we had to do to get ready this morning We trucked wastegate lines on this thing finally and then I got my new power steering resin So UP garage and make a really a lot of really awesome custom pieces for the 34. They have like this new prototype",
+      "why": "Funny and unexpected test",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 162.08,
+      "end": 188.86,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "OKG CAR SURPRISE",
+      "quote": "I'm gonna switch up on you quick you're gonna see We already know. Dude. Okay.",
+      "why": "Exciting future plan hint",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 212.18,
+      "end": 231.22,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "GTR FENDER SPACERS",
+      "quote": "So the first piece we need to get on is the fenders. So on GTRs, not just 34s, all GTRs, they use a fender spacer. Cause you know how the GTR body is a lot more aggressive than on GTR front end? So you can pull a GTR front end on a non-GTR, but you need these spacer things. So these literally go",
+      "why": "Technical detail fans love",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 264.02,
+      "end": 282.6,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "LIGHT ALUMINUM FENDERS",
+      "quote": "So these things are aluminum, which is crazy. It makes them feel so... Dainty. Dainty, yeah, I don't know, but it's crazy. It's so, so, when something's so light and so expensive, it just feels weird, right? When Nissan was like, wow, we made the engine 4,000 pounds. I was trying to make the car lighter by putting lighter fenders on it.",
+      "why": "Strong opinion on car parts",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 332.44,
+      "end": 351.8,
+      "kind": "moment",
+      "guest": "Jimmy Oakes",
+      "topic": "FENDER FITTING",
+      "quote": "Can you grab me another shorter one with a bigger wash? Just grab me a... Yeah. Alright, you see, he liked that one. Here, give me a smaller watch. I need this for the upper. He didn't like that one. Apparently not. Is that better?",
+      "why": "Funny back-and-forth over car parts",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 368.62,
+      "end": 382.16,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "COSTLY MODIFICATIONS",
+      "quote": "Yikes. That's my gals. No. It's money, dude. It's still no use.",
+      "why": "Honest opinion on expenses",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 405.46,
+      "end": 421.88,
+      "kind": "moment",
+      "guest": "Jimmy Oakes",
+      "topic": "FENDER FITTING FIASCO",
+      "quote": "Oh. Have you ever seen that thing? Going home. Like the husband and wife are in the grocery store. Yeah. And he'll pick something out of the bag that she's already picked, hand it to her, and she goes, nah, it flirs it back. I'm 100% That's Jimmy. Yeah. Oops.",
+      "why": "Emotional reaction to car setup",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytvsyush0kuak",
@@ -7420,7 +7537,120 @@
     "credit": "",
     "event": "OFFICIALLY BRINGING A CAR TO SEMA! ",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 46.24,
+      "end": 60.68,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "BRINGING CAR TO SEMA",
+      "quote": "And this year I have an opportunity to do something that, well, is kind of what a lot of people would consider the pinnacle. All right, for a car builder, Obviously you want to show off your work. Everyone really wants to show off their work. It's like a kid with their new toy, right? We all love that.",
+      "why": "Exciting reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 71.46,
+      "end": 90.36,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "SEMA PRIORITY",
+      "quote": "That was the thing. I feel like it was a car builder. And we've had great opportunities to check a lot of these boxes off, but there's one, you know, gym badge, check box checked off that we haven't acquired yet. and that is sending a car to SEMA. Everyone knows what SEMA is. SEMA is the largest automotive convention show,",
+      "why": "Personal milestone",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 117.78,
+      "end": 131.76,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "SEMA CAR CHOSEN",
+      "quote": "And well, this year is a little bit special because this year I get to bring one of my builds. I'm going to chew my own horn and say that we've built some really beautiful cars. We've built plenty of cars where I would feel very confident, very honored bringing to a show like SEMA and being very proud of.",
+      "why": "Specific reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 132.08,
+      "end": 150.44,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "MAZERATI SWAP",
+      "quote": "But this year we did build a car that had a very large impact. And well, a partnered brand of ours that we worked very closely with has asked if we would bring the specific car to make a statement and to show off some love to them, we decided to agree and bring this car and I think you guys know exactly what I'm talking about.",
+      "why": "Surprising build",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 182.6,
+      "end": 195.64,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "BIG PROJECT",
+      "quote": "All right, the Porari, the Maserati swapped Porsche 911. This was a big project this year. As you guys know, we spent most of the winter and most of the springtime actually building",
+      "why": "Project scale",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 292.22,
+      "end": 308.96,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "CAR NOT COMPLETE",
+      "quote": "Now, Ennios is having us send this car to SEMA to obviously represent the brand, which is huge. It is an honor to be able to do so. Unfortunately, it is not fully complete, which does break my heart a little bit, because really the big thing we're waiting on",
+      "why": "Incomplete car for SEMA",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 316.16,
+      "end": 331.1,
+      "kind": "moment",
+      "guest": "Jimmy Oakes",
+      "topic": "AERO NOT ARRIVED",
+      "quote": "but it sucks knowing how incredible this car is gonna look once it's fully paneled, right? I mean, if you think about, think about like an S chassis, right? With no Aero on it. Eh, you Aero it up and you're like, that's the coolest thing I've ever seen.",
+      "why": "Aero parts delay",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 344.5,
+      "end": 359.16,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "PRI HOPES",
+      "quote": "We might bring the car also to PRI. So hopefully by PRI this will be fully arrowed. That would be awesome. That'd be cool Because this thing arrowed up is gonna be Always gonna hit it's gonna be so incredible But in the meantime this plenty to show off so if you guys will be at SEMA",
+      "why": "Hope for PRI completion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "5687ca1c5a65",
