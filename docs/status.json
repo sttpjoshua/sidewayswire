@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T18:16:31.140688+00:00",
+ "updated": "2026-12-03T18:32:33.792125+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 857,
+  "ready": 856,
   "skipped": 76,
   "check": 5,
-  "posted": 7,
+  "posted": 8,
   "music": 2
  },
- "collected": "2026-12-03T18:16:23.450324+00:00",
+ "collected": "2026-12-03T18:32:09.915305+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,28 +21,29 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+  },
+  {
+   "source": "Google News",
+   "url": "gnews:\"Formula Drift\"",
    "ok": true,
    "items": 5,
    "how": "feed"
   },
   {
    "source": "Google News",
-   "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
-  },
-  {
-   "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -146,7 +147,7 @@
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -166,8 +167,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -200,9 +202,8 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
   },
   {
    "source": "Google News",
@@ -221,9 +222,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
@@ -931,6 +931,57 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "#TeamToyota The homie larry_chen_foto captured some great shots of the #FormulaSupra before it was loaded up to head home after the 2026 semashow with kwautomotivegmbh 💪🏼",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-03T18:15:18+00:00",
+   "items": [
+    {
+     "source": "@ryantuerck",
+     "title": "#TeamToyota The homie larry_chen_foto captured some great shots of the #FormulaSupra before it was loaded up to head home after the 2026 semashow with kwautomotivegmbh 💪🏼",
+     "url": "https://www.instagram.com/p/DgfwA1AmQlR/",
+     "kind": "instagram",
+     "published": "2026-12-03T18:15:18+00:00",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/941831180_18645330766005559_1903245459146731201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vsjen3T7b-IQ7kNvwEcRIPX&_nc_oc=AdrmaWoImF70XUP8_hUlEfLMHAoIubP2sFb0koQAcjs_v_n9-___qyyKSt5_l914h5s&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VD_Gz62RaRIbCZ53yQYcwA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVRbLEwkP9SB8qHgYr8jF9B8SVhWzdOTqSpFZO8I5khwQ&oe=6B178982",
+     "media_type": "CAROUSEL_ALBUM"
+    }
+   ]
+  },
+  {
+   "title": "Have you got your tickets for the biggest, wildest, loudest, smokiest, most ridiculously awesome drift event of 2027? 🔥⁠",
+   "series": "DM",
+   "buzz": 1,
+   "published": "2026-12-03T17:55:45+00:00",
+   "items": [
+    {
+     "source": "@driftmasters.gp",
+     "title": "Have you got your tickets for the biggest, wildest, loudest, smokiest, most ridiculously awesome drift event of 2027? 🔥⁠",
+     "url": "https://www.instagram.com/p/Dgftu7cjWL0/",
+     "kind": "instagram",
+     "published": "2026-12-03T17:55:45+00:00",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/943521164_18442020199147594_6976688725591504020_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=tC63oGtDK80Q7kNvwHu2LU9&_nc_oc=AdoUPF8s7v0L4lMF7wo1uhrvrxcwtRLABoFhwFgDFlG_PxF1JPevhRm6a4yqGfy7tBc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=R1YDtySAO73xS8rTkenExw&_nc_ct=RQgsPBUKFQIAAAA&oh=00_AQVChF0He3r_fPaEgUHCb_Remmm0gtZnziNbD77i8Ft88g&oe=6B1783FC",
+     "media_type": "CAROUSEL_ALBUM"
+    }
+   ]
+  },
+  {
+   "title": "Bar's set for 2027.",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-03T17:01:16+00:00",
+   "items": [
+    {
+     "source": "@formulad",
+     "title": "Bar's set for 2027.",
+     "url": "https://www.instagram.com/p/Dgfnh1-DdMT/",
+     "kind": "instagram",
+     "published": "2026-12-03T17:01:16+00:00",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/944369246_18659288290017966_4417114901193386383_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pYzeIUIH1UwQ7kNvwH4ppUq&_nc_oc=AdqbaEfIAFo55RpE9hkwTFEtQwQ_4SCvgb6fL8HG_WSwU0jQkAs_p7MGJ9NZ2iQl4Gg&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Ye6iPgd7RaOxxG19kxCv-w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXqb9jERCYNTq_0esR82A0z8mg6Vn5lJbtRp6YfZTfIQw&oe=6B176D81",
+     "media_type": "IMAGE"
     }
    ]
   },
@@ -1781,57 +1832,6 @@
      "published": "2026-12-01T01:12:02+00:00",
      "media_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/935866123_18658090297004585_2385877620882914734_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SbH3K6AeZPkQ7kNvwEOJYK8&_nc_oc=AdqB72724FEEFp6W9OogWpZdXC6miFJ_5Rr7MucDz03Ff0mAS06HBUy6fPSICNrz66I&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7AF5V7M9ykaKD_vxRc4prA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUH1TXudGZBRFV7BYOQklC_iq5YFJpEOn2w5yLzFSnGpQ&oe=6B13FF61",
      "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "LZ Compound Flood - Rebuild Phase 1 Begins",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-12-01T01:02:40+00:00",
-   "items": [
-    {
-     "source": "Adam LZ",
-     "title": "LZ Compound Flood - Rebuild Phase 1 Begins",
-     "url": "https://www.youtube.com/watch?v=mFtn6FDgp1U",
-     "kind": "video",
-     "published": "2026-12-01T01:02:40+00:00",
-     "media_url": "https://i2.ytimg.com/vi/mFtn6FDgp1U/hqdefault.jpg",
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "Fun times with my man calebquanbeck bringing each other into our respective worlds and reinvigorating my love of shooting!! #rtrvehicles",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-30T23:33:10+00:00",
-   "items": [
-    {
-     "source": "@vaughngittinjr",
-     "title": "Fun times with my man calebquanbeck bringing each other into our respective worlds and reinvigorating my love of shooting!! #rtrvehicles",
-     "url": "https://www.instagram.com/p/DgYmASNmlAJ/",
-     "kind": "instagram",
-     "published": "2026-11-30T23:33:10+00:00",
-     "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/934685726_18641921125025021_2478452784723318627_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=31PSCAjEn9kQ7kNvwHBDVls&_nc_oc=Adr5j9Xh1W3c0EvMidzp5Y7wIYF1_hCYOQlJ1UldmKLho9RXcg053ZBfWzQWURPtZys&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_ksfVNv9Anig_i9iHfetIA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUMkxh6j0sBby99PjmlVPCJ8AA1ZN-XZXcO262H0x8JVA&oe=6B1403FB",
-     "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "Llevo 3 años persiguiendo el mismo sueño: ganar un campeonato de Formula Drift y poder llevar ese título a Venezuela. 🇻🇪🏁",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-30T21:32:06+00:00",
-   "items": [
-    {
-     "source": "@luislanz8",
-     "title": "Llevo 3 años persiguiendo el mismo sueño: ganar un campeonato de Formula Drift y poder llevar ese título a Venezuela. 🇻🇪🏁",
-     "url": "https://www.instagram.com/reel/DgYXwtmR977/",
-     "kind": "instagram",
-     "published": "2026-11-30T21:32:06+00:00",
-     "media_url": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQODx7gtJvmHkuXYESQgM4pDBREtR-Z4YQMZ55-T-mB2G6t4i3jEt-fsH1MspEx2ICNGR7n-zX3aGJanmfcZKtIecWhWoBeejYPE1uI.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=ClHfRICmKvkQ7kNvwGVmdXZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg3MzUxMzk3Mzg0MDUzNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=27715281157ce00e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81OEE2MTU4NzZBQ0Q0RjdDQTE4RjdCNzIyM0RBMDhCM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlFNzUxMzE4MEFCNDRDQjRCMDdFMTY0NjBBNUZGNEE0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACau6qPu7vzTBhUCKAJDMywXQDEIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_12ZogY6PFShR2WivnOOFg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U67Nom1soy3qjMUpe5uhRDfWexAOAfVTLgl4Y6H9wDhs4BWQn062NsqcVMBuu393XQn6UIL6B2Emv5QJi_kKMcyyyjoXwqKMeBOUEQhvCtrxDhMbNaQkkmKvW7dca5G_tboR&oh=00_AQU0-0HOQloURC3Qul-tR0IjNFZk2aN0C2EqdsrbXOHwow&oe=6B0FE8BA",
-     "media_type": "VIDEO"
     }
    ]
   },
@@ -16729,15 +16729,18 @@
   {
    "id": "2026-12-03-head-to-head",
    "kind": "h2h",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-03T18:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-03T18:32:13.194839+00:00",
    "caption": "Head to head: Conor Shanahan vs Jack Shanahan ⚔️\n\nThe numbers from their 2026 season.\nIn the 6 rounds they both scored, Conor Shanahan finished ahead 4 times, Jack Shanahan 2 times.\n\nWho's the better driver? 👇\n\n#drift #drifting #formulad #driftmasters #sidewayswire",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/2026-12-03-head-to-head__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "18220423681361482",
+    "facebook": "122114735205544525"
+   },
    "credit": null,
    "check": false,
    "check_reason": "",
@@ -80418,7 +80421,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 7,
+   "posted": 8,
    "mix": {
     "eigen": 15,
     "toestemming": 0,
