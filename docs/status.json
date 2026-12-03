@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-03T17:19:34.360744+00:00",
+ "updated": "2026-12-03T17:22:06.828551+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 855,
+  "ready": 858,
   "skipped": 76,
   "check": 5,
   "posted": 6,
-  "music": 2,
-  "draft": 3
+  "music": 2
  },
- "collected": "2026-12-03T17:17:09.374938+00:00",
+ "collected": "2026-12-03T17:21:32.691753+00:00",
  "instagram": true,
  "sources": [
   {
@@ -29,8 +28,9 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -140,8 +140,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -175,29 +176,27 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 6,
+   "items": 10,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",
@@ -10756,8 +10755,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-26T11:30:00+00:00",
-    "youtube": "2026-12-27T12:00:00+00:00"
+    "tiktok": "2026-12-26T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -10797,14 +10795,14 @@
    }
   },
   {
-   "id": "pod-5687ca1c5a65-10",
+   "id": "pod-da5d8825120e-18",
    "kind": "podcast_clip",
    "status": "ready",
-   "post_at": "2026-12-25T19:00:00+00:00",
+   "post_at": "2026-12-25T20:30:00+00:00",
    "posted_at": null,
-   "caption": "A tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\n#FormulaDRIFT #AdamLZ #LongBeach #sidewayswire",
+   "caption": "A message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
    "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-5687ca1c5a65-10__clip.mp4"
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-da5d8825120e-18__clip.mp4"
    ],
    "problems": [],
    "results": null,
@@ -10813,8 +10811,8 @@
    "check_reason": "",
    "source": {
     "podcast": "The Outerzone",
-    "episode": "LB2 Pro Podium",
-    "start": 960.74
+    "episode": "Conor Shanahan",
+    "start": 3892.68
    },
    "platforms": [
     "instagram",
@@ -10822,50 +10820,50 @@
     "tiktok",
     "youtube"
    ],
-   "created": "2026-11-17T14:58:44.094607+00:00",
-   "built": "2026-11-17T18:09:52.835923+00:00",
+   "created": "2026-11-16T19:58:29.950481+00:00",
+   "built": "2026-11-17T13:26:00.110936+00:00",
    "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-5687ca1c5a65-10__clip.mp4",
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-da5d8825120e-18__clip.mp4",
    "tags": [
-    "@adam_lz",
+    "@conorshanahan79",
     "@formulad",
     "@jako13"
    ],
    "missing_handles": [],
    "caption_by": null,
-   "format": "single",
+   "format": null,
    "plan": {
-    "youtube": "2026-12-25T19:00:00+00:00"
+    "tiktok": "2026-12-25T20:30:00+00:00"
    },
-   "score": 49,
+   "score": 54,
    "captions": {
-    "instagram": "Adam LZ | The Outerzone\n\nA tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\n#drift #adamlz #formuladrift #longbeach #sidewayswire",
-    "facebook": "Adam LZ | The Outerzone\n\nA tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\n#drift #adamlz #sidewayswire",
-    "tiktok": "Adam LZ | The Outerzone: A tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @adam_lz @formulad @jako13\n#drift #adamlz #formuladrift #sidewayswire",
-    "youtube_title": "Adam LZ | The Outerzone",
-    "youtube": "A tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #adamlz #sidewayswire"
+    "instagram": "Conor Shanahan | The Outerzone\n\nA message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
+    "facebook": "Conor Shanahan | The Outerzone\n\nA message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
+    "tiktok": "Conor Shanahan | The Outerzone: A message from the 2026 Formula DRIFT champion to the haters. 😅\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
+    "youtube_title": "Conor Shanahan | The Outerzone",
+    "youtube": "A message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
    },
    "ig": null,
    "collaborators": [
-    "adam_lz"
+    "conorshanahan79"
    ],
    "people": [
-    "Adam LZ"
+    "Conor Shanahan"
    ],
    "moment_kind": "moment",
    "pinned_at": null,
-   "short_none": null,
-   "short_len": 23.3,
-   "thumb": "media/thumbs/pod-5687ca1c5a65-10.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-10.mp4",
+   "short_none": "kort genoeg",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-da5d8825120e-18.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-18.mp4",
    "hook": null,
    "evergreen": null,
    "tiktok_done": null,
    "poll": null,
    "tiktok_draft": null,
    "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-5687ca1c5a65-10__short.mp4",
-   "title": "ADAM LZ'S BITTERSWEET PODIUM",
+   "short": null,
+   "title": "\"KEEP HATING ME, PLEASE\"",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -11220,8 +11218,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-30T16:30:00+00:00",
-    "tiktok": "2026-12-24T11:30:00+00:00",
-    "youtube": "2026-12-30T19:00:00+00:00"
+    "tiktok": "2026-12-24T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11608,8 +11605,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-29T11:30:00+00:00",
-    "tiktok": "2026-12-22T11:30:00+00:00",
-    "youtube": "2026-12-25T12:00:00+00:00"
+    "tiktok": "2026-12-22T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -11642,6 +11638,82 @@
    "series": null,
    "short": null,
    "title": "FIELD VS OLSEN, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-da5d8825120e-15",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": "2026-12-21T20:30:00+00:00",
+   "posted_at": null,
+   "caption": "The champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-da5d8825120e-15__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "Conor Shanahan",
+    "start": 3259.9
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-16T19:57:09.113931+00:00",
+   "built": "2026-11-25T08:57:23.234756+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-da5d8825120e-15__clip.mp4",
+   "tags": [
+    "@conorshanahan79",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "tiktok": "2026-12-21T20:30:00+00:00"
+   },
+   "score": 54,
+   "captions": {
+    "instagram": "Conor Shanahan | The Outerzone\n\nThe champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
+    "facebook": "Conor Shanahan | The Outerzone\n\nThe champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
+    "tiktok": "Conor Shanahan | The Outerzone: The champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
+    "youtube_title": "Conor Shanahan | The Outerzone",
+    "youtube": "The champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "conorshanahan79"
+   ],
+   "people": [
+    "Conor Shanahan"
+   ],
+   "moment_kind": "moment",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 7.8,
+   "thumb": "media/thumbs/pod-da5d8825120e-15.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-15.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-da5d8825120e-15__short.mp4",
+   "title": "OFF-SEASON? WHAT OFF-SEASON?",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -11840,8 +11912,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-27T11:30:00+00:00",
-    "tiktok": "2026-12-20T20:30:00+00:00",
-    "youtube": "2026-12-23T12:00:00+00:00"
+    "tiktok": "2026-12-20T20:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -12113,83 +12184,6 @@
    }
   },
   {
-   "id": "pod-da5d8825120e-18",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-19T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "A message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-da5d8825120e-18__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "Conor Shanahan",
-    "start": 3892.68
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-16T19:58:29.950481+00:00",
-   "built": "2026-11-17T13:26:00.110936+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-da5d8825120e-18__clip.mp4",
-   "tags": [
-    "@conorshanahan79",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "tiktok": "2026-12-25T20:30:00+00:00",
-    "youtube": "2026-12-19T19:00:00+00:00"
-   },
-   "score": 54,
-   "captions": {
-    "instagram": "Conor Shanahan | The Outerzone\n\nA message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
-    "facebook": "Conor Shanahan | The Outerzone\n\nA message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
-    "tiktok": "Conor Shanahan | The Outerzone: A message from the 2026 Formula DRIFT champion to the haters. 😅\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
-    "youtube_title": "Conor Shanahan | The Outerzone",
-    "youtube": "A message from the 2026 Formula DRIFT champion to the haters. 😅\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "conorshanahan79"
-   ],
-   "people": [
-    "Conor Shanahan"
-   ],
-   "moment_kind": "moment",
-   "pinned_at": null,
-   "short_none": "kort genoeg",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-da5d8825120e-18.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-18.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "\"KEEP HATING ME, PLEASE\"",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
    "id": "pod-b5159f5c03f8-8",
    "kind": "podcast_clip",
    "status": "ready",
@@ -12228,8 +12222,7 @@
    "caption_by": null,
    "format": "single",
    "plan": {
-    "facebook": "2026-12-19T16:30:00+00:00",
-    "youtube": "2026-12-27T19:00:00+00:00"
+    "facebook": "2026-12-19T16:30:00+00:00"
    },
    "score": 48,
    "captions": {
@@ -12351,7 +12344,7 @@
    "id": "pod-yt8bwn2g2ssy-41",
    "kind": "stream_clip",
    "status": "ready",
-   "post_at": "2026-12-19T12:00:00+00:00",
+   "post_at": "2026-12-19T16:30:00+00:00",
    "posted_at": null,
    "caption": "Matt Field against Daniel Stuckey in the final four. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@mattfield777 @stuke.racing @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
    "media": [
@@ -12387,8 +12380,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-22T11:30:00+00:00",
-    "tiktok": "2026-12-19T16:30:00+00:00",
-    "youtube": "2026-12-19T12:00:00+00:00"
+    "tiktok": "2026-12-19T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -12465,8 +12457,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-28T16:30:00+00:00",
-    "tiktok": "2026-12-18T20:30:00+00:00",
-    "youtube": "2026-12-28T19:00:00+00:00"
+    "tiktok": "2026-12-18T20:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -12544,8 +12535,7 @@
    "plan": {
     "instagram": "2026-12-30T16:30:00+00:00",
     "facebook": "2026-12-28T11:30:00+00:00",
-    "tiktok": "2026-12-18T16:30:00+00:00",
-    "youtube": "2026-12-22T19:00:00+00:00"
+    "tiktok": "2026-12-18T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -12578,6 +12568,160 @@
    "series": null,
    "short": null,
    "title": "LZ VS LITTERAL, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-yt8bwn2g2ssy-29",
+   "kind": "stream_clip",
+   "status": "ready",
+   "post_at": "2026-12-18T11:30:00+00:00",
+   "posted_at": null,
+   "caption": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
+   "media": [],
+   "problems": null,
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
+    "start": 6591
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-18T22:51:09.112332+00:00",
+   "built": "2026-11-20T18:28:23.446624+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-yt8bwn2g2ssy-29__clip.mp4",
+   "tags": [
+    "@branden_sorensen",
+    "@mattfield777",
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "split",
+   "plan": {
+    "facebook": "2026-12-20T11:30:00+00:00",
+    "tiktok": "2026-12-18T11:30:00+00:00"
+   },
+   "score": 87,
+   "captions": {
+    "instagram": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #brandonsorensen #mattfield #sidewayswire",
+    "facebook": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026: Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Las Vegas 2026 @branden_sorensen @mattfield777 @formulad\n#formuladrift #formulad #brandonsorensen #sidewayswire",
+    "youtube_title": "Sorensen vs Field | Formula DRIFT Las Vegas 2026",
+    "youtube": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "branden_sorensen",
+    "mattfield777"
+   ],
+   "people": [
+    "Brandon Sorensen",
+    "Matt Field"
+   ],
+   "moment_kind": "battle",
+   "pinned_at": null,
+   "short_none": "split",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-29.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-29.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "SORENSEN VS FIELD, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-da5d8825120e-8",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": "2026-12-17T20:30:00+00:00",
+   "posted_at": null,
+   "caption": "Late-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-da5d8825120e-8__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "Conor Shanahan",
+    "start": 1132.48
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-16T19:52:49.309223+00:00",
+   "built": "2026-11-25T08:57:23.256078+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-da5d8825120e-8__clip.mp4",
+   "tags": [
+    "@conorshanahan79",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "facebook": "2026-12-29T16:30:00+00:00",
+    "tiktok": "2026-12-17T20:30:00+00:00"
+   },
+   "score": 54,
+   "captions": {
+    "instagram": "Conor Shanahan | The Outerzone\n\nLate-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
+    "facebook": "Conor Shanahan | The Outerzone\n\nLate-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
+    "tiktok": "Conor Shanahan | The Outerzone: Late-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
+    "youtube_title": "Conor Shanahan | The Outerzone",
+    "youtube": "Late-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "conorshanahan79"
+   ],
+   "people": [
+    "Conor Shanahan"
+   ],
+   "moment_kind": "moment",
+   "pinned_at": null,
+   "short_none": "kort genoeg",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-da5d8825120e-8.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-8.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "HIS SPOTTER WATCHES DRIFT EVENTS IN EGYPT",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -12623,8 +12767,7 @@
    "caption_by": null,
    "format": "single",
    "plan": {
-    "facebook": "2026-12-17T16:30:00+00:00",
-    "youtube": "2026-12-23T19:00:00+00:00"
+    "facebook": "2026-12-17T16:30:00+00:00"
    },
    "score": 48,
    "captions": {
@@ -12698,8 +12841,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-30T11:30:00+00:00",
-    "tiktok": "2026-12-17T16:30:00+00:00",
-    "youtube": "2026-12-29T12:00:00+00:00"
+    "tiktok": "2026-12-17T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -12732,84 +12874,6 @@
    "series": null,
    "short": null,
    "title": "DEANE VS CASTRO",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-yt8bwn2g2ssy-29",
-   "kind": "stream_clip",
-   "status": "ready",
-   "post_at": "2026-12-17T12:00:00+00:00",
-   "posted_at": null,
-   "caption": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
-   "media": [],
-   "problems": null,
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "Formula DRIFT",
-    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
-    "start": 6591
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-18T22:51:09.112332+00:00",
-   "built": "2026-11-20T18:28:23.446624+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-yt8bwn2g2ssy-29__clip.mp4",
-   "tags": [
-    "@branden_sorensen",
-    "@mattfield777",
-    "@formulad"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "split",
-   "plan": {
-    "facebook": "2026-12-20T11:30:00+00:00",
-    "tiktok": "2026-12-18T11:30:00+00:00",
-    "youtube": "2026-12-17T12:00:00+00:00"
-   },
-   "score": 87,
-   "captions": {
-    "instagram": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #brandonsorensen #mattfield #sidewayswire",
-    "facebook": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026\n\nTitle contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\n#formuladrift #formulad #sidewayswire",
-    "tiktok": "Brandon Sorensen vs Matt Field | Formula DRIFT Las Vegas 2026: Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Las Vegas 2026 @branden_sorensen @mattfield777 @formulad\n#formuladrift #formulad #brandonsorensen #sidewayswire",
-    "youtube_title": "Sorensen vs Field | Formula DRIFT Las Vegas 2026",
-    "youtube": "Title contender Brandon Sorensen against Matt Field in the Great 8. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@branden_sorensen @mattfield777 @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "branden_sorensen",
-    "mattfield777"
-   ],
-   "people": [
-    "Brandon Sorensen",
-    "Matt Field"
-   ],
-   "moment_kind": "battle",
-   "pinned_at": null,
-   "short_none": "split",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-29.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-29.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "SORENSEN VS FIELD, SIDE BY SIDE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -12854,8 +12918,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-25T11:30:00+00:00",
-    "tiktok": "2026-12-17T11:30:00+00:00",
-    "youtube": "2026-12-26T19:00:00+00:00"
+    "tiktok": "2026-12-17T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13008,8 +13071,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-21T11:30:00+00:00",
-    "tiktok": "2026-12-16T16:30:00+00:00",
-    "youtube": "2026-12-26T12:00:00+00:00"
+    "tiktok": "2026-12-16T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13086,8 +13148,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-16T16:30:00+00:00",
-    "tiktok": "2026-12-19T11:30:00+00:00",
-    "youtube": "2026-12-30T12:00:00+00:00"
+    "tiktok": "2026-12-19T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13163,8 +13224,7 @@
    "caption_by": null,
    "format": "split",
    "plan": {
-    "tiktok": "2026-12-16T11:30:00+00:00",
-    "youtube": "2026-12-24T19:00:00+00:00"
+    "tiktok": "2026-12-16T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13197,83 +13257,6 @@
    "series": null,
    "short": null,
    "title": "DEANE VS AASBØ, SIDE BY SIDE",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-da5d8825120e-15",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-15T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "The champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-da5d8825120e-15__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "Conor Shanahan",
-    "start": 3259.9
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-16T19:57:09.113931+00:00",
-   "built": "2026-11-25T08:57:23.234756+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-da5d8825120e-15__clip.mp4",
-   "tags": [
-    "@conorshanahan79",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "tiktok": "2026-12-21T20:30:00+00:00",
-    "youtube": "2026-12-15T19:00:00+00:00"
-   },
-   "score": 54,
-   "captions": {
-    "instagram": "Conor Shanahan | The Outerzone\n\nThe champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
-    "facebook": "Conor Shanahan | The Outerzone\n\nThe champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
-    "tiktok": "Conor Shanahan | The Outerzone: The champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
-    "youtube_title": "Conor Shanahan | The Outerzone",
-    "youtube": "The champion's off-season: D1 in Japan, Cyprus, a rally and back to Oman in January.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "conorshanahan79"
-   ],
-   "people": [
-    "Conor Shanahan"
-   ],
-   "moment_kind": "moment",
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": 7.8,
-   "thumb": "media/thumbs/pod-da5d8825120e-15.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-15.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-5/pod-da5d8825120e-15__short.mp4",
-   "title": "OFF-SEASON? WHAT OFF-SEASON?",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -13320,8 +13303,7 @@
    "format": "single",
    "plan": {
     "facebook": "2026-12-15T16:30:00+00:00",
-    "tiktok": "2026-12-15T20:30:00+00:00",
-    "youtube": "2026-12-21T19:00:00+00:00"
+    "tiktok": "2026-12-15T20:30:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -13480,8 +13462,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-24T11:30:00+00:00",
-    "tiktok": "2026-12-15T16:30:00+00:00",
-    "youtube": "2026-12-21T12:00:00+00:00"
+    "tiktok": "2026-12-15T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13558,8 +13539,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-19T11:30:00+00:00",
-    "tiktok": "2026-12-15T11:30:00+00:00",
-    "youtube": "2026-12-28T12:00:00+00:00"
+    "tiktok": "2026-12-15T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13638,8 +13618,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-26T16:30:00+00:00",
-    "tiktok": "2026-12-14T20:30:00+00:00",
-    "youtube": "2026-12-20T19:00:00+00:00"
+    "tiktok": "2026-12-14T20:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13716,8 +13695,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-26T11:30:00+00:00",
-    "tiktok": "2026-12-14T16:30:00+00:00",
-    "youtube": "2026-12-20T12:00:00+00:00"
+    "tiktok": "2026-12-14T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13757,14 +13735,14 @@
    }
   },
   {
-   "id": "pod-da5d8825120e-8",
+   "id": "pod-da5d8825120e-2",
    "kind": "podcast_clip",
    "status": "ready",
-   "post_at": "2026-12-13T19:00:00+00:00",
+   "post_at": "2026-12-13T20:30:00+00:00",
    "posted_at": null,
-   "caption": "Late-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
+   "caption": "The Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
    "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-da5d8825120e-8__clip.mp4"
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-da5d8825120e-2__clip.mp4"
    ],
    "problems": [],
    "results": null,
@@ -13774,7 +13752,7 @@
    "source": {
     "podcast": "The Outerzone",
     "episode": "Conor Shanahan",
-    "start": 1132.48
+    "start": 311.2
    },
    "platforms": [
     "instagram",
@@ -13782,10 +13760,10 @@
     "tiktok",
     "youtube"
    ],
-   "created": "2026-11-16T19:52:49.309223+00:00",
-   "built": "2026-11-25T08:57:23.256078+00:00",
+   "created": "2026-11-16T17:57:06.794246+00:00",
+   "built": "2026-11-17T13:26:00.113261+00:00",
    "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-da5d8825120e-8__clip.mp4",
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-da5d8825120e-2__clip.mp4",
    "tags": [
     "@conorshanahan79",
     "@formulad",
@@ -13795,17 +13773,16 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "facebook": "2026-12-29T16:30:00+00:00",
-    "tiktok": "2026-12-17T20:30:00+00:00",
-    "youtube": "2026-12-13T19:00:00+00:00"
+    "facebook": "2026-12-27T16:30:00+00:00",
+    "tiktok": "2026-12-13T20:30:00+00:00"
    },
    "score": 54,
    "captions": {
-    "instagram": "Conor Shanahan | The Outerzone\n\nLate-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
-    "facebook": "Conor Shanahan | The Outerzone\n\nLate-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
-    "tiktok": "Conor Shanahan | The Outerzone: Late-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
+    "instagram": "Conor Shanahan | The Outerzone\n\nThe Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
+    "facebook": "Conor Shanahan | The Outerzone\n\nThe Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
+    "tiktok": "Conor Shanahan | The Outerzone: The Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
     "youtube_title": "Conor Shanahan | The Outerzone",
-    "youtube": "Late-night text, \"what are you doing?\" \"Watching a drift event.\" Where? Egypt. 😂\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
+    "youtube": "The Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
    },
    "ig": null,
    "collaborators": [
@@ -13818,8 +13795,8 @@
    "pinned_at": null,
    "short_none": "kort genoeg",
    "short_len": null,
-   "thumb": "media/thumbs/pod-da5d8825120e-8.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-8.mp4",
+   "thumb": "media/thumbs/pod-da5d8825120e-2.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-2.mp4",
    "hook": null,
    "evergreen": null,
    "tiktok_done": null,
@@ -13827,7 +13804,86 @@
    "tiktok_draft": null,
    "series": null,
    "short": null,
-   "title": "HIS SPOTTER WATCHES DRIFT EVENTS IN EGYPT",
+   "title": "MUM'S KITCHEN TABLE RULE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
+   "id": "pod-5687ca1c5a65-4",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": "2026-12-13T16:30:00+00:00",
+   "posted_at": null,
+   "caption": "Adam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\n#FormulaDRIFT #AdamLZ #LongBeach #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-5687ca1c5a65-4__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "namen nakijken",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "LB2 Pro Podium",
+    "start": 456.42
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T14:52:33.424357+00:00",
+   "built": "2026-11-17T18:09:52.836960+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-5687ca1c5a65-4__clip.mp4",
+   "tags": [
+    "@adam_lz",
+    "@jackshanahan59",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {
+    "facebook": "2026-12-13T16:30:00+00:00"
+   },
+   "score": 54,
+   "captions": {
+    "instagram": "Adam LZ | The Outerzone\n\nAdam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\n#drift #adamlz #jackshanahan #formuladrift #sidewayswire",
+    "facebook": "Adam LZ | The Outerzone\n\nAdam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\n#drift #adamlz #sidewayswire",
+    "tiktok": "Adam LZ | The Outerzone: Adam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @adam_lz @jackshanahan59 @formulad @jako13\n#drift #adamlz #jackshanahan #sidewayswire",
+    "youtube_title": "Adam LZ | The Outerzone",
+    "youtube": "Adam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #adamlz #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "adam_lz",
+    "jackshanahan59"
+   ],
+   "people": [
+    "Adam LZ",
+    "Jack Shanahan"
+   ],
+   "moment_kind": "moment",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 28.1,
+   "thumb": "media/thumbs/pod-5687ca1c5a65-4.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-4.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-5687ca1c5a65-4__short.mp4",
+   "title": "ADAM LZ PLANNED HIS PODIUM GOODBYE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -13875,8 +13931,7 @@
    "plan": {
     "instagram": "2026-12-26T16:30:00+00:00",
     "facebook": "2026-12-22T16:30:00+00:00",
-    "tiktok": "2026-12-13T16:30:00+00:00",
-    "youtube": "2026-12-18T12:00:00+00:00"
+    "tiktok": "2026-12-13T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -13956,8 +14011,7 @@
    "plan": {
     "instagram": "2026-12-28T16:30:00+00:00",
     "facebook": "2026-12-16T11:30:00+00:00",
-    "tiktok": "2026-12-13T11:30:00+00:00",
-    "youtube": "2026-12-13T12:00:00+00:00"
+    "tiktok": "2026-12-13T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -14034,8 +14088,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-24T16:30:00+00:00",
-    "tiktok": "2026-12-12T20:30:00+00:00",
-    "youtube": "2026-12-18T19:00:00+00:00"
+    "tiktok": "2026-12-12T20:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -14190,8 +14243,7 @@
    "plan": {
     "instagram": "2026-12-29T16:30:00+00:00",
     "facebook": "2026-12-20T16:30:00+00:00",
-    "tiktok": "2026-12-12T11:30:00+00:00",
-    "youtube": "2026-12-14T19:00:00+00:00"
+    "tiktok": "2026-12-12T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -14224,84 +14276,6 @@
    "series": null,
    "short": null,
    "title": "JACK VS JEFF, SIDE BY SIDE",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-da5d8825120e-2",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-11T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "The Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#formulad #formuladrift #conorshanahan #drifting #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-da5d8825120e-2__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "Conor Shanahan",
-    "start": 311.2
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-16T17:57:06.794246+00:00",
-   "built": "2026-11-17T13:26:00.113261+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-da5d8825120e-2__clip.mp4",
-   "tags": [
-    "@conorshanahan79",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "facebook": "2026-12-27T16:30:00+00:00",
-    "tiktok": "2026-12-13T20:30:00+00:00",
-    "youtube": "2026-12-11T19:00:00+00:00"
-   },
-   "score": 54,
-   "captions": {
-    "instagram": "Conor Shanahan | The Outerzone\n\nThe Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #formulad #formuladrift #sidewayswire",
-    "facebook": "Conor Shanahan | The Outerzone\n\nThe Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\n#drift #conorshanahan #sidewayswire",
-    "tiktok": "Conor Shanahan | The Outerzone: The Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @conorshanahan79 @formulad @jako13\n#drift #conorshanahan #formulad #sidewayswire",
-    "youtube_title": "Conor Shanahan | The Outerzone",
-    "youtube": "The Shanahan house rule: big wins stay on the kitchen table for two months. 🏆\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@conorshanahan79 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorshanahan #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "conorshanahan79"
-   ],
-   "people": [
-    "Conor Shanahan"
-   ],
-   "moment_kind": "moment",
-   "pinned_at": null,
-   "short_none": "kort genoeg",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-da5d8825120e-2.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-da5d8825120e-2.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "MUM'S KITCHEN TABLE RULE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -14427,8 +14401,7 @@
    "plan": {
     "instagram": "2026-12-21T16:30:00+00:00",
     "facebook": "2026-12-15T11:30:00+00:00",
-    "tiktok": "2026-12-11T16:30:00+00:00",
-    "youtube": "2026-12-14T12:00:00+00:00"
+    "tiktok": "2026-12-11T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -14508,8 +14481,7 @@
    "plan": {
     "instagram": "2026-12-22T16:30:00+00:00",
     "facebook": "2026-12-17T11:30:00+00:00",
-    "tiktok": "2026-12-10T20:30:00+00:00",
-    "youtube": "2026-12-16T12:00:00+00:00"
+    "tiktok": "2026-12-10T20:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -14586,8 +14558,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-18T11:30:00+00:00",
-    "tiktok": "2026-12-10T16:30:00+00:00",
-    "youtube": "2026-12-15T12:00:00+00:00"
+    "tiktok": "2026-12-10T16:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -14665,8 +14636,7 @@
    "plan": {
     "instagram": "2026-12-25T16:30:00+00:00",
     "facebook": "2026-12-18T16:30:00+00:00",
-    "tiktok": "2026-12-10T11:30:00+00:00",
-    "youtube": "2026-12-12T19:00:00+00:00"
+    "tiktok": "2026-12-10T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -14786,6 +14756,84 @@
    }
   },
   {
+   "id": "pod-yt8bwn2g2ssy-21",
+   "kind": "stream_clip",
+   "status": "ready",
+   "post_at": "2026-12-09T16:30:00+00:00",
+   "posted_at": null,
+   "caption": "Two legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@chrisforsberg64 @kengushi @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
+   "media": [],
+   "problems": null,
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
+    "start": 5304
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-18T22:38:07.660314+00:00",
+   "built": "2026-11-20T18:12:25.220762+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-yt8bwn2g2ssy-21__clip.mp4",
+   "tags": [
+    "@chrisforsberg64",
+    "@kengushi",
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "split",
+   "plan": {
+    "instagram": "2026-12-17T16:30:00+00:00",
+    "facebook": "2026-12-12T11:30:00+00:00",
+    "tiktok": "2026-12-09T16:30:00+00:00"
+   },
+   "score": 87,
+   "captions": {
+    "instagram": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026\n\nTwo legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@chrisforsberg64 @kengushi @formulad\n\n#formuladrift #formulad #chrisforsberg #kengushi #sidewayswire",
+    "facebook": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026\n\nTwo legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@chrisforsberg64 @kengushi @formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026: Two legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Las Vegas 2026 @chrisforsberg64 @kengushi @formulad\n#formuladrift #formulad #chrisforsberg #sidewayswire",
+    "youtube_title": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026",
+    "youtube": "Two legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@chrisforsberg64 @kengushi @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "chrisforsberg64",
+    "kengushi"
+   ],
+   "people": [
+    "Chris Forsberg",
+    "Ken Gushi"
+   ],
+   "moment_kind": "battle",
+   "pinned_at": null,
+   "short_none": "split",
+   "short_len": null,
+   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-21.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-21.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "FORSBERG VS GUSHI, SIDE BY SIDE",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
    "id": "pod-yt8bwn2g2ssy-34",
    "kind": "stream_clip",
    "status": "ready",
@@ -14824,8 +14872,7 @@
    "plan": {
     "instagram": "2026-12-09T16:30:00+00:00",
     "facebook": "2026-12-23T11:30:00+00:00",
-    "tiktok": "2026-12-14T11:30:00+00:00",
-    "youtube": "2026-12-16T19:00:00+00:00"
+    "tiktok": "2026-12-14T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -14905,8 +14952,7 @@
    "plan": {
     "instagram": "2026-12-24T16:30:00+00:00",
     "facebook": "2026-12-14T11:30:00+00:00",
-    "tiktok": "2026-12-09T11:30:00+00:00",
-    "youtube": "2026-12-11T12:00:00+00:00"
+    "tiktok": "2026-12-09T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -15058,8 +15104,7 @@
    "plan": {
     "instagram": "2026-12-18T16:30:00+00:00",
     "facebook": "2026-12-10T11:30:00+00:00",
-    "tiktok": "2026-12-08T20:30:00+00:00",
-    "youtube": "2026-12-12T12:00:00+00:00"
+    "tiktok": "2026-12-08T20:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -15092,85 +15137,6 @@
    "series": null,
    "short": null,
    "title": "ORLANDO FINAL",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-yt8bwn2g2ssy-21",
-   "kind": "stream_clip",
-   "status": "ready",
-   "post_at": "2026-12-08T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "Two legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\n🎥 Footage: FD LAS VEGAS 2026\n@chrisforsberg64 @kengushi @formulad\n\n#formulad #formuladrift #drifting #lasvegas #sidewayswire",
-   "media": [],
-   "problems": null,
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "Formula DRIFT",
-    "episode": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 16 On-Demand",
-    "start": 5304
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-18T22:38:07.660314+00:00",
-   "built": "2026-11-20T18:12:25.220762+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/pod-yt8bwn2g2ssy-21__clip.mp4",
-   "tags": [
-    "@chrisforsberg64",
-    "@kengushi",
-    "@formulad"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "split",
-   "plan": {
-    "instagram": "2026-12-17T16:30:00+00:00",
-    "facebook": "2026-12-12T11:30:00+00:00",
-    "tiktok": "2026-12-09T16:30:00+00:00",
-    "youtube": "2026-12-08T19:00:00+00:00"
-   },
-   "score": 87,
-   "captions": {
-    "instagram": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026\n\nTwo legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@chrisforsberg64 @kengushi @formulad\n\n#formuladrift #formulad #chrisforsberg #kengushi #sidewayswire",
-    "facebook": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026\n\nTwo legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\nSend this to your drift group chat 🔥\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@chrisforsberg64 @kengushi @formulad\n\n#formuladrift #formulad #sidewayswire",
-    "tiktok": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026: Two legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\nSend this to your drift group chat 🔥\n🎥 Footage: Formula DRIFT Las Vegas 2026 @chrisforsberg64 @kengushi @formulad\n#formuladrift #formulad #chrisforsberg #sidewayswire",
-    "youtube_title": "Chris Forsberg vs Ken Gushi | Formula DRIFT Las Vegas 2026",
-    "youtube": "Two legends, Chris Forsberg and Ken Gushi. Run 1 on top, run 2 below.\n\n🎥 Footage: Formula DRIFT Las Vegas 2026\n@chrisforsberg64 @kengushi @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "chrisforsberg64",
-    "kengushi"
-   ],
-   "people": [
-    "Chris Forsberg",
-    "Ken Gushi"
-   ],
-   "moment_kind": "battle",
-   "pinned_at": null,
-   "short_none": "split",
-   "short_len": null,
-   "thumb": "media/thumbs/pod-yt8bwn2g2ssy-21.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-yt8bwn2g2ssy-21.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "FORSBERG VS GUSHI, SIDE BY SIDE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -15215,8 +15181,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-10T16:30:00+00:00",
-    "tiktok": "2026-12-08T16:30:00+00:00",
-    "youtube": "2026-12-24T12:00:00+00:00"
+    "tiktok": "2026-12-08T16:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -15296,8 +15261,7 @@
    "plan": {
     "instagram": "2026-12-20T16:30:00+00:00",
     "facebook": "2026-12-13T11:30:00+00:00",
-    "tiktok": "2026-12-08T11:30:00+00:00",
-    "youtube": "2026-12-09T12:00:00+00:00"
+    "tiktok": "2026-12-08T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -15330,86 +15294,6 @@
    "series": null,
    "short": null,
    "title": "THE ONE MORE TIME, SIDE BY SIDE",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-5687ca1c5a65-4",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-07T19:00:00+00:00",
-   "posted_at": null,
-   "caption": "Adam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\n#FormulaDRIFT #AdamLZ #LongBeach #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-5687ca1c5a65-4__clip.mp4"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "namen nakijken",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "LB2 Pro Podium",
-    "start": 456.42
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-17T14:52:33.424357+00:00",
-   "built": "2026-11-17T18:09:52.836960+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-5687ca1c5a65-4__clip.mp4",
-   "tags": [
-    "@adam_lz",
-    "@jackshanahan59",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "single",
-   "plan": {
-    "facebook": "2026-12-13T16:30:00+00:00",
-    "youtube": "2026-12-07T19:00:00+00:00"
-   },
-   "score": 54,
-   "captions": {
-    "instagram": "Adam LZ | The Outerzone\n\nAdam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\n#drift #adamlz #jackshanahan #formuladrift #sidewayswire",
-    "facebook": "Adam LZ | The Outerzone\n\nAdam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\n#drift #adamlz #sidewayswire",
-    "tiktok": "Adam LZ | The Outerzone: Adam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @adam_lz @jackshanahan59 @formulad @jako13\n#drift #adamlz #jackshanahan #sidewayswire",
-    "youtube_title": "Adam LZ | The Outerzone",
-    "youtube": "Adam LZ waited all year to announce his step back from the podium, and Long Beach was his last chance.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @jackshanahan59 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #adamlz #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "adam_lz",
-    "jackshanahan59"
-   ],
-   "people": [
-    "Adam LZ",
-    "Jack Shanahan"
-   ],
-   "moment_kind": "moment",
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": 28.1,
-   "thumb": "media/thumbs/pod-5687ca1c5a65-4.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-4.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/pod-5687ca1c5a65-4__short.mp4",
-   "title": "ADAM LZ PLANNED HIS PODIUM GOODBYE",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -15457,8 +15341,7 @@
    "format": "single",
    "plan": {
     "facebook": "2026-12-07T16:30:00+00:00",
-    "tiktok": "2026-12-07T20:30:00+00:00",
-    "youtube": "2026-12-29T19:00:00+00:00"
+    "tiktok": "2026-12-07T20:30:00+00:00"
    },
    "score": 54,
    "captions": {
@@ -15539,8 +15422,7 @@
    "plan": {
     "instagram": "2026-12-07T16:30:00+00:00",
     "facebook": "2026-12-25T16:30:00+00:00",
-    "tiktok": "2026-12-09T20:30:00+00:00",
-    "youtube": "2026-12-09T19:00:00+00:00"
+    "tiktok": "2026-12-09T20:30:00+00:00"
    },
    "score": 55,
    "captions": {
@@ -15620,8 +15502,7 @@
    "plan": {
     "instagram": "2026-12-14T16:30:00+00:00",
     "facebook": "2026-12-08T11:30:00+00:00",
-    "tiktok": "2026-12-07T16:30:00+00:00",
-    "youtube": "2026-12-10T12:00:00+00:00"
+    "tiktok": "2026-12-07T16:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -15768,8 +15649,7 @@
    "plan": {
     "instagram": "2026-12-16T16:30:00+00:00",
     "facebook": "2026-12-11T11:30:00+00:00",
-    "tiktok": "2026-12-06T20:30:00+00:00",
-    "youtube": "2026-12-07T12:00:00+00:00"
+    "tiktok": "2026-12-06T20:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -15848,8 +15728,7 @@
    "format": "split",
    "plan": {
     "facebook": "2026-12-06T16:30:00+00:00",
-    "tiktok": "2026-12-11T11:30:00+00:00",
-    "youtube": "2026-12-06T19:00:00+00:00"
+    "tiktok": "2026-12-11T11:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -15929,8 +15808,7 @@
    "plan": {
     "instagram": "2026-12-13T16:30:00+00:00",
     "facebook": "2026-12-09T11:30:00+00:00",
-    "tiktok": "2026-12-06T16:30:00+00:00",
-    "youtube": "2026-12-10T19:00:00+00:00"
+    "tiktok": "2026-12-06T16:30:00+00:00"
    },
    "score": 87,
    "captions": {
@@ -16011,8 +15889,7 @@
    "plan": {
     "instagram": "2026-12-23T16:30:00+00:00",
     "facebook": "2026-12-23T16:30:00+00:00",
-    "tiktok": "2026-12-05T20:30:00+00:00",
-    "youtube": "2026-12-17T19:00:00+00:00"
+    "tiktok": "2026-12-05T20:30:00+00:00"
    },
    "score": 55,
    "captions": {
@@ -16223,8 +16100,7 @@
    "plan": {
     "instagram": "2026-12-06T16:30:00+00:00",
     "facebook": "2026-12-05T11:30:00+00:00",
-    "tiktok": "2026-12-05T11:30:00+00:00",
-    "youtube": "2026-12-06T12:00:00+00:00"
+    "tiktok": "2026-12-05T11:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -16400,6 +16276,87 @@
    }
   },
   {
+   "id": "pod-3fa7ee22a33c-14",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": "2026-12-04T16:30:00+00:00",
+   "posted_at": null,
+   "caption": "Christian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#FormulaDrift #MattField #Corvette #Drifting #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-14__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "Christian Cotrone",
+    "start": 3521.65
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T14:22:27.537530+00:00",
+   "built": "2026-11-17T18:09:52.724102+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-14__clip.mp4",
+   "tags": [
+    "@christiancotrone",
+    "@mattfield777",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {
+    "instagram": "2026-12-04T16:30:00+00:00",
+    "facebook": "2026-12-04T16:30:00+00:00",
+    "tiktok": "2026-12-04T20:30:00+00:00"
+   },
+   "score": 59,
+   "captions": {
+    "instagram": "Christian Cotrone | The Outerzone\n\nChristian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #mattfield #formuladrift #sidewayswire",
+    "facebook": "Christian Cotrone | The Outerzone\n\nChristian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #sidewayswire",
+    "tiktok": "Christian Cotrone | The Outerzone: Christian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @christiancotrone @mattfield777 @formulad @jako13\n#drift #christiancotrone #mattfield #sidewayswire",
+    "youtube_title": "Christian Cotrone | The Outerzone",
+    "youtube": "Christian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #christiancotrone #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "christiancotrone",
+    "mattfield777"
+   ],
+   "people": [
+    "Christian Cotrone",
+    "Matt Field"
+   ],
+   "moment_kind": "moment",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 29.3,
+   "thumb": "media/thumbs/pod-3fa7ee22a33c-14.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-3fa7ee22a33c-14.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-14__short.mp4",
+   "title": "HOW HE PITCHED MATT FIELD",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
    "id": "pod-yth2evinkswei-39",
    "kind": "stream_clip",
    "status": "ready",
@@ -16438,8 +16395,7 @@
    "plan": {
     "tiktok": "2026-12-04T16:30:00+00:00",
     "instagram": "2026-12-27T16:30:00+00:00",
-    "facebook": "2026-12-12T16:30:00+00:00",
-    "youtube": "2026-12-22T12:00:00+00:00"
+    "facebook": "2026-12-12T16:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -16517,8 +16473,7 @@
    "plan": {
     "facebook": "2026-12-04T11:30:00+00:00",
     "tiktok": "2026-12-04T11:30:00+00:00",
-    "instagram": "2026-12-10T16:30:00+00:00",
-    "youtube": "2026-12-08T12:00:00+00:00"
+    "instagram": "2026-12-10T16:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -16701,85 +16656,75 @@
    }
   },
   {
-   "id": "pod-3fa7ee22a33c-14",
-   "kind": "podcast_clip",
+   "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
+   "kind": "breaking",
    "status": "ready",
-   "post_at": "2026-12-03T19:00:00+00:00",
+   "post_at": "2026-12-03T19:15:00+00:00",
    "posted_at": null,
-   "caption": "Christian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#FormulaDrift #MattField #Corvette #Drifting #sidewayswire",
+   "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad",
    "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-14__clip.mp4"
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p__1.png"
    ],
    "problems": [],
    "results": null,
-   "credit": "@formulad",
+   "credit": null,
    "check": false,
    "check_reason": "",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "Christian Cotrone",
-    "start": 3521.65
-   },
+   "source": "https://www.instagram.com/reel/DgdeBsWuSmL/",
    "platforms": [
     "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
+    "facebook"
    ],
-   "created": "2026-11-17T14:22:27.537530+00:00",
-   "built": "2026-11-17T18:09:52.724102+00:00",
+   "created": "2026-12-03T17:16:42.690951+00:00",
+   "built": "2026-12-03T17:21:57.870575+00:00",
    "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-14__clip.mp4",
-   "tags": [
-    "@christiancotrone",
-    "@mattfield777",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
    "caption_by": null,
-   "format": "single",
+   "format": null,
    "plan": {
-    "instagram": "2026-12-04T16:30:00+00:00",
-    "facebook": "2026-12-04T16:30:00+00:00",
-    "tiktok": "2026-12-04T20:30:00+00:00",
-    "youtube": "2026-12-03T19:00:00+00:00"
+    "instagram": "2026-12-03T19:15:00+00:00",
+    "facebook": "2026-12-03T20:15:00+00:00"
    },
-   "score": 59,
+   "score": null,
    "captions": {
-    "instagram": "Christian Cotrone | The Outerzone\n\nChristian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #mattfield #formuladrift #sidewayswire",
-    "facebook": "Christian Cotrone | The Outerzone\n\nChristian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\n#drift #christiancotrone #sidewayswire",
-    "tiktok": "Christian Cotrone | The Outerzone: Christian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @christiancotrone @mattfield777 @formulad @jako13\n#drift #christiancotrone #mattfield #sidewayswire",
-    "youtube_title": "Christian Cotrone | The Outerzone",
-    "youtube": "Christian Cotrone cold-pitched Matt Field: I can help you. Matt's answer: how are you different from the 60 other media guys?\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@christiancotrone @mattfield777 @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #christiancotrone #sidewayswire"
+    "instagram": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
+    "facebook": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
+    "tiktok": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n#drift #benhobson #sidewayswire",
+    "youtube_title": "BEN HOBSON JOINS E-TOWN",
+    "youtube": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #benhobson #sidewayswire"
    },
    "ig": null,
    "collaborators": [
-    "christiancotrone",
-    "mattfield777"
+    "benhobson213"
    ],
    "people": [
-    "Christian Cotrone",
-    "Matt Field"
+    "Ben Hobson"
    ],
-   "moment_kind": "moment",
+   "moment_kind": null,
    "pinned_at": null,
    "short_none": null,
-   "short_len": 29.3,
-   "thumb": "media/thumbs/pod-3fa7ee22a33c-14.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-3fa7ee22a33c-14.mp4",
-   "hook": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "breaking"
+   },
    "evergreen": null,
    "tiktok_done": null,
    "poll": null,
    "tiktok_draft": null,
    "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-0/pod-3fa7ee22a33c-14__short.mp4",
-   "title": "HOW HE PITCHED MATT FIELD",
-   "photo": null,
+   "short": null,
+   "title": "BEN HOBSON JOINS E-TOWN",
+   "photo": {
+    "mode": "optional",
+    "credit": ""
+   },
    "rights": {
-    "r": "geleend",
-    "money": false
+    "r": "eigen",
+    "money": true
    }
   },
   {
@@ -16849,133 +16794,16 @@
    }
   },
   {
-   "id": "pod-ytfoarlpj6qji-25",
-   "kind": "stream_clip",
-   "status": "draft",
-   "post_at": null,
-   "posted_at": null,
-   "caption": "Judges decide on a one more time.\n\n🎥 Footage: FD CONNECTICUT 2026\n@formulad\n\n#sidewayswire",
-   "media": [],
-   "problems": null,
-   "results": null,
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "",
-   "source": {
-    "podcast": "Formula DRIFT",
-    "episode": "Formula DRIFT Connecticut 2026 - PRO, Round 4 - Top 32",
-    "start": 3494.12
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-12-03T17:16:48.684233+00:00",
-   "built": "2026-12-03T17:16:48.684238+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-ytfoarlpj6qji-25__clip.mp4",
-   "tags": [
-    "@formulad"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "single",
-   "plan": null,
-   "score": null,
-   "captions": null,
-   "ig": null,
-   "collaborators": null,
-   "people": null,
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": 29.3,
-   "thumb": "media/thumbs/pod-ytfoarlpj6qji-25.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-ytfoarlpj6qji-25.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-ytfoarlpj6qji-25__short.mp4",
-   "title": "ONE MORE TIME DECISION",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
-   "kind": "breaking",
-   "status": "draft",
-   "post_at": null,
-   "posted_at": null,
-   "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213",
-   "media": [],
-   "problems": null,
-   "results": null,
-   "credit": null,
-   "check": false,
-   "check_reason": "",
-   "source": "https://www.instagram.com/reel/DgdeBsWuSmL/",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-12-03T17:16:42.690951+00:00",
-   "built": null,
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": null,
-   "score": null,
-   "captions": null,
-   "ig": null,
-   "collaborators": null,
-   "people": [
-    "Ben Hobson"
-   ],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": {
-    "type": "breaking"
-   },
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "BEN HOBSON JOINS E-TOWN",
-   "photo": {
-    "mode": "optional",
-    "credit": ""
-   },
-   "rights": {
-    "r": "eigen",
-    "money": true
-   }
-  },
-  {
    "id": "2026-12-03-red-bull-drift-masters-confirms-return-to-mondel",
    "kind": "breaking",
-   "status": "draft",
-   "post_at": null,
+   "status": "ready",
+   "post_at": "2026-12-03T17:25:00+00:00",
    "posted_at": null,
    "caption": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business",
-   "media": [],
-   "problems": null,
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/2026-12-03-red-bull-drift-masters-confirms-return-to-mondel__1.png"
+   ],
+   "problems": [],
    "results": null,
    "credit": null,
    "check": false,
@@ -16986,18 +16814,27 @@
     "facebook"
    ],
    "created": "2026-12-03T17:16:20.158830+00:00",
-   "built": null,
+   "built": "2026-12-03T17:21:57.436667+00:00",
    "want_at": null,
    "video": null,
    "tags": null,
    "missing_handles": null,
    "caption_by": null,
    "format": null,
-   "plan": null,
+   "plan": {
+    "instagram": "2026-12-03T17:25:00+00:00",
+    "facebook": "2026-12-03T17:25:00+00:00"
+   },
    "score": null,
-   "captions": null,
+   "captions": {
+    "instagram": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business\n\n#drift #sidewayswire",
+    "facebook": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business\n\n#drift #sidewayswire",
+    "tiktok": "The series is back at a beloved track. What do you think?\n#drift #sidewayswire",
+    "youtube_title": "RED BULL DRIFT MASTERS",
+    "youtube": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #sidewayswire"
+   },
    "ig": null,
-   "collaborators": null,
+   "collaborators": [],
    "people": [],
    "moment_kind": null,
    "pinned_at": null,
@@ -17022,6 +16859,76 @@
    "rights": {
     "r": "eigen",
     "money": true
+   }
+  },
+  {
+   "id": "pod-ytfoarlpj6qji-25",
+   "kind": "stream_clip",
+   "status": "ready",
+   "post_at": null,
+   "posted_at": null,
+   "caption": "Judges decide on a one more time.\n\n🎥 Footage: FD CONNECTICUT 2026\n@formulad\n\n#sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-ytfoarlpj6qji-25__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "Formula DRIFT",
+    "episode": "Formula DRIFT Connecticut 2026 - PRO, Round 4 - Top 32",
+    "start": 3494.12
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-12-03T17:16:48.684233+00:00",
+   "built": "2026-12-03T17:21:57.902631+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-ytfoarlpj6qji-25__clip.mp4",
+   "tags": [
+    "@formulad"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {},
+   "score": 63,
+   "captions": {
+    "instagram": "Formula Drift | Formula DRIFT Connecticut 2026\n\nJudges decide on a one more time.\n\nWho took this one? Send it to someone who'll argue 👇\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@formulad\n\n#formuladrift #formulad #sidewayswire",
+    "facebook": "Formula Drift | Formula DRIFT Connecticut 2026\n\nJudges decide on a one more time.\n\nWho took this one? Send it to someone who'll argue 👇\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@formulad\n\n#formuladrift #formulad #sidewayswire",
+    "tiktok": "Formula Drift | Formula DRIFT Connecticut 2026: Judges decide on a one more time.\nWho took this one? Send it to someone who'll argue 👇\n🎥 Footage: Formula DRIFT Connecticut 2026 @formulad\n#formuladrift #formulad #sidewayswire",
+    "youtube_title": "Formula Drift | Formula DRIFT Connecticut 2026",
+    "youtube": "Judges decide on a one more time.\n\n🎥 Footage: Formula DRIFT Connecticut 2026\n@formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#formuladrift #formulad #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [],
+   "people": [
+    "Formula Drift"
+   ],
+   "moment_kind": "call",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 29.3,
+   "thumb": "media/thumbs/pod-ytfoarlpj6qji-25.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-ytfoarlpj6qji-25.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-ytfoarlpj6qji-25__short.mp4",
+   "title": "ONE MORE TIME DECISION",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
    }
   },
   {
@@ -17070,8 +16977,7 @@
    "plan": {
     "tiktok": "2026-12-03T20:30:00+00:00",
     "instagram": "2026-12-05T16:30:00+00:00",
-    "facebook": "2026-12-05T16:30:00+00:00",
-    "youtube": "2026-12-05T19:00:00+00:00"
+    "facebook": "2026-12-05T16:30:00+00:00"
    },
    "score": 59,
    "captions": {
@@ -17116,7 +17022,7 @@
    "id": "pod-ythcpensbcsdc-7",
    "kind": "stream_clip",
    "status": "ready",
-   "post_at": "2026-12-05T12:00:00+00:00",
+   "post_at": "2026-12-06T11:30:00+00:00",
    "posted_at": "2026-12-03T16:31:51.447814+00:00",
    "caption": "Both runs side by side: Duane McKeever and Nasser Habali in Spain.\n\n🎥 Footage: OFFICIAL HIGHLIGHTS | DRIFT MASTERS 2026\n@duanemckeever25 @nasseralharbali @driftmasters.gp\n\n#driftmasters #drifting #spain #battle #sidewayswire",
    "media": [
@@ -17155,8 +17061,7 @@
    "plan": {
     "instagram": "2026-12-12T16:30:00+00:00",
     "facebook": "2026-12-07T11:30:00+00:00",
-    "tiktok": "2026-12-06T11:30:00+00:00",
-    "youtube": "2026-12-05T12:00:00+00:00"
+    "tiktok": "2026-12-06T11:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -17198,7 +17103,7 @@
    "id": "pod-ytckqkb2axqe-22",
    "kind": "stream_clip",
    "status": "ready",
-   "post_at": "2026-12-04T12:00:00+00:00",
+   "post_at": "2026-12-07T11:30:00+00:00",
    "posted_at": "2026-12-03T11:31:55.614957+00:00",
    "caption": "Lead vs lead, chase vs chase: the Seattle final between Conor Shanahan and Fredric Aasbo.\n\n🎥 Footage: FD SEATTLE 2026 HIGHLIGHTS | PRESENTED B\n@conorshanahan79 @fredricaasbo @formulad\n\n#formulad #formuladrift #drifting #seattle #sidewayswire",
    "media": [],
@@ -17236,8 +17141,7 @@
    "plan": {
     "instagram": "2026-12-11T16:30:00+00:00",
     "facebook": "2026-12-08T16:30:00+00:00",
-    "tiktok": "2026-12-07T11:30:00+00:00",
-    "youtube": "2026-12-04T12:00:00+00:00"
+    "tiktok": "2026-12-07T11:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -17643,7 +17547,7 @@
    "id": "pod-ythcpensbcsdc-6",
    "kind": "stream_clip",
    "status": "ready",
-   "post_at": "2026-12-04T19:00:00+00:00",
+   "post_at": "2026-12-05T16:30:00+00:00",
    "posted_at": "2026-12-02T16:31:52.358663+00:00",
    "caption": "Both runs side by side: Lauri Heinonen and Raman Kandrasenka in Spain.\n\n🎥 Footage: OFFICIAL HIGHLIGHTS | DRIFT MASTERS 2026\n@lauriheinonen18 @driftmasters.gp\n\n#driftmasters #drifting #spain #battle #sidewayswire",
    "media": [
@@ -17681,8 +17585,7 @@
    "plan": {
     "instagram": "2026-12-08T16:30:00+00:00",
     "facebook": "2026-12-06T11:30:00+00:00",
-    "tiktok": "2026-12-05T16:30:00+00:00",
-    "youtube": "2026-12-04T19:00:00+00:00"
+    "tiktok": "2026-12-05T16:30:00+00:00"
    },
    "score": 92,
    "captions": {
@@ -70659,6 +70562,80 @@
    }
   },
   {
+   "id": "pod-5687ca1c5a65-10",
+   "kind": "podcast_clip",
+   "status": "ready",
+   "post_at": null,
+   "posted_at": null,
+   "caption": "A tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\n#FormulaDRIFT #AdamLZ #LongBeach #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-5687ca1c5a65-10__clip.mp4"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "LB2 Pro Podium",
+    "start": 960.74
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T14:58:44.094607+00:00",
+   "built": "2026-11-17T18:09:52.835923+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-5687ca1c5a65-10__clip.mp4",
+   "tags": [
+    "@adam_lz",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {},
+   "score": 49,
+   "captions": {
+    "instagram": "Adam LZ | The Outerzone\n\nA tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\n#drift #adamlz #formuladrift #longbeach #sidewayswire",
+    "facebook": "Adam LZ | The Outerzone\n\nA tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\n#drift #adamlz #sidewayswire",
+    "tiktok": "Adam LZ | The Outerzone: A tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @adam_lz @formulad @jako13\n#drift #adamlz #formuladrift #sidewayswire",
+    "youtube_title": "Adam LZ | The Outerzone",
+    "youtube": "A tough year, then a podium at the very last round. Adam LZ on why Long Beach felt bittersweet.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@adam_lz @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #adamlz #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "adam_lz"
+   ],
+   "people": [
+    "Adam LZ"
+   ],
+   "moment_kind": "moment",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 23.3,
+   "thumb": "media/thumbs/pod-5687ca1c5a65-10.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-10.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-5687ca1c5a65-10__short.mp4",
+   "title": "ADAM LZ'S BITTERSWEET PODIUM",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
    "id": "pod-5687ca1c5a65-1",
    "kind": "podcast_clip",
    "status": "ready",
@@ -80441,9 +80418,9 @@
    "weeks": 0,
    "posted": 6,
    "mix": {
-    "eigen": 13,
+    "eigen": 15,
     "toestemming": 0,
-    "geleend": 848
+    "geleend": 849
    }
   },
   "milestones": [

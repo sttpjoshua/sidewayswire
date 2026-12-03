@@ -10,7 +10,7 @@
  ],
  "check": false,
  "check_reason": "",
- "status": "draft",
+ "status": "ready",
  "by": "local",
  "created": "2026-12-03T17:16:20.158830+00:00",
  "scout_score": 59,
@@ -30,7 +30,9 @@
      "MASTERS"
     ],
     "label": "BREAKING",
-    "series": "FD + DM"
+    "series": "FD + DM",
+    "band": "#111111",
+    "backdrop": "DRIFT"
    }
   }
  ],
@@ -38,5 +40,24 @@
   "hard": [],
   "soft": [],
   "at": "2026-12-03T17:19:27.088908+00:00"
- }
+ },
+ "media": [
+  "docs/media/2026-12-03-red-bull-drift-masters-confirms-return-to-mondel/1.png"
+ ],
+ "problems": [],
+ "post_at": "2026-12-03T17:25:00+00:00",
+ "built": "2026-12-03T17:21:57.436667+00:00",
+ "urgency": 89,
+ "plan": {
+  "instagram": "2026-12-03T17:25:00+00:00",
+  "facebook": "2026-12-03T17:25:00+00:00"
+ },
+ "captions": {
+  "instagram": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business\n\n#drift #sidewayswire",
+  "facebook": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business\n\n#drift #sidewayswire",
+  "tiktok": "The series is back at a beloved track. What do you think?\n#drift #sidewayswire",
+  "youtube_title": "RED BULL DRIFT MASTERS",
+  "youtube": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #sidewayswire"
+ },
+ "collaborators": []
 }

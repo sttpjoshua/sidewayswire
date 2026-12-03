@@ -2,7 +2,7 @@
  "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
  "story": "So pumped for the return of E-Town next season! #pennzoil",
  "title": "BEN HOBSON JOINS E-TOWN",
- "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213",
+ "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad",
  "people": [
   "Ben Hobson"
  ],
@@ -12,7 +12,7 @@
  ],
  "check": false,
  "check_reason": "",
- "status": "draft",
+ "status": "ready",
  "by": "local",
  "created": "2026-12-03T17:16:42.690951+00:00",
  "scout_score": 53,
@@ -32,7 +32,11 @@
      "E-TOWN"
     ],
     "label": "BREAKING",
-    "series": "FORMULA DRIFT"
+    "series": "FORMULA DRIFT",
+    "band": "#C6FF00",
+    "cutout": "../docs/media/portraits/cutout/ben-hobson.png",
+    "portrait_credit": "@formulad",
+    "backdrop": "FD"
    }
   }
  ],
@@ -40,5 +44,26 @@
   "hard": [],
   "soft": [],
   "at": "2026-12-03T17:19:27.089114+00:00"
- }
+ },
+ "media": [
+  "docs/media/2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p/1.png"
+ ],
+ "problems": [],
+ "post_at": "2026-12-03T19:15:00+00:00",
+ "built": "2026-12-03T17:21:57.870575+00:00",
+ "urgency": 86,
+ "plan": {
+  "instagram": "2026-12-03T19:15:00+00:00",
+  "facebook": "2026-12-03T20:15:00+00:00"
+ },
+ "captions": {
+  "instagram": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
+  "facebook": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
+  "tiktok": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n#drift #benhobson #sidewayswire",
+  "youtube_title": "BEN HOBSON JOINS E-TOWN",
+  "youtube": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #benhobson #sidewayswire"
+ },
+ "collaborators": [
+  "benhobson213"
+ ]
 }
