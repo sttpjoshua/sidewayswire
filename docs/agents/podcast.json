@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: James Deane · Making History With The Boys | FD Long Beach",
- "updated": "2026-12-03T02:08:01.944109+00:00",
+ "doing": "leest: James Deane · How We Filmed James Deane Drifting an Entire Mountain Pass!",
+ "updated": "2026-12-03T02:12:04.067155+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-03T02:12:03.216407+00:00",
+   "text": "8 momenten uit Making History With The Boys | FD Long Beach",
+   "ref": "ytvsyush0kuak"
+  },
   {
    "at": "2026-12-03T02:08:01.216108+00:00",
    "text": "5 momenten uit Street Drifting the RTR Mustang in Cork City!",
@@ -126,21 +131,16 @@
    "at": "2026-12-02T23:44:53.577180+00:00",
    "text": "8 momenten uit Can You Really Do SEMA in ONE DAY? | DDPAI Z100 Master Demo! ",
    "ref": "ytiusi5oy73u"
-  },
-  {
-   "at": "2026-12-02T23:44:10.310216+00:00",
-   "text": "8 momenten uit I Raced Cleetus McFarland’s LeMullets… Our Car Got DESTROYED!",
-   "ref": "ytsp8iwpkm8wi"
   }
  ],
  "errors": [],
  "drops": {
-  "te kort of te lang": 1
+  "te kort of te lang": 2
  },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 20
+  "made": 21
  },
  "version": "3"
 }
