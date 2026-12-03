@@ -708,7 +708,7 @@
   "why": "Decisive call and discussion",
   "caption": "Judges decide on a one more time.",
   "credit": "@formulad",
-  "status": "new",
+  "status": "queued",
   "by": "local",
   "score_hint": 0,
   "hook": {
@@ -717,7 +717,12 @@
    "text": "SHOULD THERE BE AN OMT?",
    "why": "lokale redactie"
   },
-  "wait_name": "v2-ytfoarlpj6qji-25-34941-35438.mp4"
+  "wait_name": "v2-ytfoarlpj6qji-25-34941-35438.mp4",
+  "clip": "docs/media/pod-ytfoarlpj6qji-25/clip.mp4",
+  "mode": "video",
+  "layout": 4,
+  "hook_sig": "{\"end\": 3518.56, \"start\": 3512.66, \"text\": \"SHOULD THERE BE AN OMT?\", \"why\": \"lokale redactie\"}",
+  "made": "2026-12-03T17:16:48.682583+00:00"
  },
  {
   "start": 3598.8,
