@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:24:10.237034+00:00",
+ "updated": "2026-12-03T19:38:49.863855+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 856,
@@ -8,7 +8,7 @@
   "posted": 8,
   "music": 2
  },
- "collected": "2026-12-03T19:23:51.163735+00:00",
+ "collected": "2026-12-03T19:38:36.214980+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -176,14 +176,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 12,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -204,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -16595,13 +16595,15 @@
    "kind": "hook",
    "status": "ready",
    "post_at": "2026-12-03T19:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-03T19:38:39.362820+00:00",
    "caption": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#formuladrift #driftmasters",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-fd-or-dm__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "facebook": "122114751681544525"
+   },
    "credit": null,
    "check": null,
    "check_reason": null,
@@ -16661,7 +16663,7 @@
    "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
    "kind": "breaking",
    "status": "ready",
-   "post_at": "2026-12-03T19:15:00+00:00",
+   "post_at": "2026-12-03T19:40:00+00:00",
    "posted_at": "2026-12-03T19:23:53.628285+00:00",
    "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad",
    "media": [
@@ -16688,8 +16690,8 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "instagram": "2026-12-03T19:15:00+00:00",
-    "facebook": "2026-12-03T20:15:00+00:00"
+    "facebook": "2026-12-03T20:15:00+00:00",
+    "instagram": "2026-12-03T19:40:00+00:00"
    },
    "score": null,
    "captions": {
