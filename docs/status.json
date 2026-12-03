@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T23:31:57.850043+00:00",
+ "updated": "2026-12-03T23:47:23.580141+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
   "skipped": 76,
-  "check": 5,
+  "check": 7,
   "posted": 12,
   "music": 2
  },
- "collected": "2026-12-03T23:31:47.111736+00:00",
+ "collected": "2026-12-03T23:46:59.189552+00:00",
  "instagram": true,
  "sources": [
   {
@@ -168,8 +168,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -188,8 +189,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -16442,6 +16444,128 @@
    "title": "CONOR SHANAHAN WINS IN JAPAN",
    "photo": {
     "mode": "optional",
+    "credit": ""
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
+   "id": "2026-12-03-probably-one-of-my-favorite-liveries-that-factor",
+   "kind": "hook",
+   "status": "check",
+   "post_at": null,
+   "posted_at": null,
+   "caption": "Matt Field is set to unveil a new livery for the upcoming season. What do you think it will look like?\n\nSource: @mattfield777\n\nPhoto: @formulad",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/2026-12-03-probably-one-of-my-favorite-liveries-that-factor__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": true,
+   "check_reason": "nieuwe auto of livery: voeg een foto toe die we mogen gebruiken, of sla over",
+   "source": "https://www.instagram.com/p/DgbLV3CjQKH/",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-12-03T23:38:50.431256+00:00",
+   "built": "2026-12-03T23:47:12.563834+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": null,
+   "score": null,
+   "captions": null,
+   "ig": null,
+   "collaborators": null,
+   "people": [
+    "Matt Field"
+   ],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "look"
+   },
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "MATT FIELD GETS NEW LIVERY",
+   "photo": {
+    "mode": "none",
+    "credit": ""
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
+   "id": "2026-12-03-it-s-the-off-season-but-she-s-ready-to-rip-in-20",
+   "kind": "hook",
+   "status": "check",
+   "post_at": null,
+   "posted_at": null,
+   "caption": "Matt Shulman's car gets a fresh look for the new season. What do you think of the new livery?\n\nSource: @mattshulmannnn\n\nPhoto: @formulad",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-4/2026-12-03-it-s-the-off-season-but-she-s-ready-to-rip-in-20__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": true,
+   "check_reason": "nieuwe auto of livery: voeg een foto toe die we mogen gebruiken, of sla over",
+   "source": "https://www.instagram.com/reel/Dga7PL3JAIH/",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-12-03T23:38:13.170784+00:00",
+   "built": "2026-12-03T23:47:12.119557+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": null,
+   "score": null,
+   "captions": null,
+   "ig": null,
+   "collaborators": null,
+   "people": [
+    "Matt Shulman"
+   ],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "look"
+   },
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "MATT SHULMAN NEW LIVERY FOR 2027",
+   "photo": {
+    "mode": "none",
     "credit": ""
    },
    "rights": {

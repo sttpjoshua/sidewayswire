@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:31:47.111736+00:00",
+ "updated": "2026-12-03T23:46:59.189552+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -94,7 +94,7 @@
     }
    ],
    "scout": {
-    "score": 21,
+    "score": 20,
     "why": [
      "2 bronnen"
     ],
@@ -1119,7 +1119,7 @@
     }
    ],
    "scout": {
-    "score": 64,
+    "score": 63,
     "why": [
      "evenement",
      "bekende rijder"
@@ -1409,7 +1409,7 @@
     }
    ],
    "scout": {
-    "score": 35,
+    "score": 34,
     "why": [
      "bekende rijder"
     ],
@@ -1598,7 +1598,7 @@
     }
    ],
    "scout": {
-    "score": 18,
+    "score": 17,
     "why": [],
     "skip": false,
     "feature": false
@@ -1623,7 +1623,7 @@
     }
    ],
    "scout": {
-    "score": 16,
+    "score": 15,
     "why": [],
     "skip": false,
     "feature": false
@@ -1648,7 +1648,7 @@
     }
    ],
    "scout": {
-    "score": 33,
+    "score": 32,
     "why": [
      "bekende rijder"
     ],
@@ -2651,8 +2651,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2671,8 +2672,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
