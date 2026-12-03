@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:46:32.104709+00:00",
+ "updated": "2026-12-03T06:01:47.658645+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T05:46:23.309869+00:00",
+ "collected": "2026-12-03T06:01:38.983474+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,9 +21,8 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
@@ -35,9 +34,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -133,16 +131,14 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
@@ -168,15 +164,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 9,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -204,7 +199,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
@@ -217,16 +212,14 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
@@ -2898,7 +2891,120 @@
     "credit": "@adam_lz",
     "event": "COSMO UPDATE + COMPOUND FLOODING",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 57.0,
+      "end": 74.36,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "FINDING THE FOAM",
+      "quote": "You pull a piece of foam? That's like a shoe. You gotta take the thing out. So it goes on the back end. It's really classy with the car because the rear end's factory dual exit so it's gonna look really fancy, sweet and cheap. You better have found that s***. You f***ed up that thing. It was in the spot you looked, dum-dum. In the room? Yeah.",
+      "why": "Funny and relatable",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 89.32,
+      "end": 106.64,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "EXHAUST FIT",
+      "quote": "No? Oh yeah, that's way too wide for that bumper. Honestly, like, it could work, but I know this lip is really expensive. I mean, you could get away with some, like, little shaving in there and it might work, but you're definitely gonna get into the paint. We need you.",
+      "why": "Strong opinion and tension",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 107.18,
+      "end": 126.76,
+      "kind": "moment",
+      "guest": "Adam LZ",
+      "topic": "GOLF CARTS DRAIN",
+      "quote": "All the golf carts are dying. No one charged. The guys are doing some spring cleaning in the lift building and they asked for us to lend a hand real quick. So we're gonna swing over here. Show you guys some cars maybe you haven't seen in a bit. [\"S Come on!",
+      "why": "Surprising and relevant",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 145.42,
+      "end": 157.92,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "FLOODING PLANS",
+      "quote": "That's enough, we're going to flood it. We haven't done it yet. We got all the parts. This is some Orlando sh**. This is how it was imported.",
+      "why": "Reveal and anticipation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 165.96,
+      "end": 187.72,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "NEW LIGHTS INSTALLED",
+      "quote": "So we're moving all the cars out so the guys can have access. Get to all the lights. Should look pretty nice in here. Keep that on the floor on this one. Keep looking. Did you start with a screw pattern? F***! Oh yeah!",
+      "why": "visual improvement",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 209.46,
+      "end": 230.12,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "MANIFOLD UPGRADE",
+      "quote": "Fresh Cerakote on the manifold. So the manifold's all done wrapped up and... Yeah, manifold's permanently done. It needs a brace from the turbo to like the engine. Okay. For the weight, but this still has to get brushed to match, you know, all the vapor hone and like these pipes, but that pipe is fully done. The weird bend in between here. to retain the factory pipe here, but yeah.",
+      "why": "technical detail",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 254.96,
+      "end": 279.32,
+      "kind": "rumor",
+      "guest": "Adam LZ",
+      "topic": "NEW TRACKSUIT DROP",
+      "quote": "So you guys might have seen on Instagram, We have a little drop happening today at 3 p.m. Eastern Standard Time with these all new tracksuits Now there's kind of a fun story behind this Reese one of the very talented individuals inside of our merch department Probably the most fashionable guy that I know and a couple months ago actually many months ago He asked me to take a risk and said hey, man, you got to do LZ tracksuit. You got to just trust me They're gonna be fire and you guys know me",
+      "why": "surprise reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 335.9,
+      "end": 357.02,
+      "kind": "rumor",
+      "guest": "Adam LZ",
+      "topic": "DUMPSTER FIRE SHIRT",
+      "quote": "interesting shirt that is dropping and I'm gonna tell you this one's got a fun story too. This season and we tended to refer to the E36 as a dumpster fire. And unrelated to that, we were also working on the second version of our raccoon tee, which I'll put on the screen, which just wound up happening because we decided to put a raccoon on the big block livery. But the story behind this is it's a dumpster,",
+      "why": "funny concept",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytfwech0lpcqo",
