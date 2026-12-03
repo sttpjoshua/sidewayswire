@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:01:59.635247+00:00",
+ "updated": "2026-12-03T23:19:14.459385+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 12,
   "music": 2
  },
- "collected": "2026-12-03T23:01:45.953422+00:00",
+ "collected": "2026-12-03T23:19:04.724505+00:00",
  "instagram": true,
  "sources": [
   {
@@ -22,27 +22,25 @@
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
    "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drif"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=e"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&h"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&h"
   },
   {
    "source": "Formula DRIFT",
@@ -131,99 +129,86 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20wh"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20liver"
   },
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%"
   },
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Pr"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jac"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 11,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Auri"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calenda"
   },
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%"
   },
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 4,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20appro"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drive"
   }
  ],
  "inbox": [
@@ -935,6 +920,40 @@
    ]
   },
   {
+   "title": "Out with the old, in with the new Parts Shop Max components!",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-03T22:53:28+00:00",
+   "items": [
+    {
+     "source": "Matt Field",
+     "title": "Out with the old, in with the new Parts Shop Max components!",
+     "url": "https://www.youtube.com/shorts/BvTRDoKZn3Y",
+     "kind": "video",
+     "published": "2026-12-03T22:53:28+00:00",
+     "media_url": "https://i3.ytimg.com/vi/BvTRDoKZn3Y/hqdefault.jpg",
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "Out with the old, in with the new! These lower control arms have been on the car for about 5 years, so it's time for a refresh. Going through all my partsshopmax spares and putting fresh LCAs on the f",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-03T22:52:53+00:00",
+   "items": [
+    {
+     "source": "@mattfield777",
+     "title": "Out with the old, in with the new! These lower control arms have been on the car for about 5 years, so it's time for a refresh. Going through all my partsshopmax spares and putting fresh LCAs on the f",
+     "url": "https://www.instagram.com/reel/DggPudivICD/",
+     "kind": "instagram",
+     "published": "2026-12-03T22:52:53+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
    "title": "Donde nos pongan, ahí estamos. 🇻🇪🏁💨",
    "series": "FD",
    "buzz": 1,
@@ -1632,23 +1651,6 @@
    ]
   },
   {
-   "title": "2026 D1ライツ 最終戦 茂原プレビュー",
-   "series": "D1GP",
-   "buzz": 1,
-   "published": "2026-12-02T00:41:14+00:00",
-   "items": [
-    {
-     "source": "D1 Grand Prix (D1GP)",
-     "title": "2026 D1ライツ 最終戦 茂原プレビュー",
-     "url": "https://d1gp.co.jp/27585/",
-     "kind": "article",
-     "published": "2026-12-02T00:41:14+00:00",
-     "media_url": null,
-     "media_type": null
-    }
-   ]
-  },
-  {
    "title": "Probably one of my favorite liveries that factory83 designed but as we start prepping for next season, it’s time for a fresh look! Just wait until you see what we got cookin’!",
    "series": "FD",
    "buzz": 1,
@@ -1849,23 +1851,6 @@
      "published": "2026-12-01T17:23:41+00:00",
      "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/941928498_18644798575005559_3389246990979555791_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IUeYwlOQ1pEQ7kNvwFfQJtl&_nc_oc=Adry8_LwARzco5AYVEvZ7Zwi-J42_XrGL2NwVPOkblWmTR6DG8ZOufPCgTmxqCmoieM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0N0_E-b9LyPAE_tvYyUDFQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXKEJk2yUWT4KbHhFeYH2UXxi7GRfRcYiHHB1XDG9mi_w&oe=6B15AACA",
      "media_type": "CAROUSEL_ALBUM"
-    }
-   ]
-  },
-  {
-   "title": "Hard to miss.",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-12-01T17:01:25+00:00",
-   "items": [
-    {
-     "source": "@formulad",
-     "title": "Hard to miss.",
-     "url": "https://www.instagram.com/p/Dgad8oklKzt/",
-     "kind": "instagram",
-     "published": "2026-12-01T17:01:25+00:00",
-     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938977442_18658735903017966_4553325803932671117_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VqjQoAPfjfgQ7kNvwGDTLva&_nc_oc=AdqbDVbPShC6MfpBFZdnWaAj1JcijonpjnVUij5fWMScRWTqeNDOeCZVRZ5O3P4TQsU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wxzQrOosF36vLpIP1D50QQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVitQytzDSo6k8oWXqPr3nWTcUqCNhFwVbiI81-mqoZ8w&oe=6B159AE8",
-     "media_type": "IMAGE"
     }
    ]
   },
