@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:16:41.476211+00:00",
+ "updated": "2026-12-03T00:31:59.289241+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T00:16:34.369779+00:00",
+ "collected": "2026-12-03T00:31:50.032121+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,14 +28,14 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -132,8 +132,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -174,15 +175,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 6,
+   "items": 9,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
@@ -202,7 +202,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -3120,7 +3120,120 @@
     "credit": "",
     "event": "I JOIN A JAPANESE DRIFT TEAM!!",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 127.9,
+      "end": 148.66,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "WON FINAL BOUT",
+      "quote": "Do, do, do, do, do. So you guys know I love Final Bout's my favorite events of the year. And well, this year they're doing two rounds in Japan. Early in the year they did a round up in the Tokyo area. Later in the year now they're doing one in Osaka. So you guys remember this year at Final Bout, the one that we won. Finally, yeah, yeah.",
+      "why": "Surprising reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 159.08,
+      "end": 179.52,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "NEW TEAM",
+      "quote": "It was such a blast, and while this time around, this time I'm coming and driving with his team, Rev Style. Where is it? Product placement right here. There it is. Oh, there it is. Osaka Street. So getting to drive with a Japanese team getting to drive with the O say's team is definitely a Privilege, I'm really grateful of it",
+      "why": "Big reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 193.24,
+      "end": 211.86,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "CAR DAMAGE",
+      "quote": "So shout out to UK motors for making this happen because if you guys remember with mayhem cars come mayhem damage and mayhem damage is is well, your passenger side quarter panel getting smashed in and mine was smashed in really bad. The boys here at EK Motors, they actually have their own body shop and well, their tech is incredible and got this thing square again somehow",
+      "why": "Funny story",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 235.92,
+      "end": 255.38,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "WHEEL COLOR",
+      "quote": "I probably should have planned for this what I should do to change it up a bit So guys, let me know because when this video goes off still have some time we can get some parts what we should change up I've been thinking about Changing the wheel color because always had black wheels, which is never really my style, but it always worked on this car All right, I don't like black wheels, but this couple's great. Isn't it funny with that?",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 255.38,
+      "end": 267.1,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "NEW LIVERY",
+      "quote": "So we were thinking about getting rid of the combat eyes, maybe changing the wheels up. Obviously it looks really, really bad with no arrow, but we have the arrow fresh and ready to go. Let me know, do you guys think I should do a livery too?",
+      "why": "Future plans hint",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 277.48,
+      "end": 304.64,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "CAR LOOKS BAD",
+      "quote": "I wish, let's put a picture of where it looks cool, cause it doesn't look cool right now. I think it's been long enough to where like, either roll is fine, you could just let it rock as it is. Yeah, it's like freshen it up a little bit. I think wheels would be the biggest one Meisters I don't know if cons I like I don't know if mice's work with the cons I fit me Bro I can't go over here right now. Okay. Look at you with your long hair. Are you the kpop band now?",
+      "why": "Honest opinion on car appearance",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 337.56,
+      "end": 390.44,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "YOSE'S CAR READY",
+      "quote": "But the big thing is we need to figure out where Yose is at because I don't even know So he has a car ready for final lap this weekend, so... We're on the clock, dude. We are... yeah. At least we don't want to build an entire S15, maybe. I hope we don't. We might have to. Maybe. Alright, so we're gonna head over to Jose's shop.",
+      "why": "Important team update",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 456.04,
+      "end": 474.66,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "CHELSEA'S SKILL",
+      "quote": "was unreal. Obviously, we all know that Chelsea Knuff is one of the best drifters in the world. His consistency, his aggression, his skill, base blows my mind every time. And getting to go back and forth with him constantly for days, both really pushing the limits. It is such a blessing, has done so much for me and I couldn't be more grateful.",
+      "why": "High praise for a fellow drifter",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytiusi5oy73u",
