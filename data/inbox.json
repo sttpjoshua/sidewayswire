@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:02:40.889972+00:00",
+ "updated": "2026-12-03T21:16:29.220333+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -29,7 +29,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "kalender",
      "2 bronnen",
@@ -1067,7 +1067,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [],
     "skip": false,
     "feature": false
@@ -1703,7 +1703,7 @@
     }
    ],
    "scout": {
-    "score": 52,
+    "score": 51,
     "why": [
      "evenement",
      "bekende rijder"
@@ -1785,7 +1785,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "bekende rijder"
     ],
@@ -1891,7 +1891,7 @@
     }
    ],
    "scout": {
-    "score": 36,
+    "score": 35,
     "why": [
      "nieuwe auto"
     ],
@@ -1918,7 +1918,7 @@
     }
    ],
    "scout": {
-    "score": 49,
+    "score": 48,
     "why": [
      "aankondiging"
     ],
@@ -2514,7 +2514,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2654,7 +2654,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 12,
    "how": "feed"
   },
   {
@@ -2674,8 +2674,9 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Red Bull",
