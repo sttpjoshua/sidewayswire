@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:01:55.618588+00:00",
+ "updated": "2026-12-03T07:16:43.217386+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T07:01:48.916210+00:00",
+ "collected": "2026-12-03T07:16:34.647608+00:00",
  "instagram": true,
  "sources": [
   {
@@ -35,8 +35,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -146,8 +147,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -174,14 +176,14 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 9,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -202,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -2663,7 +2665,120 @@
     "credit": "@adam_lz",
     "event": "THE WORST FLOOD IN HISTORY VS. THE LZ CO",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 5.42,
+      "end": 25.08,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "WORST FLOODING EVER",
+      "quote": "We are experiencing the worst flooding of all time right now here in Florida. So I kind of want to bring you up with speed on that first. I say the worst flooding of all time. Now technically speaking, it could be the worst flooding of the past hundred years. They just only have data that goes back that far. So that's all I'm able to compare it to. And historically the worst flooding we ever had here at the compound was back in 2022 when we made those flood videos.",
+      "why": "Strong opinion and emotional impact",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 47.36,
+      "end": 68.16,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "PREPARED EARLY",
+      "quote": "time. Now, the best news of this whole situation is because we've lived through this before, we were able to prepare very early. Once we saw on the weather forecast the amount of rain we were going to get, and actually just having been flooded a few weeks back because we got another historic rainfall where I think we got 20 inches in less than 24 hours. That was actually the first time we ever had flooding here at the compound that was its",
+      "why": "Reveals preparation and anticipation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 74.04,
+      "end": 91.92,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "RIVER SYSTEM",
+      "quote": "map up to make this a little easier to understand. We have a river system nearby called the St. John's River, and when that floods to a certain level, not only does it cover the only access road we can use to this place from the west side of Florida, it also eventually fuses with our gate that then brings water into the property. So technically it looks like we're good. The water started to look like it's receding. We got our",
+      "why": "Explains the unique flood risk",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 117.04,
+      "end": 137.64,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "WATER IN BUILDING?",
+      "quote": "everything off the floor, put parts onto pallets, we've got cars ready to get lifted if they need to, picked up every single thing off the shop, offices have everything off the floor, and I'm hoping it's not the case, but if we got three inches more water, or I guess 0.3 feet more water than last time, we are likely gonna have water in the main building. It just ever so slightly crept into a few",
+      "why": "Hint at potential disaster",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 154.48,
+      "end": 172.92,
+      "kind": "quote",
+      "guest": "Adam LZ",
+      "topic": "LIMITED CONTROL",
+      "quote": "put up a moat or do blah blah blah. Unfortunately it's just one of those things it's like when you live near a river there's only so much you can do. People always ask about the cars they get worried about the cars. Thankfully the lift building this is probably the last building built here at the compound. It is significantly higher than everything else. So it's probably like a foot and a half, two feet of more water. It would need to get anywhere near it.",
+      "why": "Strong opinion on flood prevention",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 196.36,
+      "end": 212.36,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "RIVER FLOOD PREDICTION CHART",
+      "quote": "in the shop. But like I said, thankfully we're experienced now. We've lived through this four years ago so we know even though it looks like we're in the clear and everything's getting better the worst is yet to come. What's cool is there's actually a chart that we follow online that predicts the height of the river over time based on other points of the river.",
+      "why": "Interesting fact about flood prediction",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 230.88,
+      "end": 272.44,
+      "kind": "moment",
+      "guest": "Adam LZ",
+      "topic": "IMAGINE JET SKIS",
+      "quote": "It's funny because I'm giving people a little bit of s*** for telling us that we should be doing X, Y, and Z. Last flood, we thought that we could pump water and help this, not realizing that everything was connected. So again, it's not a simple solution like you might think. If I could elevate this whole place another couple feet, I would, but fortunately, it's off the cards. Yeah, we did airboat. I thought about how cool it would have been. Not cool, but like, you make lemonade out of situations. I wish we had bought like a bunch of cheap jet skis, because imagine we take some like $500 jet skis through the woods. It would probably ruin the holes and it might not last very long. It'd be a good few clips for sure. It would be so fun.",
+      "why": "Funny and imaginative scenario",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 284.4,
+      "end": 325.84,
+      "kind": "fact",
+      "guest": "Adam LZ",
+      "topic": "RAISE GATE AREA",
+      "quote": "I don't know how solvable it is But again, thankfully we've lived this before so we were able to remove our gate motor so it doesn't get damaged We lost probably like 15 20 grand of stuff during the last flood this time We've been able to take a lot better measures to protect stuff from getting damage. Hopefully that won't be the case again Flood insurance just laughs at you if you live in these areas of Florida, so that's not really an option But one thing that we can do that I want to do is raise the area where a gate is. It's not a cheap job. It'll probably be somewhere between 50 plus thousand dollars to do, but we can essentially raise the gate area, raise all of the concrete to get it closer to the road height, which is a couple feet higher than this.",
+      "why": "Future plan for flood prevention",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yts3wlc40df5m",
@@ -2949,7 +3064,120 @@
     "credit": "@tjhunt_",
     "event": "WORLD'S LARGEST FERRARI COLLECTOR APPRAI",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 79.56,
+      "end": 96.22,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "COLLECTION EVOLVES ACCIDENTALLY",
+      "quote": "So you have something known as the mustard and ketchup collection. Yes, correct. So as you can tell, we have all the red cars and we have all the yellow cars. This whole thing was just accident. It was just, the whole thing was just how the collection evolved, you know? I mean, when I very first collected, seriously,",
+      "why": "Surprising origin story",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 98.5,
+      "end": 122.1,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "FIRST FERRARI COLLECTOR",
+      "quote": "So I bought the best Ferrari, the best Porsche, and the best Lamborghini at the time. That's what I was thinking. So my first one is the Ferrari Enzo, which I still have, that one here. And then I had a Carrera GT, which I put 7,000 miles on. I really got to know it intimately. And then a Diablo 6.0, Lamborghini Diablo 6, Which was a great car too, you know, finally was a great car, enjoyed it.",
+      "why": "Strong opinion on first car",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 125.98,
+      "end": 147.56,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "FERRARI ONLY",
+      "quote": "And I decided that, you know what, I wanted to be strong with Ferrari. I wanted to be able to be a strong new customer and be able to get the new the new product, the new limited edition. So I decided to then sell my GT, Cara GT, sell my Diablo VT and be a guy that only buys Ferrari's, only collects Ferrari's, drives Ferrari's seven days a week.",
+      "why": "Surprising decision",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 164.94,
+      "end": 180.04,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "COLLECTOR GROUP CHAT",
+      "quote": "So you did them all red first? I did them all red first, yeah. And I was probably one of the first ones to do that. When you're doing it, are you aware of the other people in the space that are having crazy collections as well. Like, are you interconnected?",
+      "why": "Unexpected revelation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 198.98,
+      "end": 219.7,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "YELLOW FERRARIS",
+      "quote": "I said, where should I go with that, you know? You know, like, it's time to run it back to change the color. Yellow is probably the next more doable color to try to collect that and I still I proceeded to go that direction and it just You know, and that's just kind of how that happened, you know And for those that are looking over on the red side, you see the new testerosa. You're like on that side",
+      "why": "Creative collection strategy",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 251.74,
+      "end": 266.74,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "DAILY DRIVER",
+      "quote": "But the question I want to know and I'm sure everyone wants to know is there's one of you There's a lot of cars. Do you ever just wake up be like I'm taking the yellow law for art So what happens is I go to work with my daily driver that is a little bit more not as flashy.",
+      "why": "Unexpected and luxurious daily driver",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 329.28,
+      "end": 345.78,
+      "kind": "rumor",
+      "guest": "TJ Hunt",
+      "topic": "CAR SHARING?",
+      "quote": "What was that? Turo, you know what Turo is? No, what is that? It's like an app, like Airbnb for cars. Oh, okay, yeah. Yeah, yeah, yeah, yeah, yeah. You could make some, some business out there. Yeah, no, you could, you really could, you really could. Think about it, I'll be your first customer. Yeah, yeah, cause cards don't have income, you know?",
+      "why": "Surprising and potentially lucrative idea",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 416.8,
+      "end": 439.14,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "FUN WITH CAR PACKS",
+      "quote": "but I've been doing this at home and having a blast, check this out. We want a color, we want a color, we want a color. Lot of colors in there. Blue. We'll take it, we'll take it, we'll take it. MVP pack. Stafford. Woo! Packs have been such a fun addition to Prize Fix and I frickin' love it.",
+      "why": "fun and engaging",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytbz9sqo22uai",
