@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:31:26.451001+00:00",
+ "updated": "2026-12-03T21:46:33.112416+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -94,7 +94,7 @@
     }
    ],
    "scout": {
-    "score": 22,
+    "score": 21,
     "why": [
      "2 bronnen"
     ],
@@ -1275,7 +1275,7 @@
     }
    ],
    "scout": {
-    "score": 36,
+    "score": 35,
     "why": [
      "bekende rijder"
     ],
@@ -1464,7 +1464,7 @@
     }
    ],
    "scout": {
-    "score": 19,
+    "score": 18,
     "why": [],
     "skip": false,
     "feature": false
@@ -1489,7 +1489,7 @@
     }
    ],
    "scout": {
-    "score": 17,
+    "score": 16,
     "why": [],
     "skip": false,
     "feature": false
@@ -1514,7 +1514,7 @@
     }
    ],
    "scout": {
-    "score": 34,
+    "score": 33,
     "why": [
      "bekende rijder"
     ],
@@ -2666,8 +2666,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2693,15 +2694,15 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   }
  ],
  "instagram": true
