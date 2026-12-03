@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-head-to-head",
+ "kind": "h2h",
+ "story": "HEAD TO HEAD · CONOR SHANAHAN VS JACK SHANAHAN",
+ "title": "HEAD TO HEAD · CONOR SHANAHAN VS JACK SHANAHAN",
+ "slides": [
+  {
+   "template": "h2h.html",
+   "data": {
+    "badge": [
+     "FD",
+     "2026"
+    ],
+    "a": "CONOR SHANAHAN",
+    "b": "JACK SHANAHAN",
+    "a_sub": "TOYOTA GT86",
+    "b_sub": "BMW E82",
+    "rows": [
+     [
+      "CHAMPIONSHIP",
+      "1ST",
+      "3RD"
+     ],
+     [
+      "POINTS",
+      224,
+      206
+     ],
+     [
+      "WINS",
+      3,
+      0
+     ],
+     [
+      "PODIUMS",
+      4,
+      4
+     ],
+     [
+      "BEST FINISH",
+      "1ST",
+      "2ND"
+     ],
+     [
+      "AVG FINISH",
+      3.8,
+      4.4
+     ]
+    ],
+    "marks": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "ahead": [
+     4,
+     2,
+     6
+    ]
+   }
+  }
+ ],
+ "caption": "Head to head: Conor Shanahan vs Jack Shanahan ⚔️\n\nThe numbers from their 2026 season.\nIn the 6 rounds they both scored, Conor Shanahan finished ahead 4 times, Jack Shanahan 2 times.\n\nWho's the better driver? 👇\n\n#drift #drifting #formulad #driftmasters #sidewayswire",
+ "platforms": [
+  "instagram",
+  "facebook"
+ ],
+ "check": true,
+ "check_reason": "nieuw format Head to head: kloppen de cijfers?",
+ "status": "check",
+ "created": "2026-12-03T05:02:11.580801+00:00",
+ "by": "formats",
+ "own_format": "h2h",
+ "want_at": "2026-12-03T18:30:00+00:00",
+ "people": [
+  "Conor Shanahan",
+  "Jack Shanahan"
+ ],
+ "media": [
+  "docs/media/2026-12-03-head-to-head/1.png"
+ ],
+ "problems": [],
+ "built": "2026-12-03T05:02:14.235094+00:00",
+ "qc": {
+  "hard": [],
+  "soft": [],
+  "at": "2026-12-03T05:02:14.470263+00:00"
+ }
+}
