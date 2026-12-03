@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: The Shanahans · DID WE LOSE OUR SHOT AT THE CHAMPIONSHIP IN SEATTLE? | FORMULA DRIFT",
- "updated": "2026-12-03T04:16:09.330672+00:00",
+ "doing": "leest: The Shanahans · WE SHOULD HAVE BROUGHT A BOAT TO FORMULA DRIFT INDIANAPOLIS",
+ "updated": "2026-12-03T04:17:48.539542+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-03T04:17:47.674726+00:00",
+   "text": "8 momenten uit DID WE LOSE OUR SHOT AT THE CHAMPIONSHIP IN SEATTLE? | FORMULA DRIFT",
+   "ref": "ytzpzuabnjhxq"
+  },
   {
    "at": "2026-12-03T03:56:06.229608+00:00",
    "text": "8 momenten uit 130 SHOWDOWN PREP | SUPRA BUILD | PART I",
@@ -126,19 +131,16 @@
    "at": "2026-12-03T01:10:15.577167+00:00",
    "text": "8 momenten uit My R34 GTR IS FINALLY TOGETHER!! ",
    "ref": "ytivv0pokxzru"
-  },
-  {
-   "at": "2026-12-03T00:48:07.926595+00:00",
-   "text": "8 momenten uit My R34 GTR BLOWS US away on the DYNO!",
-   "ref": "ytd5kqolnbv0"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 35
+  "made": 36
  },
  "version": "3"
 }
