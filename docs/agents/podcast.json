@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: Collete Davis · I Flew an Aerobatic Plane (It Was INSANE!!)",
- "updated": "2026-12-03T06:42:01.314003+00:00",
+ "doing": "leest: Jimmy Oakes · My S14 Is UNRECOGNIZABLE After This Transformation!",
+ "updated": "2026-12-03T06:45:00.985589+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-03T06:45:00.344351+00:00",
+   "text": "8 momenten uit I Flew an Aerobatic Plane (It Was INSANE!!)",
+   "ref": "ytbz9sqo22uai"
+  },
   {
    "at": "2026-12-03T06:21:59.141534+00:00",
    "text": "8 momenten uit I let one of Japan's BEST set up my S14!",
@@ -126,19 +131,16 @@
    "at": "2026-12-03T04:20:04.497536+00:00",
    "text": "7 momenten uit I BOUGHT MY DREAM CAR",
    "ref": "ytawyeftmmn6o"
-  },
-  {
-   "at": "2026-12-03T04:19:23.665669+00:00",
-   "text": "8 momenten uit WE SHOULD HAVE BROUGHT A BOAT TO FORMULA DRIFT INDIANAPOLIS",
-   "ref": "yt10pw5bhbjma"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 61
+  "made": 62
  },
  "version": "3"
 }
