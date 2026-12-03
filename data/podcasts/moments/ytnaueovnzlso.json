@@ -1,1 +1,162 @@
-[]
+[
+ {
+  "start": 2.26,
+  "end": 19.38,
+  "kind": "fact",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "LAYOUT CHANGED",
+  "quote": "There was two pretty decently sized accidents. They have now officially changed the layout. Everyone is over here, this thing won't happen. We had another really bad accident. Well, into",
+  "why": "Reveals track layout change",
+  "caption": "The track layout has changed, but for the better?",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0
+ },
+ {
+  "start": 208.0,
+  "end": 225.38,
+  "kind": "crash",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "PRACTICE ACCIDENTS",
+  "quote": "We got a single lap of practice. There was two pretty decently sized accidents that moved the barriers. The second one really moved the barriers. So now they're just canceling the rest of practice to, I guess, double up on the barriers.",
+  "why": "Accidents and barrier changes",
+  "caption": "Practice sessions hit with accidents, changing barriers.",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0,
+  "hook": {
+   "start": 211.2,
+   "end": 216.68,
+   "text": "PRACTICE ACCIDENTS?",
+   "why": "lokale redactie"
+  }
+ },
+ {
+  "start": 301.08,
+  "end": 314.86,
+  "kind": "rumor",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "WALL CONCERNS",
+  "quote": "another car totaling accident just happened. There's been a lot of chat going on around the drivers are wanting to change something about the walls. There's that one main brown wall that we can't move that is the point of concern.",
+  "why": "Drivers discussing safety concerns",
+  "caption": "Drivers want changes to the main brown wall.",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0,
+  "hook": {
+   "start": 307.56,
+   "end": 309.92,
+   "text": "WALL CONCERNS?",
+   "why": "lokale redactie"
+  },
+  "check": true,
+  "check_reason": "gerucht: check jij eerst"
+ },
+ {
+  "start": 372.02,
+  "end": 394.18,
+  "kind": "quote",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "OPINION ON FUTURE",
+  "quote": "This thing won't happen. Well, second lap out, I wasn't filming but we had another really bad accident.",
+  "why": "Strong opinion",
+  "caption": "Collete Davis predicts something won't happen. Stay tuned to see if she's right.",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0
+ },
+ {
+  "start": 867.12,
+  "end": 886.98,
+  "kind": "fact",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "NEW CAR FITMENT",
+  "quote": "So the Fitment Industries BMW will lead Colette Davis, lighten up a lot of Jeep radio, look more like a drag racer coming off the line. And yeah, you can see that front left. Not so great, but oh, same that, Colby. drops down very low, Colette Davis on the proper line and to that inside clip now it's all like you said outside zone when Colette countersteers that's gonna be",
+  "why": "Reveal of new setup",
+  "caption": "Collete's BMW looks like a drag racer. Get ready for some speed.",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0,
+  "hook": {
+   "start": 867.12,
+   "end": 871.6,
+   "text": "LOOKS LIKE A DRAG RACER",
+   "why": "lokale redactie"
+  }
+ },
+ {
+  "start": 912.22,
+  "end": 929.04,
+  "kind": "rumor",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "MAJOR MISTAKE?",
+  "quote": "That is going to basically give him a major advantage. That's gonna be yeah, unfortunately, maybe we can deduce on what happened here But I don't know if it's a factor of the cars not 100% major mistake on her lead run So see the lights on either side of the gantry once they extinguish its game on here",
+  "why": "Hint at future",
+  "caption": "Collete hints at a major mistake during her lead run. Stay tuned.",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0,
+  "hook": {
+   "start": 918.36,
+   "end": 923.8,
+   "text": "WHAT HAPPENED HERE?",
+   "why": "lokale redactie"
+  },
+  "check": true,
+  "check_reason": "gerucht: check jij eerst"
+ },
+ {
+  "start": 971.52,
+  "end": 988.62,
+  "kind": "moment",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "POST-CRASH FEELINGS",
+  "quote": "Car will be fine, I'm fine. it's just really disappointing because I I feel even with the crash like I feel so good here like yeah fix that. We'll come back stronger for Vegas I mean I'm",
+  "why": "Emotional reaction",
+  "caption": "Despite the crash, Collete feels good about her performance. Stay tuned.",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0,
+  "hook": {
+   "start": 973.58,
+   "end": 979.18,
+   "text": "FEELING DISAPPOINTED?",
+   "why": "lokale redactie"
+  }
+ },
+ {
+  "start": 1080.56,
+  "end": 1111.38,
+  "kind": "quote",
+  "people": [],
+  "guest": "Collete Davis",
+  "topic": "DISAPPOINTING WEEKEND",
+  "quote": "All right, screw it, I'm going in. Oh, it's really cold. That's the... FD&D was absolutely insane. You know, our weekend ended way earlier than any of us wanted it to. It was really disappointing, especially after coming back from the accident, getting the car together. You know, it's not 100%. We're definitely going to have some work to do before going into the next round in Vegas.",
+  "why": "Strong emotional statement",
+  "caption": "Collete shares her disappointment after an accident.",
+  "credit": "@colletedavis",
+  "status": "new",
+  "by": "local",
+  "score_hint": 0,
+  "hook": {
+   "start": 1100.9,
+   "end": 1104.52,
+   "text": "WAS IT ALL WORTH IT?",
+   "why": "lokale redactie"
+  }
+ }
+]
