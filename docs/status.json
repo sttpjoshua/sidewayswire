@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:01:48.998854+00:00",
+ "updated": "2026-12-03T14:17:18.635320+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 6,
   "music": 2
  },
- "collected": "2026-12-03T14:01:41.933834+00:00",
+ "collected": "2026-12-03T14:16:55.181716+00:00",
  "instagram": true,
  "sources": [
   {
@@ -22,7 +22,7 @@
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "how": "feed"
   },
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -113,7 +113,7 @@
    "source": "Nürburgring Drift Cup",
    "url": "https://nuerburgring.de/news",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "how": "page"
   },
   {
@@ -133,28 +133,29 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "how": "feed"
   },
   {
@@ -167,8 +168,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -179,14 +181,15 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -200,14 +203,14 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -928,6 +931,23 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2FPdmJ5QXF0aXFmekNNT2VDRE5ER0pNWm5sOEpsbGxHeDN1Q0ZaV3hNNWFGTG1HU2ptaGw1VlhfeXNlY0hBY2ZuYTFsUW42Qk1pbjVhbTlscXRWLW5oWjlsMzgzQk82ZFhEbmlJQXkxdGlQSnJkMHVFbWw0QUlQLW82ajE2bHNfSFdF?oc=5",
      "kind": "article",
      "published": "2026-11-16T08:00:00+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Off-road to drifting, Gittin Jr.’s fun formula is a winner",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-03T13:19:00+00:00",
+   "items": [
+    {
+     "source": "RACER",
+     "title": "Off-road to drifting, Gittin Jr.’s fun formula is a winner",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2FvNi02OXIxNjRCQnBtYVduUm5iSFFpY2l5bGZwVUl4UkxoMDlGR3IyMWhfOVE4ZzlCMUhDc3dFSUdjMUc1ZGdMT2N5WHhEdHZfdUVVeE5qWl9laDVLdXJnSkdPX2diaURLR2FSaG85TTJ4WTZnY0UxdjBPMnE0VDZISTZPYldtQWE0cXNB?oc=5",
+     "kind": "article",
+     "published": "2026-12-03T13:19:00+00:00",
      "media_url": null,
      "media_type": null
     }
@@ -1778,23 +1798,6 @@
      "url": "https://www.instagram.com/reel/DgYhncmCnP4/",
      "kind": "instagram",
      "published": "2026-11-30T23:30:01+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "That win felt SOOOOO GOOD!!!!",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-30T22:56:34+00:00",
-   "items": [
-    {
-     "source": "@hateleydrift",
-     "title": "That win felt SOOOOO GOOD!!!!",
-     "url": "https://www.instagram.com/reel/DgYhm-HSU6x/",
-     "kind": "instagram",
-     "published": "2026-11-30T22:56:34+00:00",
      "media_url": null,
      "media_type": "VIDEO"
     }
