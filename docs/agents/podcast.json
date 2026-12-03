@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: James Deane · Street Drifting the RTR Mustang in Cork City!",
- "updated": "2026-12-03T02:07:09.766946+00:00",
+ "doing": "leest: James Deane · Making History With The Boys | FD Long Beach",
+ "updated": "2026-12-03T02:08:01.944109+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-03T02:08:01.216108+00:00",
+   "text": "5 momenten uit Street Drifting the RTR Mustang in Cork City!",
+   "ref": "ytgu7z7vmc9w"
+  },
   {
    "at": "2026-12-03T01:46:59.955430+00:00",
    "text": "8 momenten uit ENGINE IS READY TO GO IN MY R34 GTR! ",
@@ -126,19 +131,16 @@
    "at": "2026-12-02T23:44:10.310216+00:00",
    "text": "8 momenten uit I Raced Cleetus McFarland’s LeMullets… Our Car Got DESTROYED!",
    "ref": "ytsp8iwpkm8wi"
-  },
-  {
-   "at": "2026-12-02T23:42:50.559160+00:00",
-   "text": "8 momenten uit Why Japan Is the Best Place to Drift - The Final Day I Will Never Forget",
-   "ref": "yt238gnot2fqo"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 19
+  "made": 20
  },
  "version": "3"
 }
