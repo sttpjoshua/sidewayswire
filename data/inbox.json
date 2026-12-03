@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:31:32.603068+00:00",
+ "updated": "2026-12-03T03:46:18.683253+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -56,7 +56,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "2 bronnen"
     ],
@@ -463,10 +463,19 @@
    "id": "fe07e3f167da68a1",
    "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
    "series": "FD",
-   "buzz": 2,
+   "buzz": 3,
    "first_seen": "2026-11-26T20:01:30.120142+00:00",
    "published": "2026-11-24T17:52:45+00:00",
    "items": [
+    {
+     "source": "Google News · Yahoo Sports",
+     "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHJBbVJQV2tldHNOUEZQM1FEcDZjYVpLNUNBMkt6OTNFOGhhR0xMdFMtTlAwWUlNQW1CNmRDMG50c0ZSYVpWS3FVNktrQkZYWXBUck5CRWtsRlE4WTRFdEpfWm9vempmVVZPYTR5SmUwd1BGM3l1eDJNbmxieXB3cDJTUU5kTWpieTk1VjVrX2c?oc=5",
+     "kind": "article",
+     "published": "2026-11-24T08:00:00+00:00",
+     "media_url": null,
+     "media_type": null
+    },
     {
      "source": "Google News · NBC Boston",
      "title": "Celtics have bigger issues, but can strengthen grasp on NBA Cup bid in DC",
@@ -487,9 +496,9 @@
     }
    ],
    "scout": {
-    "score": 18,
+    "score": 26,
     "why": [
-     "2 bronnen"
+     "3 bronnen"
     ],
     "skip": true,
     "feature": false
@@ -1040,7 +1049,7 @@
     }
    ],
    "scout": {
-    "score": 28,
+    "score": 27,
     "why": [],
     "skip": false,
     "feature": false
@@ -1065,7 +1074,7 @@
     }
    ],
    "scout": {
-    "score": 26,
+    "score": 25,
     "why": [],
     "skip": false,
     "feature": false
@@ -1090,7 +1099,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "bekende rijder"
     ],
@@ -1575,7 +1584,7 @@
     }
    ],
    "scout": {
-    "score": 50,
+    "score": 49,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1603,7 +1612,7 @@
     }
    ],
    "scout": {
-    "score": 32,
+    "score": 31,
     "why": [
      "bekende rijder"
     ],
@@ -1657,7 +1666,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "bekende rijder"
     ],
@@ -1684,7 +1693,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "bekende rijder"
     ],
@@ -2488,21 +2497,21 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -2599,7 +2608,7 @@
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2612,8 +2621,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2632,14 +2642,15 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 7,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2660,7 +2671,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
