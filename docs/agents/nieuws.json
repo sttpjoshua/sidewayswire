@@ -4,9 +4,24 @@
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-03T17:39:12.995713+00:00",
+ "updated": "2026-12-03T20:21:25.963508+00:00",
  "note": "Make at least 4 hook or news cards tonight: Facebook 08:30 and 20:30 are empty on 6 to 9 December and Instagram 08:30 on 7 and 9 December. First: the Drift Masters 2027 calendar as breaking when it drops, Conor Falvey in Drift Masters 2027, and the FD 2027 calendar with the Las Vegas finale. Stick to what the source says. Ignore Google News about other sports and merch sales.",
  "history": [
+  {
+   "at": "2026-12-03T20:19:18.366054+00:00",
+   "text": "nieuwspost: DM 2027 CALENDAR DROPS",
+   "ref": "2026-12-03-a-brand-new-destination-to-kick-things-off-and-a"
+  },
+  {
+   "at": "2026-12-03T20:19:10.749858+00:00",
+   "text": "nieuwspost: CONOR FALVEY JOINS DM 2027",
+   "ref": "2026-12-03-the-2027-drift-masters-season-will-take-conor-fa"
+  },
+  {
+   "at": "2026-12-03T20:19:02.822653+00:00",
+   "text": "overgeslagen: Top 32 at Indy. Leading the second run vs Adam Heishman. wall_hugs How",
+   "ref": null
+  },
   {
    "at": "2026-12-03T17:16:44.399163+00:00",
    "text": "nieuwspost: BEN HOBSON JOINS E-TOWN",
@@ -54,11 +69,13 @@
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "geen nieuws volgens model": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 7
+  "made": 10
  },
  "version": "3"
 }
