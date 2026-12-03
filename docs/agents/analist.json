@@ -4,9 +4,13 @@
  "where": "GitHub, elke dag",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-03T02:01:55.707391+00:00",
+ "updated": "2026-12-03T02:16:30.028585+00:00",
  "note": "",
  "history": [
+  {
+   "at": "2026-12-03T02:16:29.999720+00:00",
+   "text": "Nog te weinig gemeten posts (2). Conclusies pas vanaf 5 posts per groep; posten start 1 december."
+  },
   {
    "at": "2026-12-02T20:03:12.962605+00:00",
    "text": "Nog te weinig gemeten posts (1). Conclusies pas vanaf 5 posts per groep; posten start 1 december."
@@ -17,17 +21,23 @@
   }
  ],
  "summary": [
-  "Nog te weinig gemeten posts (1). Conclusies pas vanaf 5 posts per groep; posten start 1 december.",
+  "Nog te weinig gemeten posts (2). Conclusies pas vanaf 5 posts per groep; posten start 1 december.",
   "Instagram: 2 volgers, +0 in 7 dagen."
  ],
  "report": {
-  "gemeten_posts": 1,
+  "gemeten_posts": 2,
   "volgers_instagram": 2,
   "groei_7_dagen": 0,
   "per": {
    "format": [
     {
      "key": "breaking",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
+    },
+    {
+     "key": "reel",
      "posts": 1,
      "gem": 1.0,
      "genoeg": false
@@ -39,11 +49,23 @@
      "posts": 1,
      "gem": 1.0,
      "genoeg": false
+    },
+    {
+     "key": "moment",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
     }
    ],
    "serie": [
     {
      "key": "?",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
+    },
+    {
+     "key": "formulad",
      "posts": 1,
      "gem": 1.0,
      "genoeg": false
@@ -55,12 +77,18 @@
      "posts": 1,
      "gem": 1.0,
      "genoeg": false
+    },
+    {
+     "key": "21:00",
+     "posts": 1,
+     "gem": 1.0,
+     "genoeg": false
     }
    ],
    "dag": [
     {
      "key": "wo",
-     "posts": 1,
+     "posts": 2,
      "gem": 1.0,
      "genoeg": false
     }
@@ -80,12 +108,26 @@
     "serie": "?",
     "uur": "16:00",
     "dag": "wo"
+   },
+   {
+    "id": "pod-5687ca1c5a65-0",
+    "title": "ADAM LZ GOES FULL IRISH",
+    "score": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "reach": 117,
+    "format": "reel",
+    "soort": "moment",
+    "serie": "formulad",
+    "uur": "21:00",
+    "dag": "wo"
    }
   ],
   "zwakste": []
  },
  "counts": {
-  "gemeten posts": 1,
+  "gemeten posts": 2,
   "volgers": 2
  }
 }

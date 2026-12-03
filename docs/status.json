@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:01:55.889022+00:00",
+ "updated": "2026-12-03T02:16:30.206086+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T02:01:50.012199+00:00",
+ "collected": "2026-12-03T02:16:14.285467+00:00",
  "instagram": true,
  "sources": [
   {
@@ -29,21 +29,22 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -160,8 +161,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -174,7 +176,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 6,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -201,14 +203,16 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -220,9 +224,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
@@ -4278,7 +4281,78 @@
     "credit": "@jamesdeane130",
     "event": "STREET DRIFTING THE RTR MUSTANG IN CORK ",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 33.2,
+      "end": 54.44,
+      "kind": "quote",
+      "guest": "James Deane",
+      "topic": "UNBELIEVABLE DREAM COME TRUE",
+      "quote": "Never in my wildest dreams did I ever think that we would be drifting on the streets of Cork City. It's not just a random side street, it's literally soap mall. Which is one of the busiest streets in the city. Some parts extremely tight. We have like a right hander going onto a bridge and I think the Mustang will be rubbing the curb on the inside with the front bumper and the back will be over the curb on the outside.",
+      "why": "Strong opinion, emotional reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 105.9,
+      "end": 149.62,
+      "kind": "moment",
+      "guest": "James Deane",
+      "topic": "STREETS SHUT DOWN",
+      "quote": "closed down city streets it's gonna be fun quick little media chat here Alright, so we're doing the city street walk, making our plan of what we're going to do. Streets are now shut down, they're putting all the barriers in place for the final time. So I'm going to drive a Connor Falby first in the first run, then Connor Shannon in the second run and then I think we're all doing something at the end to close it up.",
+      "why": "Action and anticipation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 471.66,
+      "end": 494.9,
+      "kind": "moment",
+      "guest": "James Deane",
+      "topic": "PERFECT HANDBRAKE",
+      "quote": "My staff and Connor drove together in the last run and it was just class. Everything worked out well. Both pushing hard and our timing with everything matching up, meeting in the middle, overtake and finish. At the end we both handbraked in right in front of the Imperial Hotel. Just bumper to bumper. It was perfect. So one more show left. Good times.",
+      "why": "Precision and excitement",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 605.32,
+      "end": 625.9,
+      "kind": "moment",
+      "guest": "James Deane",
+      "topic": "PERFECT EVENT IN CORK",
+      "quote": "the event ran perfectly, no one made any mistakes, no one crashed. It's where we were good at doing this or something. But it was amazing to be doing this in Ireland at home in Cork with three, four Cork lads. The atmosphere was insane and unreal experience. I know we're just loads it out with all the cars at the same time and wrap up absolutely incredible life.",
+      "why": "Surprising statement about a crash-free event",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 630.64,
+      "end": 656.6,
+      "kind": "quote",
+      "guest": "James Deane",
+      "topic": "UNBELIEVABLE EXPERIENCE",
+      "quote": "Absolutely incredible, so loud, the noise, the lights, the atmosphere, so incredible, so electric. Alright, so we're wrapping up the home run. Unbelievable experience. Packed house, great atmosphere, great friends.",
+      "why": "Powerful description of the event's atmosphere",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytzroe49xb87c",
@@ -6850,7 +6924,120 @@
     "credit": "@jamesdeane130",
     "event": "MAKING HISTORY WITH THE BOYS | FD LONG B",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 0.0,
+      "end": 15.12,
+      "kind": "quote",
+      "guest": "James Deane",
+      "topic": "IMANO'S DRIVING INTENSITY",
+      "quote": "It is an absolute brawl right now, Mano Imano, yes sir, right in the door, look at Jack, he was banging the door, he says come on, Jack's hand was out the door 5 time Formula DRIFT champion, James the Machine D!",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 224.58,
+      "end": 245.46,
+      "kind": "quote",
+      "guest": "James Deane",
+      "topic": "WALLY'S FEEDBACK",
+      "quote": "Then I did another lead which was very good. Still tiny things according to Wally but it's very hard to drive this track to what Wally once because you have to pull out of zones and places that you can't naturally do. So you're actually, if you go drive to Wale you're messing up the chase driver so I don't really want to do that. Yeah, I had a chase excitement also there at the end and it was solid. Very good first practice,",
+      "why": "Surprising opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 308.0,
+      "end": 340.14,
+      "kind": "fact",
+      "guest": "James Deane",
+      "topic": "SMOKE IN THE CAR",
+      "quote": "Alright, so we just finished our second practice. more of the same feeling pretty comfortable in the lead. The biggest thing we're kind of struggling with is some reason the last couple of rounds there's a lot of smoke coming into the car so by the last corner in the lead position I'm fully blind which isn't fully blind but like just way too much smoke so we're trying to find where it's coming in. We tried taking one window out and it's not really having an effect so that's the biggest struggle I have.",
+      "why": "Reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 356.08,
+      "end": 369.78,
+      "kind": "crash",
+      "guest": "James Deane",
+      "topic": "BEN'S CRASH",
+      "quote": "But Ben also had a big crash. Rudy made contact with Ben. Ben went into the wall, did a lot of damage. We had the car fixed off and he got back out there and is just out there now and it looks",
+      "why": "Crash",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 448.24,
+      "end": 460.98,
+      "kind": "moment",
+      "guest": "James Deane",
+      "topic": "FIRST 90+",
+      "quote": "More in my corner. But yeah. We're currently number one. Connor is just about to go now. We got a 90. So I think my first 90 plus run of the season. And I'm feeling great to have just done that.",
+      "why": "Big result",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 476.2,
+      "end": 489.34,
+      "kind": "rumor",
+      "guest": "James Deane",
+      "topic": "2026 PLANS",
+      "quote": "We're going to ask for a round of 2026. It's still setting P1. I know the Shadowlands want to.",
+      "why": "Future hint",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 530.3,
+      "end": 550.08,
+      "kind": "moment",
+      "guest": "James Deane",
+      "topic": "90.4 RUN",
+      "quote": "I mean look at this. I mean, I put a 4-tat with a break, so really kind of run the break right. But you can see just consistent all the way through. You kind of get fazed by the exhaust note, but again, 90.4 and potentially unofficially. 88.66 for James, so.",
+      "why": "Strong result",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 612.96,
+      "end": 627.92,
+      "kind": "crash",
+      "guest": "James Deane",
+      "topic": "VALVE STRINGS",
+      "quote": "Yeah yeah. We had to break the lift road. I wasn't thinking. All my valve strings and that really hurt. All right so this is it. The final Formula Giraffe day of 2026 and it's been an enjoyable year.",
+      "why": "Funny reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytoda02guviiu",

@@ -167,6 +167,20 @@
    "facebook": {
     "followers": 0
    }
+  },
+  "2026-12-03": {
+   "instagram": {
+    "followers": 2,
+    "media": 2,
+    "reach": 118,
+    "views": 150,
+    "profile_views": 2,
+    "accounts_engaged": 2,
+    "total_interactions": 2
+   },
+   "facebook": {
+    "followers": 0
+   }
   }
  },
  "posts": {
@@ -266,6 +280,28 @@
     "Christian Cotrone",
     "Matt Field"
    ]
+  },
+  "pod-5687ca1c5a65-0": {
+   "title": "ADAM LZ GOES FULL IRISH",
+   "kind": "podcast_clip",
+   "format": "reel",
+   "posted_at": "2026-12-02T20:31:59.132307+00:00",
+   "score": 59,
+   "people": [
+    "James Deane",
+    "Jack Shanahan",
+    "Adam LZ"
+   ],
+   "instagram": {
+    "reach": 117,
+    "views": 148,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   },
+   "facebook": {}
   }
  },
  "by_format": {
@@ -276,7 +312,15 @@
    "shares": 0.0,
    "engagement": 1.0,
    "enough": false
+  },
+  "reel": {
+   "posts": 1,
+   "likes": 1.0,
+   "comments": 0.0,
+   "shares": 0.0,
+   "engagement": 1.0,
+   "enough": false
   }
  },
- "updated": "2026-12-02T20:03:03.320732+00:00"
+ "updated": "2026-12-03T02:16:19.997542+00:00"
 }
