@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:31:43.152841+00:00",
+ "updated": "2026-12-03T06:47:10.591346+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T06:31:35.498676+00:00",
+ "collected": "2026-12-03T06:47:03.627378+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -176,7 +176,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 9,
    "how": "feed"
   },
   {
@@ -204,7 +204,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
@@ -2745,7 +2745,120 @@
     "credit": "@colletedavis",
     "event": "I FLEW AN AEROBATIC PLANE (IT WAS INSANE",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 9.3,
+      "end": 43.08,
+      "kind": "quote",
+      "guest": "Collete Davis",
+      "topic": "G-WAGEN OBSESSION",
+      "quote": "They shouldn't let people do that. We're going to an anniversary vlog! And we're going to try and do as many crazy and fun and wild things as we can in 24 hours. I've always wanted to drive a G-Wagen baby so that's what we rented on Toro. They even came to our hotel and dropped it off which was awesome and I'm already calling it now. I'm gonna need one of these so I'm gonna figure out what one of my cars I need to sell to get this. I am in love.",
+      "why": "Strong opinion about a car",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 94.24,
+      "end": 114.34,
+      "kind": "moment",
+      "guest": "Collete Davis",
+      "topic": "CRAWFISH TIME",
+      "quote": "Oh, wow. All right, well you finally got your crabs. Finally got one. What have we got? This is crawfish. Hot crawfish. Now, the last time we had crawfish, I told you that it was not seasoned at all.",
+      "why": "Funny story about food",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 212.34,
+      "end": 238.98,
+      "kind": "moment",
+      "guest": "Collete Davis",
+      "topic": "AEROBATIC ACTION",
+      "quote": "So the first maneuver you're going to do today is an aileron roll. It's pretty simple. All you have to do is pull back on the stick, get the nose slightly above the horizon, and then you push the stick either right or left. And it's going to roll just like so. If you do full deflection, it's going to roll at a corner of 20 degrees per second. So pull eye watering. I'm going to get the way up, and then I'll do a 9-bit spin up. As we peek out at the top, I'll flip it upside down with the opposite rudder in, and we'll start spinning and falling at about 3,000 feet per minute going opposite direction.",
+      "why": "Big action on track",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 238.98,
+      "end": 270.42,
+      "kind": "quote",
+      "guest": "Collete Davis",
+      "topic": "COLLETE'S ATTITUDE",
+      "quote": "So this will definitely wake you up. No! It's competitive. No! Basically, I don't care about it. I don't care about it. I don't care about it. It's like, it's techniques to get... You get to pick my name for today?",
+      "why": "Surprising opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 495.68,
+      "end": 514.9,
+      "kind": "crash",
+      "guest": "Collete Davis",
+      "topic": "SUNGLASSES DROP",
+      "quote": "Wait, where? Uh, it's over there. Oh, shit! Oh, man, I dropped my sunglasses. What? All right, how'd you like Red Rock? That was so awesome. They're so pretty. Hey? He'd never think Vegas would have something like that off.",
+      "why": "Funny moment",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 596.04,
+      "end": 615.32,
+      "kind": "quote",
+      "guest": "Collete Davis",
+      "topic": "COST VS FUN",
+      "quote": "Remember, it's cheaper than couples therapy, so let's lock and load. Ace five degree, code one ready right. Ace five, number three, ready left. Checkaway, round one. Diesel versus Pixi, let's see who's got what it takes. And remember, three, two, one, you got the controls. Woo hoo!",
+      "why": "Surprising and humorous comparison",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 624.56,
+      "end": 657.26,
+      "kind": "moment",
+      "guest": "Collete Davis",
+      "topic": "INTENSE FLYING",
+      "quote": "Alright, I'll give you a countdown here. Get ready. 3, 2 and 1. Go Cash! Good. Yep. Keep on pulling. Keep on pulling. Wait, pull! Yep. Pull to the right. There you go. Right there. Pull through. So now we're going to the left. I'm shooting! That's it! Stop trying. To the right. Good. Yes! ! Purple serve, keep going! And a screen! Oh, shoot! Almost! And a screen's turn!",
+      "why": "High-stakes and engaging",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 659.66,
+      "end": 679.08,
+      "kind": "crash",
+      "guest": "Collete Davis",
+      "topic": "PLANE CRASH",
+      "quote": "Nice! I got the controls! Good job! Oh, I died! Whoo! Revenge is a dis, best serve called. Keeping the speed, what's the strategy? That's the key, yeah. It's like a go-kart, you know, when you're skidding, you're losing the momentum. There you go, you know being fire pilots and all. Hell yeah man, but tell you what though,",
+      "why": "Exciting and unexpected",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytsp8iwpkm8wi",
