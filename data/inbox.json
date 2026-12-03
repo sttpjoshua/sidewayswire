@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:31:56.798300+00:00",
+ "updated": "2026-12-03T08:46:43.012924+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -1022,7 +1022,7 @@
     }
    ],
    "scout": {
-    "score": 41,
+    "score": 40,
     "why": [
      "bekende rijder"
     ],
@@ -1314,7 +1314,7 @@
     }
    ],
    "scout": {
-    "score": 69,
+    "score": 68,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1638,7 +1638,7 @@
     }
    ],
    "scout": {
-    "score": -6,
+    "score": -7,
     "why": [
      "Japans"
     ],
@@ -2503,8 +2503,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2600,8 +2601,9 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2620,8 +2622,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2648,7 +2651,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2669,7 +2672,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
