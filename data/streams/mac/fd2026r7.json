@@ -1,16 +1,9 @@
 {
  "status": "error",
  "error": "geen replay gevonden die bij het evenement past",
- "at": 1796288905.691516,
+ "at": 1796310734.237299,
  "version": "22",
  "candidates": [
-  {
-   "id": "9LxRDzGCtgM",
-   "seconds": 12535.0,
-   "title": "Formula DRIFT Shoreline Showdown 2026 - PRO, 'Long Beach 2' - Top 16 Finale On-Demand",
-   "score": 3,
-   "event": false
-  },
   {
    "id": "VN4E1bjrx4o",
    "seconds": 11930.0,
@@ -54,9 +47,16 @@
    "event": false
   },
   {
-   "id": "QjRBa0BmVmE",
-   "seconds": 9591.0,
-   "title": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 32",
+   "id": "xjapUwaFTy8",
+   "seconds": 9551.0,
+   "title": "FDJ - Round 5: Gransnow Okuibuki, Shiga - Top 32",
+   "score": 3,
+   "event": false
+  },
+  {
+   "id": "Vv35oRe3RII",
+   "seconds": 9011.0,
+   "title": "FDJ2 - Round 5: Okuibuki Motorpark, Shiga - Top 32",
    "score": 3,
    "event": false
   }
