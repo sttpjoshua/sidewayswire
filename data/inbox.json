@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:31:24.918238+00:00",
+ "updated": "2026-12-03T02:46:37.824242+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -932,7 +932,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "bekende rijder"
     ],
@@ -1224,7 +1224,7 @@
     }
    ],
    "scout": {
-    "score": 72,
+    "score": 71,
     "why": [
      "uitslag",
      "bekende rijder"
@@ -1548,7 +1548,7 @@
     }
    ],
    "scout": {
-    "score": -3,
+    "score": -4,
     "why": [
      "Japans"
     ],
@@ -2482,8 +2482,9 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
@@ -2496,14 +2497,15 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -2642,7 +2644,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "how": "feed"
   },
   {
@@ -2663,7 +2665,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
