@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:01:53.685695+00:00",
+ "updated": "2026-12-03T11:16:27.870636+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 6,
   "music": 2
  },
- "collected": "2026-12-03T11:01:45.015035+00:00",
+ "collected": "2026-12-03T11:16:19.775944+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,8 +28,9 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -132,9 +133,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -153,14 +153,16 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -193,8 +195,9 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Red Bull",
@@ -206,8 +209,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -894,6 +898,23 @@
      "published": "2026-11-16T08:00:00+00:00",
      "media_url": null,
      "media_type": null
+    }
+   ]
+  },
+  {
+   "title": "Red Bull Drift Masters Grand Finale 2027 – tickets on sale now!",
+   "series": "DM",
+   "buzz": 1,
+   "published": "2026-12-03T11:05:35+00:00",
+   "items": [
+    {
+     "source": "Drift Masters",
+     "title": "Red Bull Drift Masters Grand Finale 2027 – tickets on sale now!",
+     "url": "https://www.youtube.com/shorts/njOe_p0-gVM",
+     "kind": "video",
+     "published": "2026-12-03T11:05:35+00:00",
+     "media_url": "https://i3.ytimg.com/vi/njOe_p0-gVM/hqdefault.jpg",
+     "media_type": "VIDEO"
     }
    ]
   },
@@ -1693,23 +1714,6 @@
      "published": "2026-12-01T01:02:40+00:00",
      "media_url": "https://i2.ytimg.com/vi/mFtn6FDgp1U/hqdefault.jpg",
      "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "D1 Next Fuji Series Rd2 結果",
-   "series": "D1GP",
-   "buzz": 1,
-   "published": "2026-12-01T00:29:50+00:00",
-   "items": [
-    {
-     "source": "D1 Grand Prix (D1GP)",
-     "title": "D1 Next Fuji Series Rd2 結果",
-     "url": "https://d1gp.co.jp/27555/",
-     "kind": "article",
-     "published": "2026-12-01T00:29:50+00:00",
-     "media_url": null,
-     "media_type": null
     }
    ]
   },
