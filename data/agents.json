@@ -2,21 +2,22 @@
  "agents": {
   "battle": {
    "on": true,
-   "note": "Only action on track: a qualifying run up to its score, a full battle, a crash, an OMT or the final. Skip intros, interviews and judging explanations. People: BOTH drivers of every battle, full names as in the driver list (James Deane not James Dean, Aurimas Bakchis for Odi, Fredric Aasbo, Vaughn Gittin Jr.); never use 'Formula DRIFT' as guest and never leave people empty. Hard limit 75 s. For every battle with two complete runs make a split moment first, plus a normal 'battle' moment for the best ones (we test both). Use 'call' only for the judges' decision, at most 3 per stream. 15 strong moments beat 30 weak ones.",
+   "note": "Only full race streams (Top 32, Top 16, finals) give splits: skip highlight compilations like 'Wildest Runs' or 'Season Highlights'. For every battle with two complete runs make a split moment first, plus a normal 'battle' moment for the best ones. People: BOTH drivers, full names as in the driver list (James Deane, Daniel Stuke, Aurimas Bakchis, Fredric Aasbo, Vaughn Gittin Jr.); never leave people empty, skip the moment if you cannot name both. Hard limit 75 s. At most 3 'call' moments per stream. 15 strong moments beat 30 weak ones.",
    "by": "hoofdredacteur",
-   "by_at": "2026-12-02T07:44:49.043860+00:00"
+   "by_at": "2026-12-03T07:46:19.697050+00:00"
   },
   "podcast": {
-   "on": true,
+   "on": false,
    "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
    "by": "hoofdredacteur",
-   "by_at": "2026-11-29T07:45:57.371041+00:00"
+   "by_at": "2026-12-03T07:46:19.697050+00:00",
+   "off_why": "hoofdredacteur 3 dec: 849 zwakke momenten in een nacht (lege people, 'Stay tuned'-captions), opslag video-sources is vol"
   },
   "nieuws": {
    "on": true,
-   "note": "We have no image post for Facebook 08:30 and 20:30 on 4, 6 and 7 December and Instagram 08:30 on 5 and 7 December: make at least 4 hook or news cards tonight. First: Drift Masters says 2027 takes Conor Falvey 'into a whole new world of drifting' (DM, 29 Nov), the FD 2027 calendar with the Las Vegas finale, and the Drift Masters 2027 calendar as breaking when it drops. Stick to what the source says. Ignore Google News about other sports and merch sales.",
+   "note": "Make at least 4 hook or news cards tonight: Facebook 08:30 and 20:30 are empty on 6 to 9 December and Instagram 08:30 on 7 and 9 December. First: the Drift Masters 2027 calendar as breaking when it drops, Conor Falvey in Drift Masters 2027, and the FD 2027 calendar with the Las Vegas finale. Stick to what the source says. Ignore Google News about other sports and merch sales.",
    "by": "hoofdredacteur",
-   "by_at": "2026-12-02T07:44:49.043860+00:00"
+   "by_at": "2026-12-03T07:46:19.697050+00:00"
   },
   "community": {
    "on": true,

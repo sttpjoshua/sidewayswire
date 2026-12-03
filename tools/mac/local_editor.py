@@ -55,6 +55,7 @@ HOOK_LABELS = {"breaking": "BREAKING", "winner": "WINNER", "look": "NEW LOOK", "
 SERIES_LABEL = {"Formula DRIFT": "FORMULA DRIFT", "FD": "FORMULA DRIFT", "Drift Masters": "DRIFT MASTERS",
                 "DM": "DRIFT MASTERS", "D1GP": "D1 GRAND PRIX"}
 NEWS_PER_ROUND = 2
+NEWS_READ_MAX = 8                 # stories read per round (tips not counted), so news never eats the whole budget
 
 _model = None
 
@@ -355,14 +356,15 @@ def news(gh, put, json_or, log, beat, known: dict, agent=None, note: str = "") -
     done = {h if isinstance(h, str) else h.get("id") for h in handled.get("handled", [])}
     tips = _tips_as_stories(json_or)
     tipfile = json_or("data/tips.json", {"tips": []})
-    made, tips_changed = 0, False
+    made, tips_changed, read = 0, False, 0
     order = tips + sorted(inbox, key=lambda s: (-(s.get("scout") or {}).get("score", 0), -(s.get("buzz") or 0)))
     for s in order:
         is_tip = "tip" in s
-        if s["id"] in done or (not is_tip and made >= NEWS_PER_ROUND):
+        if s["id"] in done or (not is_tip and (made >= NEWS_PER_ROUND or read >= NEWS_READ_MAX)):
             continue
         if not is_tip and (s.get("scout") or {}).get("skip"):
             continue
+        read += 0 if is_tip else 1
         beat(f"nieuwsredacteur: {s['title'][:60]}")
         if agent:
             agent.doing = f"leest: {s['title'][:80]}"
@@ -589,8 +591,11 @@ def run(gh, put, json_or, log, beat, state: dict, budget_s: int = 600) -> dict:
         ag["community"].doing = None
     ag["community"].flush("wacht" if on["community"] else "uit", note["community"])
     # Joshua's tips first: they are what he wants now
-    if on["nieuws"] and _tips_as_stories(json_or):
+    # Hoofdredacteur 3 dec: news runs BEFORE the moments. After them the 10-minute budget was always used up
+    # by the video backlog, so the news editor never ran (nothing made since 26 nov).
+    if on["nieuws"] and (_tips_as_stories(json_or) or time.time() - state.get("local_news", 0) > NEWS_EVERY_H * 3600):
         rep["news"] += news(gh, put, json_or, log, beat, known, ag["nieuws"], note["nieuws"])
+        state["local_news"] = time.time()
     eps = []
     reg = json_or("data/streams/streams.json", {"streams": [], "channels": []})
     for st in reg.get("streams", []) + json_or("data/streams/mac/_found.json", {"streams": []}).get("streams", []):
@@ -648,9 +653,6 @@ def run(gh, put, json_or, log, beat, state: dict, budget_s: int = 600) -> dict:
     for aid in ("battle", "podcast"):
         ag[aid].doing = f"nog {todo[aid]} video's te lezen" if todo[aid] and on[aid] else None
         ag[aid].flush(("bezig" if todo[aid] else "wacht") if on[aid] else "uit", note[aid])
-    if on["nieuws"] and time.time() - state.get("local_news", 0) > NEWS_EVERY_H * 3600 and time.time() - t0 < budget_s:
-        rep["news"] += news(gh, put, json_or, log, beat, known, ag["nieuws"], note["nieuws"])
-        state["local_news"] = time.time()
     ag["nieuws"].doing = None
     ag["nieuws"].flush("wacht" if on["nieuws"] else "uit", note["nieuws"])
     status = {"state": "local", "version": VERSION, "last_run": datetime.now(timezone.utc).isoformat(),
