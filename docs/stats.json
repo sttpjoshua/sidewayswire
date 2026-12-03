@@ -171,12 +171,12 @@
   "2026-12-03": {
    "instagram": {
     "followers": 2,
-    "media": 3,
-    "reach": 120,
-    "views": 153,
-    "profile_views": 2,
-    "accounts_engaged": 2,
-    "total_interactions": 4
+    "media": 6,
+    "reach": 363,
+    "views": 447,
+    "profile_views": 4,
+    "accounts_engaged": 5,
+    "total_interactions": 7
    },
    "facebook": {
     "followers": 0
@@ -293,8 +293,8 @@
     "Adam LZ"
    ],
    "instagram": {
-    "reach": 119,
-    "views": 149,
+    "reach": 122,
+    "views": 151,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -338,23 +338,96 @@
     "total_interactions": 2
    },
    "facebook": {}
+  },
+  "2026-12-03-head-to-head": {
+   "title": "HEAD TO HEAD · CONOR SHANAHAN VS JACK SHANAHAN",
+   "kind": "h2h",
+   "format": "h2h",
+   "posted_at": "2026-12-03T18:32:13.194839+00:00",
+   "score": null,
+   "people": [
+    "Conor Shanahan",
+    "Jack Shanahan"
+   ],
+   "instagram": {
+    "reach": 1,
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   },
+   "facebook": {}
+  },
+  "2026-12-03-red-bull-drift-masters-confirms-return-to-mondel": {
+   "title": "RED BULL DRIFT MASTERS",
+   "kind": "breaking",
+   "format": "breaking",
+   "posted_at": "2026-12-03T17:47:17.595580+00:00",
+   "score": null,
+   "people": [],
+   "instagram": {},
+   "facebook": {}
+  },
+  "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p": {
+   "title": "BEN HOBSON JOINS E-TOWN",
+   "kind": "breaking",
+   "format": "breaking",
+   "posted_at": "2026-12-03T20:16:31.791226+00:00",
+   "score": null,
+   "people": [
+    "Ben Hobson"
+   ],
+   "instagram": {
+    "reach": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   },
+   "facebook": {}
+  },
+  "pod-5687ca1c5a65-2": {
+   "title": "NO SMOKING AT A DRIFT EVENT",
+   "kind": "podcast_clip",
+   "format": "reel",
+   "posted_at": "2026-12-03T20:31:35.105655+00:00",
+   "score": 59,
+   "people": [
+    "James Deane",
+    "Jack Shanahan",
+    "Adam LZ"
+   ],
+   "instagram": {
+    "reach": 252,
+    "views": 293,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3
+   },
+   "facebook": {}
   }
  },
  "by_format": {
   "breaking": {
-   "posts": 1,
-   "likes": 1.0,
+   "posts": 2,
+   "likes": 0.5,
    "comments": 0.0,
    "shares": 0.0,
-   "engagement": 1.0,
+   "engagement": 0.5,
    "enough": false
   },
   "reel": {
-   "posts": 1,
-   "likes": 1.0,
+   "posts": 2,
+   "likes": 2.0,
    "comments": 0.0,
    "shares": 0.0,
-   "engagement": 1.0,
+   "engagement": 2.0,
    "enough": false
   },
   "debate": {
@@ -364,7 +437,15 @@
    "shares": 0.0,
    "engagement": 2.0,
    "enough": false
+  },
+  "h2h": {
+   "posts": 1,
+   "likes": 0.0,
+   "comments": 0.0,
+   "shares": 0.0,
+   "engagement": 0.0,
+   "enough": false
   }
  },
- "updated": "2026-12-03T14:17:05.018348+00:00"
+ "updated": "2026-12-03T20:32:02.125300+00:00"
 }

@@ -10,7 +10,7 @@
  ],
  "check": false,
  "check_reason": "",
- "status": "draft",
+ "status": "ready",
  "by": "local",
  "created": "2026-12-03T20:19:16.519627+00:00",
  "scout_score": 49,
@@ -30,8 +30,34 @@
      "DROPS"
     ],
     "label": "BREAKING",
-    "series": "DRIFT MASTERS"
+    "series": "DRIFT MASTERS",
+    "band": "#FF2E88",
+    "backdrop": "DM"
    }
   }
- ]
+ ],
+ "media": [
+  "docs/media/2026-12-03-a-brand-new-destination-to-kick-things-off-and-a/1.png"
+ ],
+ "problems": [],
+ "post_at": "2026-12-03T21:20:00+00:00",
+ "built": "2026-12-03T20:31:30.292090+00:00",
+ "qc": {
+  "hard": [],
+  "soft": [],
+  "at": "2026-12-03T20:31:30.862198+00:00"
+ },
+ "urgency": 84,
+ "plan": {
+  "instagram": "2026-12-03T21:20:00+00:00",
+  "facebook": "2026-12-03T21:20:00+00:00"
+ },
+ "captions": {
+  "instagram": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp\n\n#drift #sidewayswire",
+  "facebook": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp\n\n#drift #sidewayswire",
+  "tiktok": "Exciting new places to drift in 2027. What's your favorite stop?\n#drift #sidewayswire",
+  "youtube_title": "DM 2027 CALENDAR DROPS",
+  "youtube": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #sidewayswire"
+ },
+ "collaborators": []
 }

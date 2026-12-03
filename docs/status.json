@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T20:16:45.271893+00:00",
+ "updated": "2026-12-03T20:32:15.348960+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 855,
+  "ready": 856,
   "skipped": 76,
   "check": 5,
-  "posted": 9,
+  "posted": 10,
   "music": 2
  },
- "collected": "2026-12-03T20:16:27.136189+00:00",
+ "collected": "2026-12-03T20:31:28.455794+00:00",
  "instagram": true,
  "sources": [
   {
@@ -42,9 +42,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -133,9 +132,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -183,21 +181,21 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 8,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",
@@ -16589,6 +16587,234 @@
    }
   },
   {
+   "id": "2026-12-03-a-brand-new-destination-to-kick-things-off-and-a",
+   "kind": "breaking",
+   "status": "ready",
+   "post_at": "2026-12-03T21:20:00+00:00",
+   "posted_at": null,
+   "caption": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/2026-12-03-a-brand-new-destination-to-kick-things-off-and-a__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": false,
+   "check_reason": "",
+   "source": "https://www.instagram.com/reel/DgcZdsyB9CC/",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-12-03T20:19:16.519627+00:00",
+   "built": "2026-12-03T20:31:30.292090+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-03T21:20:00+00:00",
+    "facebook": "2026-12-03T21:20:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp\n\n#drift #sidewayswire",
+    "facebook": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp\n\n#drift #sidewayswire",
+    "tiktok": "Exciting new places to drift in 2027. What's your favorite stop?\n#drift #sidewayswire",
+    "youtube_title": "DM 2027 CALENDAR DROPS",
+    "youtube": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [],
+   "people": [],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "breaking"
+   },
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "DM 2027 CALENDAR DROPS",
+   "photo": {
+    "mode": "optional",
+    "credit": ""
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
+   "id": "2026-12-03-the-2027-drift-masters-season-will-take-conor-fa",
+   "kind": "breaking",
+   "status": "ready",
+   "post_at": "2026-12-03T20:35:00+00:00",
+   "posted_at": null,
+   "caption": "Conor Falvey is heading into a new world with Drift Masters in 2027. What do you think this season holds for him?\n\nSource: Drift Masters",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/2026-12-03-the-2027-drift-masters-season-will-take-conor-fa__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": false,
+   "check_reason": "",
+   "source": "https://www.youtube.com/shorts/jJ1MY9nqQp4",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-12-03T20:19:09.065181+00:00",
+   "built": "2026-12-03T20:31:30.670139+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-03T20:35:00+00:00",
+    "facebook": "2026-12-03T20:35:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "Conor Falvey is heading into a new world with Drift Masters in 2027. What do you think this season holds for him?\n\nSource: Drift Masters\n\n#drift #conorfalvey #sidewayswire",
+    "facebook": "Conor Falvey is heading into a new world with Drift Masters in 2027. What do you think this season holds for him?\n\nSource: Drift Masters\n\n#drift #conorfalvey #sidewayswire",
+    "tiktok": "Conor Falvey is heading into a new world with Drift Masters in 2027. What do you think this season holds for him?\n#drift #conorfalvey #sidewayswire",
+    "youtube_title": "CONOR FALVEY JOINS DM 2027",
+    "youtube": "Conor Falvey is heading into a new world with Drift Masters in 2027. What do you think this season holds for him?\n\nSource: Drift Masters\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #conorfalvey #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "conorfalvey412"
+   ],
+   "people": [
+    "Conor Falvey"
+   ],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "breaking"
+   },
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "CONOR FALVEY JOINS DM 2027",
+   "photo": {
+    "mode": "optional",
+    "credit": ""
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
+   "id": "pod-5687ca1c5a65-2",
+   "kind": "podcast_clip",
+   "status": "posted",
+   "post_at": "2026-12-03T20:30:00+00:00",
+   "posted_at": "2026-12-03T20:31:35.105655+00:00",
+   "caption": "A drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#FormulaDRIFT #LongBeach #TireSmoke #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-5687ca1c5a65-2__clip.mp4"
+   ],
+   "problems": [],
+   "results": {
+    "instagram": "17897620218436427",
+    "facebook": "1506908384987721",
+    "tiktok": "draft:v_inbox_file~v2.7715178079387551746"
+   },
+   "credit": "@formulad",
+   "check": false,
+   "check_reason": "namen nakijken",
+   "source": {
+    "podcast": "The Outerzone",
+    "episode": "LB2 Pro Podium",
+    "start": 246.4
+   },
+   "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "created": "2026-11-17T14:50:22.777911+00:00",
+   "built": "2026-11-17T18:09:52.836458+00:00",
+   "want_at": null,
+   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-5687ca1c5a65-2__clip.mp4",
+   "tags": [
+    "@jamesdeane130",
+    "@jackshanahan59",
+    "@adam_lz",
+    "@formulad",
+    "@jako13"
+   ],
+   "missing_handles": [],
+   "caption_by": null,
+   "format": "single",
+   "plan": {
+    "tiktok": "2026-12-03T20:30:00+00:00",
+    "instagram": "2026-12-05T16:30:00+00:00",
+    "facebook": "2026-12-05T16:30:00+00:00"
+   },
+   "score": 59,
+   "captions": {
+    "instagram": "James Deane | The Outerzone\n\nA drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#drift #jamesdeane #jackshanahan #formuladrift #sidewayswire",
+    "facebook": "James Deane | The Outerzone\n\nA drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#drift #jamesdeane #sidewayswire",
+    "tiktok": "James Deane | The Outerzone: A drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n#drift #jamesdeane #jackshanahan #sidewayswire",
+    "youtube_title": "James Deane | The Outerzone",
+    "youtube": "A drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "jamesdeane130",
+    "jackshanahan59",
+    "adam_lz"
+   ],
+   "people": [
+    "James Deane",
+    "Jack Shanahan",
+    "Adam LZ"
+   ],
+   "moment_kind": "moment",
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": 29.3,
+   "thumb": "media/thumbs/pod-5687ca1c5a65-2.jpg",
+   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-2.mp4",
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-5687ca1c5a65-2__short.mp4",
+   "title": "NO SMOKING AT A DRIFT EVENT",
+   "photo": null,
+   "rights": {
+    "r": "geleend",
+    "money": false
+   }
+  },
+  {
    "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
    "kind": "breaking",
    "status": "posted",
@@ -16937,93 +17163,6 @@
    "series": null,
    "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/pod-ytfoarlpj6qji-25__short.mp4",
    "title": "ONE MORE TIME DECISION",
-   "photo": null,
-   "rights": {
-    "r": "geleend",
-    "money": false
-   }
-  },
-  {
-   "id": "pod-5687ca1c5a65-2",
-   "kind": "podcast_clip",
-   "status": "ready",
-   "post_at": "2026-12-03T20:30:00+00:00",
-   "posted_at": "2026-12-03T16:31:51.447814+00:00",
-   "caption": "A drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#FormulaDRIFT #LongBeach #TireSmoke #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-5687ca1c5a65-2__clip.mp4"
-   ],
-   "problems": [],
-   "results": {
-    "instagram": "17897620218436427",
-    "facebook": "1506908384987721"
-   },
-   "credit": "@formulad",
-   "check": false,
-   "check_reason": "namen nakijken",
-   "source": {
-    "podcast": "The Outerzone",
-    "episode": "LB2 Pro Podium",
-    "start": 246.4
-   },
-   "platforms": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "created": "2026-11-17T14:50:22.777911+00:00",
-   "built": "2026-11-17T18:09:52.836458+00:00",
-   "want_at": null,
-   "video": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-5687ca1c5a65-2__clip.mp4",
-   "tags": [
-    "@jamesdeane130",
-    "@jackshanahan59",
-    "@adam_lz",
-    "@formulad",
-    "@jako13"
-   ],
-   "missing_handles": [],
-   "caption_by": null,
-   "format": "single",
-   "plan": {
-    "tiktok": "2026-12-03T20:30:00+00:00",
-    "instagram": "2026-12-05T16:30:00+00:00",
-    "facebook": "2026-12-05T16:30:00+00:00"
-   },
-   "score": 59,
-   "captions": {
-    "instagram": "James Deane | The Outerzone\n\nA drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#drift #jamesdeane #jackshanahan #formuladrift #sidewayswire",
-    "facebook": "James Deane | The Outerzone\n\nA drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\n#drift #jamesdeane #sidewayswire",
-    "tiktok": "James Deane | The Outerzone: A drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast @jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n#drift #jamesdeane #jackshanahan #sidewayswire",
-    "youtube_title": "James Deane | The Outerzone",
-    "youtube": "A drift event with no smoking signs everywhere. The Long Beach podium can't stop laughing about it.\n\n🎙 Full episode: The Outerzone, the official Formula DRIFT podcast\n@jamesdeane130 @jackshanahan59 @adam_lz @formulad @jako13\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "jamesdeane130",
-    "jackshanahan59",
-    "adam_lz"
-   ],
-   "people": [
-    "James Deane",
-    "Jack Shanahan",
-    "Adam LZ"
-   ],
-   "moment_kind": "moment",
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": 29.3,
-   "thumb": "media/thumbs/pod-5687ca1c5a65-2.jpg",
-   "preview": "https://sttpjoshua.github.io/sidewayswire-media/previews/pod-5687ca1c5a65-2.mp4",
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/pod-5687ca1c5a65-2__short.mp4",
-   "title": "NO SMOKING AT A DRIFT EVENT",
    "photo": null,
    "rights": {
     "r": "geleend",
@@ -80428,9 +80567,9 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 9,
+   "posted": 10,
    "mix": {
-    "eigen": 15,
+    "eigen": 17,
     "toestemming": 0,
     "geleend": 849
    }
