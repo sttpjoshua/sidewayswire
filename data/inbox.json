@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:46:20.307384+00:00",
+ "updated": "2026-12-03T00:01:39.520140+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -905,7 +905,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -933,6 +933,31 @@
    ],
    "scout": {
     "score": 29,
+    "why": [],
+    "skip": false,
+    "feature": false
+   }
+  },
+  {
+   "id": "a1be22b1222b5c26",
+   "title": "City Bus Driver 2",
+   "series": "FD + DM",
+   "buzz": 1,
+   "first_seen": "2026-12-03T00:01:22.204515+00:00",
+   "published": "2026-12-02T21:40:09+00:00",
+   "items": [
+    {
+     "source": "Drifted.com",
+     "title": "City Bus Driver 2",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJX3Z0Rk1oWGVPRzhWRHJxWXVfVjFsTkIwWlNXa1lwNW1FOHc3ckszeGp6OWFsOUMwMTloWmJORlFPUVl4SkRxbm5RZGJkRUE4RlR1Qw?oc=5",
+     "kind": "article",
+     "published": "2026-12-02T21:40:09+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ],
+   "scout": {
+    "score": 27,
     "why": [],
     "skip": false,
     "feature": false
@@ -1066,7 +1091,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [],
     "skip": false,
     "feature": false
@@ -1689,7 +1714,7 @@
     }
    ],
    "scout": {
-    "score": 52,
+    "score": 51,
     "why": [
      "aankondiging"
     ],
@@ -1716,7 +1741,7 @@
     }
    ],
    "scout": {
-    "score": 49,
+    "score": 48,
     "why": [
      "kalender",
      "bekende rijder"
@@ -2342,33 +2367,6 @@
    }
   },
   {
-   "id": "5e92084b185c6802",
-   "title": "#TeamToyota One of my favorite events of 2026 that was actually the #Celica Projects first event ever. The fat.icerace with mobil1 💪🏼",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-11-30T17:31:37.588333+00:00",
-   "published": "2026-11-30T16:00:01+00:00",
-   "items": [
-    {
-     "source": "@ryantuerck",
-     "title": "#TeamToyota One of my favorite events of 2026 that was actually the #Celica Projects first event ever. The fat.icerace with mobil1 💪🏼",
-     "url": "https://www.instagram.com/p/DgXyMbLGezi/",
-     "kind": "instagram",
-     "published": "2026-11-30T16:00:01+00:00",
-     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/906806959_18640303135005559_4194074363600996874_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0VQiIuBNGe4Q7kNvwH7M3Hc&_nc_oc=AdrY9VSDV7HVMx5ypTacjmdXTcIC8otxMUT5bjbTmgmZ5XyW4phKemIxakQhSOc9WBE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Poc87gsaTb-KjvTAMlKUYA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUbie0RnOoezd0kyBSI9HJlQqZxT7d4_sv2UdVBsNHfTQ&oe=6B137E75",
-     "media_type": "CAROUSEL_ALBUM"
-    }
-   ],
-   "scout": {
-    "score": 25,
-    "why": [
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "a77a6793628cdc87",
    "title": "When does comp season start again?",
    "series": "FD",
@@ -2483,15 +2481,14 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "how": "feed"
   },
   {
@@ -2595,16 +2592,14 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
@@ -2622,9 +2617,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
@@ -2636,14 +2630,16 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2655,15 +2651,15 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",
