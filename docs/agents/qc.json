@@ -4,9 +4,13 @@
  "where": "GitHub",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-03T08:01:44.737950+00:00",
+ "updated": "2026-12-03T08:16:26.809545+00:00",
  "note": "",
  "history": [
+  {
+   "at": "2026-12-03T08:16:26.809243+00:00",
+   "text": "ronde: 857 goed, 3 met opmerking, 0 tegengehouden"
+  },
   {
    "at": "2026-12-03T05:02:14.471054+00:00",
    "text": "ronde: 859 goed, 3 met opmerking, 0 tegengehouden"
@@ -102,14 +106,10 @@
   {
    "at": "2026-11-27T02:46:28.646776+00:00",
    "text": "ronde: 755 goed, 3 met opmerking, 0 tegengehouden"
-  },
-  {
-   "at": "2026-11-27T02:31:57.056675+00:00",
-   "text": "ronde: 743 goed, 3 met opmerking, 0 tegengehouden"
   }
  ],
  "counts": {
-  "goed": 859,
+  "goed": 857,
   "opmerking": 3,
   "tegengehouden": 0
  }
