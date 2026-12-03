@@ -28,7 +28,7 @@
   "instagram",
   "facebook"
  ],
- "status": "ready",
+ "status": "posted",
  "created": "2026-11-19T21:24:02.124930+00:00",
  "evergreen": "omt-scrapped",
  "by": "hooks",
@@ -55,5 +55,10 @@
   "soft": [],
   "at": "2026-11-26T19:31:44.413067+00:00"
  },
- "urgency": 5
+ "urgency": 5,
+ "results": {
+  "instagram": "18081621026565446",
+  "facebook": "122114573091544525"
+ },
+ "posted_at": "2026-12-03T07:31:48.438948+00:00"
 }

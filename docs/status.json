@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T07:16:43.217386+00:00",
+ "updated": "2026-12-03T07:32:09.139939+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 854,
+  "ready": 853,
   "skipped": 76,
   "check": 8,
-  "posted": 3,
+  "posted": 4,
   "music": 2
  },
- "collected": "2026-12-03T07:16:34.647608+00:00",
+ "collected": "2026-12-03T07:31:43.757138+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,15 +36,14 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -140,9 +139,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
@@ -161,16 +159,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
@@ -183,7 +179,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -204,7 +200,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
@@ -2625,7 +2621,120 @@
     "credit": "@tjhunt_",
     "event": "EVERYBODY KEEPS TRYING TO BUY MY CAR",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 60.4,
+      "end": 78.72,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "DYLAN LEAVES SHOP",
+      "quote": "But I've been seeing some comments lately asking where Dylan is and I hate to tell you guys that Dylan no longer Works for us in the shop. I'm gonna miss him. Dylan is amazing at what he does Obviously you guys seen throughout the last few years. I'm excited for his future We are gonna miss him, but no Dylan no longer works with us now",
+      "why": "Surprising reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 130.16,
+      "end": 148.4,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "EXHAUST SETUP PROBLEM",
+      "quote": "Did you ever like find one that was like not too loud but loud enough because that's my problem So that's the problem, they're all too loud or not loud enough. So is the one that I looked at today too loud? No, I never put it on. So I have the 997 non-walled RS. I was gonna put it on this with stock headers, but it has a Dundon set up. Oh.",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 160.04,
+      "end": 184.62,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "DUNDON FAN",
+      "quote": "Dude, I wanted to do the Dundon set up on the 997, But I love Dundon. They're amazing. But man, I'm so excited I had them I had that Dundon on both of my UV purples and my 991 and they were worth it But the stock header on the 997 is so good. I've been good. So I just haven't wanted to change everything I'm a big Dundon fan to that cars got a d4 my dot 2rs set of d4",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 209.04,
+      "end": 226.06,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "SPEC RED STITCH",
+      "quote": "I could be guys I'm a closeted not so closeted Porsche loser So I'm like, oh my god, look at the spec red stitch. Okay, I will say I don't want to like flex But this is like the specs I'll give you the rundown because you're a portioner like me and you've had more than I have what you're saying something loser",
+      "why": "Funny self-reference",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 275.32,
+      "end": 293.92,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "PAINTED RED BRAKES",
+      "quote": "I would buy them in a heartbeat. The thing that's crazy is, cause you're a Porsche spec nerd. I can't believe you painted the EPCB calibers. Yes, yes, yes. I painted them red because without it, it was McDonald's spec. I agree, it looks better. I didn't like it. It looks better, but that's crazy in Porsche. I know, I have the steely color, but I thought red cage, red car, red brakes.",
+      "why": "Surprising opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 294.02,
+      "end": 313.92,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "CAR PURCHASED CHEAP",
+      "quote": "And then it had the red centers. It looks better this way. Yeah, I fricking love this car. This is beautiful. I saw this car when you bought it, and I was debating selling my gray RS and getting this. Cause you got the first current day market value, you got this for like an insane. I got it for 150. Yeah, it's nuts. Yeah. The NBA is heating up on price picks.",
+      "why": "Big reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 378.04,
+      "end": 394.07,
+      "kind": "quote",
+      "guest": "TJ Hunt",
+      "topic": "SELL CAR FOR LESS",
+      "quote": "Let's get back to today's video. I'm curious to get your take on this. What would you do if you were me? So the car is- sell it to some like core crappy YouTuber for like a lot less than I paid for it. That's a crazy take. And then write it out on your taxes. That's a crazy take because I would never do that.",
+      "why": "Strong opinion on a tough decision",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 394.75,
+      "end": 423.53,
+      "kind": "fact",
+      "guest": "TJ Hunt",
+      "topic": "RESPAINT CAR",
+      "quote": "I want to respray the car. No. So the previous owner like had PPF on the hood but not on the fenders but on the rear on the front bumper but they PPF'd it like after it was already too late. So I took it all off because the PPF bothered me. The front needs a respray, the hood needs a respray. These are like the small chips that just bother me. And then also the rear quarters are a little, they're a little hazy in the back. They're a little, so I was like, dude, if I, I could respray it, but then same color, I thought about changing it.",
+      "why": "Creative idea for car modification",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytc9bu9keoqmy",
@@ -2645,7 +2754,120 @@
     "credit": "@jimmyoakes",
     "event": "AN AMERICAN VS JAPAN'S MOST LEGENDARY DR",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 95.56,
+      "end": 109.64,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "DRIFTING REDEMPTION",
+      "quote": "a few years ago in the S14 and I didn't have a good time. I blew two gearboxes in like 20 minutes. And so we get some proper redemption today. So I can't even say I've really driven this track, but Bahoku Circuit is a beautiful, massive track.",
+      "why": "Strong opinion and hint at past failure",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 166.44,
+      "end": 195.52,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "ICONIC CARS IN JAPAN",
+      "quote": "that I was not expecting. These boys right here now I was not expecting to these two cars here in Japan. As you guys know these are two very iconic cars Simba's S13 Coupe, one of the most iconic coups in the States. So freaking cool to see this car here in Japan. For him to get to drive his personal car in Japan must be such a dream. I'm actually really excited to see this thing rip here and of course everyone knows Hertz GS. Yes.",
+      "why": "Reveal of an iconic car",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 222.7,
+      "end": 234.88,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "DRUGGING GOOD",
+      "quote": "Redstreet comes in second three years in a row. Hurte doesn't judge one year, we're coming first. You got drugged in one year. Congratulations. Proud of you guys. Maybe I was too much pressure.",
+      "why": "Funny and emotional story hinting at past results",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 245.26,
+      "end": 258.74,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "AIMING FOR FIRST",
+      "quote": "So this year, we're aiming for first. Rev style you try to do two for two two for two team rev style right down All right, hey, I'm here. All right. I was not expecting to see this car pack in this lobby",
+      "why": "Strong goal statement",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 308.36,
+      "end": 331.2,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "REGRETS TALKING",
+      "quote": "Yeah, you know what? I regret this. I regret talking to you guys. Oh, there still looks clean at my hands. Okay, let me unjack it up so it doesn't look all goofy. This is due to a good presentation. Yeah, my bad. You like flopped it out halfway. It's a grower. You know, it's a grower. Not a show. It's insane. Thank you. Now that we're close, I can actually see it. Alright boys, well let me give you guys an actual introduction to my team here.",
+      "why": "Surprising and emotional",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 351.32,
+      "end": 372.16,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "TEAM POSITIONS",
+      "quote": "I'll probably be in third. And then we have Tabo, who is leading. So let's put this in perspective not only positions very similar, but personality is very similar. Tabo would be like Tom, crazy chaotic group ball. Hiyoto is very serious looking, very aggressive, very dirty like Josh which...",
+      "why": "Reveals team standings",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 439.84,
+      "end": 458.06,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "FIRST SESSION",
+      "quote": "first time getting to drive with the boys as a full team. I remember we have like the Mahon front alignment in it. It's really aggressive. So hopefully it works out. Worst case, I can change it pretty quickly. The only thing I'm worried about is the car is slow. So I might have to like unwantingly chuck",
+      "why": "Excitement and anticipation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 468.8,
+      "end": 480.48,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "DON'T LET CAR DOWN",
+      "quote": "But I'm a little nervous. I don't want to I don't want to drive bad. So We'll be fine. Just don't let the car to let me down. No one wants a cool car that you can't drive All right, boys",
+      "why": "Emotional and relatable",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytcfi9qidzfey",
@@ -16347,7 +16569,7 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "instagram": "2026-12-07T07:30:00+00:00",
+    "instagram": "2026-12-05T07:30:00+00:00",
     "facebook": "2026-12-05T07:30:00+00:00"
    },
    "score": null,
@@ -16415,7 +16637,6 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "instagram": "2026-12-05T07:30:00+00:00",
     "facebook": "2026-12-04T19:30:00+00:00"
    },
    "score": null,
@@ -17077,15 +17298,18 @@
   {
    "id": "q-20261119-omt-scrapped",
    "kind": "hook",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-03T07:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-03T07:31:48.438948+00:00",
    "caption": "Best drama in the sport, or the reason events run late? Be honest 👇\n\nPhoto: @formulad\n\n#formuladrift #drift",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/q-20261119-omt-scrapped__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "18081621026565446",
+    "facebook": "122114573091544525"
+   },
    "credit": null,
    "check": null,
    "check_reason": null,
@@ -80031,7 +80255,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 3,
+   "posted": 4,
    "mix": {
     "eigen": 9,
     "toestemming": 0,
