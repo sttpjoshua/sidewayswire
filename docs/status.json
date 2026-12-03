@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:38:49.863855+00:00",
+ "updated": "2026-12-03T19:47:02.074870+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 856,
@@ -8,7 +8,7 @@
   "posted": 8,
   "music": 2
  },
- "collected": "2026-12-03T19:38:36.214980+00:00",
+ "collected": "2026-12-03T19:46:48.207129+00:00",
  "instagram": true,
  "sources": [
   {
@@ -42,9 +42,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -14443,6 +14442,80 @@
    }
   },
   {
+   "id": "q-20261119-deane-shanahan-prime",
+   "kind": "hook",
+   "status": "ready",
+   "post_at": "2026-12-11T07:30:00+00:00",
+   "posted_at": null,
+   "caption": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#jamesdeane #conorshanahan",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-deane-shanahan-prime__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": null,
+   "check_reason": null,
+   "source": null,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-11-19T21:24:02.125174+00:00",
+   "built": "2026-11-19T21:24:14.080150+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-12T07:30:00+00:00",
+    "facebook": "2026-12-11T07:30:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #conorshanahan #sidewayswire",
+    "facebook": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #sidewayswire",
+    "tiktok": "One battle, both at their best, no rules on paper. Who takes it? 👇\n#drift #jamesdeane #conorshanahan #sidewayswire",
+    "youtube_title": "DEANE VS SHANAHAN IN THEIR PRIME?",
+    "youtube": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "jamesdeane130",
+    "conorshanahan79"
+   ],
+   "people": [
+    "James Deane",
+    "Conor Shanahan"
+   ],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "whatif"
+   },
+   "evergreen": "deane-shanahan-prime",
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "DEANE VS SHANAHAN IN THEIR PRIME?",
+   "photo": {
+    "mode": "auto",
+    "credit": "@formulad"
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
    "id": "pod-yt9lxrdzgctgm-39",
    "kind": "stream_clip",
    "status": "ready",
@@ -14994,14 +15067,14 @@
    }
   },
   {
-   "id": "q-20261119-deane-shanahan-prime",
+   "id": "q-20261203-track-2027",
    "kind": "hook",
    "status": "ready",
    "post_at": "2026-12-09T07:30:00+00:00",
    "posted_at": null,
-   "caption": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#jamesdeane #conorshanahan",
+   "caption": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\n#formuladrift #driftmasters",
    "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/q-20261119-deane-shanahan-prime__1.png"
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/q-20261203-track-2027__1.png"
    ],
    "problems": [],
    "results": null,
@@ -15013,8 +15086,8 @@
     "instagram",
     "facebook"
    ],
-   "created": "2026-11-19T21:24:02.125174+00:00",
-   "built": "2026-11-19T21:24:14.080150+00:00",
+   "created": "2026-12-03T07:46:21.448248+00:00",
+   "built": "2026-12-03T07:46:31.938777+00:00",
    "want_at": null,
    "video": null,
    "tags": null,
@@ -15027,21 +15100,15 @@
    },
    "score": null,
    "captions": {
-    "instagram": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #conorshanahan #sidewayswire",
-    "facebook": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\n#drift #jamesdeane #sidewayswire",
-    "tiktok": "One battle, both at their best, no rules on paper. Who takes it? 👇\n#drift #jamesdeane #conorshanahan #sidewayswire",
-    "youtube_title": "DEANE VS SHANAHAN IN THEIR PRIME?",
-    "youtube": "One battle, both at their best, no rules on paper. Who takes it? 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #jamesdeane #sidewayswire"
+    "instagram": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #driftmasters #sidewayswire",
+    "facebook": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
+    "tiktok": "One track you would add tomorrow. Go 👇\n#drift #formuladrift #driftmasters #sidewayswire",
+    "youtube_title": "WHICH TRACK BELONGS ON THE 2027 CALENDAR?",
+    "youtube": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
    },
    "ig": null,
-   "collaborators": [
-    "jamesdeane130",
-    "conorshanahan79"
-   ],
-   "people": [
-    "James Deane",
-    "Conor Shanahan"
-   ],
+   "collaborators": [],
+   "people": [],
    "moment_kind": null,
    "pinned_at": null,
    "short_none": null,
@@ -15049,15 +15116,15 @@
    "thumb": null,
    "preview": null,
    "hook": {
-    "type": "whatif"
+    "type": "question"
    },
-   "evergreen": "deane-shanahan-prime",
+   "evergreen": "track-2027",
    "tiktok_done": null,
    "poll": null,
    "tiktok_draft": null,
    "series": null,
    "short": null,
-   "title": "DEANE VS SHANAHAN IN THEIR PRIME?",
+   "title": "WHICH TRACK BELONGS ON THE 2027 CALENDAR?",
    "photo": {
     "mode": "auto",
     "credit": "@formulad"
@@ -15540,74 +15607,6 @@
    "rights": {
     "r": "geleend",
     "money": false
-   }
-  },
-  {
-   "id": "q-20261203-track-2027",
-   "kind": "hook",
-   "status": "ready",
-   "post_at": "2026-12-07T07:30:00+00:00",
-   "posted_at": null,
-   "caption": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\n#formuladrift #driftmasters",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/q-20261203-track-2027__1.png"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": null,
-   "check": null,
-   "check_reason": null,
-   "source": null,
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-12-03T07:46:21.448248+00:00",
-   "built": "2026-12-03T07:46:31.938777+00:00",
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "instagram": "2026-12-08T07:30:00+00:00",
-    "facebook": "2026-12-07T07:30:00+00:00"
-   },
-   "score": null,
-   "captions": {
-    "instagram": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #driftmasters #sidewayswire",
-    "facebook": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\n#drift #formuladrift #sidewayswire",
-    "tiktok": "One track you would add tomorrow. Go 👇\n#drift #formuladrift #driftmasters #sidewayswire",
-    "youtube_title": "WHICH TRACK BELONGS ON THE 2027 CALENDAR?",
-    "youtube": "One track you would add tomorrow. Go 👇\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #formuladrift #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [],
-   "people": [],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": {
-    "type": "question"
-   },
-   "evergreen": "track-2027",
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "WHICH TRACK BELONGS ON THE 2027 CALENDAR?",
-   "photo": {
-    "mode": "auto",
-    "credit": "@formulad"
-   },
-   "rights": {
-    "r": "eigen",
-    "money": true
    }
   },
   {
@@ -16594,7 +16593,7 @@
    "id": "q-20261119-fd-or-dm",
    "kind": "hook",
    "status": "ready",
-   "post_at": "2026-12-03T19:30:00+00:00",
+   "post_at": "2026-12-07T07:30:00+00:00",
    "posted_at": "2026-12-03T19:38:39.362820+00:00",
    "caption": "Two series, one weekend, one screen. Which one are you watching first? 👇\n\nPhoto: @formulad\n\n#formuladrift #driftmasters",
    "media": [
@@ -16621,7 +16620,8 @@
    "caption_by": null,
    "format": null,
    "plan": {
-    "facebook": "2026-12-03T19:30:00+00:00"
+    "instagram": "2026-12-08T07:30:00+00:00",
+    "facebook": "2026-12-07T07:30:00+00:00"
    },
    "score": null,
    "captions": {
@@ -16663,7 +16663,7 @@
    "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
    "kind": "breaking",
    "status": "ready",
-   "post_at": "2026-12-03T19:40:00+00:00",
+   "post_at": "2026-12-03T19:50:00+00:00",
    "posted_at": "2026-12-03T19:23:53.628285+00:00",
    "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad",
    "media": [
@@ -16691,7 +16691,7 @@
    "format": null,
    "plan": {
     "facebook": "2026-12-03T20:15:00+00:00",
-    "instagram": "2026-12-03T19:40:00+00:00"
+    "instagram": "2026-12-03T19:50:00+00:00"
    },
    "score": null,
    "captions": {

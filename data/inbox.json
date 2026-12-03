@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:38:36.214980+00:00",
+ "updated": "2026-12-03T19:46:48.207129+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -1412,7 +1412,7 @@
     }
    ],
    "scout": {
-    "score": 20,
+    "score": 19,
     "why": [],
     "skip": false,
     "feature": false
@@ -1437,7 +1437,7 @@
     }
    ],
    "scout": {
-    "score": 18,
+    "score": 17,
     "why": [],
     "skip": false,
     "feature": false
@@ -2521,9 +2521,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
