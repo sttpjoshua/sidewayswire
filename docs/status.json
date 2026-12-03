@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:47:10.591346+00:00",
+ "updated": "2026-12-03T07:01:55.618588+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T06:47:03.627378+00:00",
+ "collected": "2026-12-03T07:01:48.916210+00:00",
  "instagram": true,
  "sources": [
   {
@@ -35,9 +35,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -147,9 +146,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
   },
   {
    "source": "Google News",
@@ -2685,7 +2683,120 @@
     "credit": "@jimmyoakes",
     "event": "MY S14 IS UNRECOGNIZABLE AFTER THIS TRAN",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 46.34,
+      "end": 66.24,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "WRX BUG EYE WRAP",
+      "quote": "anyone here ever wrap a car before? Really? Yeah. Bullshit. Subaru WRX Bug Eye back in 2012. Good resume here. All right, we're gonna figure this out. It was supposed to be a simple livery and the Martino got excited. So not the most simple Book wiping down for me. Appreciate you",
+      "why": "Surprising and funny story",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 86.82,
+      "end": 108.12,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "CAR SMASHED",
+      "quote": "The boys here at EK were able to fix the rear of the car because this thing was smashed in pretty damn Well from the Mahon wall, so it's sorted ready for wrap I still honestly can't believe this thing still has a front bumper on it after all these events, but I'm excited. So I'm gonna adjust the ride height to we adjusted the knuckle height and kind of like squatted the rear a little bit but",
+      "why": "Unexpected reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 112.98,
+      "end": 127.98,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "NO LIVERY LOOK",
+      "quote": "This is the last time you guys are gonna see this thing as just a plain empty green machine I do love the no livery look but I wanted to refresh this thing and putting stickers on it is well makes it faster Makes it look new. So let's get the look",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 154.08,
+      "end": 167.22,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "SIMPLE DECALS",
+      "quote": "Trust the process because he always blows me away. So I'm actually really, really excited because you see the renders and it just never hits as hard as when it's finally together. God damn it, this is so long.",
+      "why": "Surprising opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 185.08,
+      "end": 209.02,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "TRIBAL DECALS",
+      "quote": "kind of create like a foundation for it. Tribal is very popular. I really like this because it has that same chaotic look as tribal but it's not tribal. This looks very like a like a late 90s liquid metal look right big ol rev style sticker on there some of these logos actually really sick to see them in green all right let's cut all these out",
+      "why": "Strong opinion",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 276.22,
+      "end": 295.96,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "GETTING AFTER IT",
+      "quote": "is called getting the fuck after it. Yeah. So. It's hard because the light on the sticker, I think, I think that's good right there. I'm just gonna fuck it. Oh, he's gonna do it. He's gonna do it. Right there.",
+      "why": "Strong opinion, punchy",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 331.62,
+      "end": 352.4,
+      "kind": "fact",
+      "guest": "Jimmy Oakes",
+      "topic": "RED ACCENTS",
+      "quote": "On the carbon looks really sick stoked on this. Alright so last sticker hopefully I don't mess this all up. The grass is so straight K-M. Martino would be so proud. This is on you, Bo. So Martino decided to leave it red. I think it's a good accent.",
+      "why": "Reveals new car details",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 366.1,
+      "end": 381.44,
+      "kind": "quote",
+      "guest": "Jimmy Oakes",
+      "topic": "NOT RESPONSIBLE",
+      "quote": "You just said it. I don't want to be responsible. Stressful. All right. So if you don't look at it for long, you can't tell that it's crooked. This side is low You can't tell. Alright, so problem race line very or drift line very curvy sticker not curvy",
+      "why": "Funny moment, relatable",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yt9ujkuwx23pq",
@@ -2705,7 +2816,120 @@
     "credit": "@conorshanahan79",
     "event": "EXPLORING THE CUSCO RACING GRAVEYARD | J",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 91.02,
+      "end": 110.98,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "DRIFTING ROCK STAR",
+      "quote": "Who would have thought that we'd have been in the Ebisu testing Clusco racecars before going to a D1GP event. I feel like some sort of drifting rock star. So it's very cool. Obviously we've gone with the black-based livery, Joe's livery. The red body is very vibrant, like really, really bright.",
+      "why": "Emotional revelation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 146.22,
+      "end": 179.02,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "2J ENGINE FIT",
+      "quote": "they're like a front-wheel drive chassis as such and I'm sure people are interested to see how people put a 2J in there and you know get everything to fit inside of the car is also very clean. Oh look at this our mechanic Shinji. Yeah inside the car fabric is all real nice and tidy. So that's how you put a 2J in a crawler. It looks like it's made to be in there to be honest it's very very Very cool. At first glance it's a 2J GTE VVTI. Not too sure if it's 3 or 3.4 but dry some",
+      "why": "Technical reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 251.36,
+      "end": 264.94,
+      "kind": "crash",
+      "guest": "The Shanahans",
+      "topic": "GEARBOX FAILURE",
+      "quote": "Unfortunately, a while ago, at our second test out, one of the bearings of the gearbox gave way and that probably broke a man's shaft in the box so not ideal. Hopefully they had a spare gearbox, they just got the gearbox jammed. We're gonna go back out and do another lap.",
+      "why": "Action and recovery",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 361.18,
+      "end": 383.68,
+      "kind": "crash",
+      "guest": "The Shanahans",
+      "topic": "CAR DAMAGE",
+      "quote": "Testing is done. We are just literally leaving Abiso right now. Today was successful and a little bit stressful all the total time. The last from the car for some reason we, I don't know like some arm like just Like a roll was like pulled out of the shreds and stuff So yeah, we just called it a day at that They just fixed it enough to get on the truck and then we're gonna have a look at it tomorrow and go through",
+      "why": "Near crash and recovery",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 383.68,
+      "end": 412.1,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "CAR FIT",
+      "quote": "Everything again. So yeah tonight we head to Takasaki That's where the Costco factory is so we're gonna stay there tonight we're gonna go to the Costco factory in the morning We're gonna re-move the seat in the car again. So hopefully move the seat back in it or inch or two and maybe move the gear stick forward and the handbrake also because I'm kind of like cramped up inside and it's not a bad day. The car drives a bit funky. It's weird like it's very funny because",
+      "why": "Personal and technical issue",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 476.24,
+      "end": 504.62,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "BRAND NEW CAR",
+      "quote": "then they showed us around I'm not too sure whether this is a showroom or a graveyard because to some people this is probably scrapped in places and then to other people it's actually treasure like there is a brand new GT86 shell sitting in the corner that they got given to make me development Paris first and then they just were finished with it and they just put us a no cover or anything, stuck in the rust and like the car has never seen a primer, sealer, nothing. It's literally brand spanking new. We've also seen a brand new car",
+      "why": "Surprising and intriguing",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 554.2,
+      "end": 572.34,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "CROSS-COUNTRY RALLY CAR",
+      "quote": "Obviously they build cars for not just drifting, they do drifting rally cars, free prototype stuff for street cars as well so over here there's like I don't know already He's like maybe custom car or something, but they all just beat up Yolks just sitting there, you know stuff that we'd be like class. Let's bring it home",
+      "why": "Expands on the factory's capabilities",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 620.0,
+      "end": 637.14,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "RALLY CAR PROJECT",
+      "quote": "They're going to build this as a rally car. The founder of Costco has passed away, but next year is the 50th year anniversary. And they want to rebuild it as a rally car in his memory basically. So, that's cool. In my opinion it's far too mint to build this rally car of course.",
+      "why": "Shows commitment and history",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "ytbz04bvcy3y",
