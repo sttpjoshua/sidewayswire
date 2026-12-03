@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T21:16:41.519232+00:00",
+ "updated": "2026-12-03T21:31:51.285383+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 855,
+  "ready": 854,
   "skipped": 76,
   "check": 5,
-  "posted": 11,
+  "posted": 12,
   "music": 2
  },
- "collected": "2026-12-03T21:16:29.220333+00:00",
+ "collected": "2026-12-03T21:31:26.451001+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -175,23 +175,21 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 12,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
   },
   {
    "source": "Google News",
@@ -224,9 +222,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": true,
-   "items": 2,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
   }
  ],
  "inbox": [
@@ -16603,15 +16600,18 @@
   {
    "id": "2026-12-03-a-brand-new-destination-to-kick-things-off-and-a",
    "kind": "breaking",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-03T21:20:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-03T21:31:28.795602+00:00",
    "caption": "Exciting new places to drift in 2027. What's your favorite stop?\n\nSource: @driftmasters.gp",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/2026-12-03-a-brand-new-destination-to-kick-things-off-and-a__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "17915986713570310",
+    "facebook": "122114779773544525"
+   },
    "credit": null,
    "check": false,
    "check_reason": "",
@@ -80576,7 +80576,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 11,
+   "posted": 12,
    "mix": {
     "eigen": 17,
     "toestemming": 0,
