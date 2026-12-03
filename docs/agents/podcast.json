@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: Vaughn Gittin Jr. · Rare Look At Mustang RTR Inside Ford's Flat Rock Factory!!",
- "updated": "2026-12-03T05:14:29.477955+00:00",
+ "doing": "leest: Vaughn Gittin Jr. · Was James Robbed in Germany?! Why The FD Indy Wall Wasn't A Big Deal!!",
+ "updated": "2026-12-03T05:17:20.438927+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-03T05:17:19.823922+00:00",
+   "text": "8 momenten uit Rare Look At Mustang RTR Inside Ford's Flat Rock Factory!!",
+   "ref": "ytmlldfeceala"
+  },
   {
    "at": "2026-12-03T04:54:23.997873+00:00",
    "text": "8 momenten uit Preparing for My FIRST TimeAttack in the Mustang GTD!",
@@ -126,19 +131,16 @@
    "at": "2026-12-03T02:14:55.382569+00:00",
    "text": "8 momenten uit How We Filmed James Deane Drifting an Entire Mountain Pass!",
    "ref": "ytbxfclacq13q"
-  },
-  {
-   "at": "2026-12-03T02:12:03.216407+00:00",
-   "text": "8 momenten uit Making History With The Boys | FD Long Beach",
-   "ref": "ytvsyush0kuak"
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "te kort of te lang": 1
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 45
+  "made": 46
  },
  "version": "3"
 }
