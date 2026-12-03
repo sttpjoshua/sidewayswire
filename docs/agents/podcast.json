@@ -3,10 +3,15 @@
  "name": "Podcast-redacteur",
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "bezig",
- "doing": "leest: The Shanahans · FROM A SMALL TOWN IN IRELAND TO THE STREETS OF LONG BEACH | Formula Drift Finale",
- "updated": "2026-12-03T03:18:06.074771+00:00",
+ "doing": "nog 58 video's te lezen",
+ "updated": "2026-12-03T03:21:31.781565+00:00",
  "note": "Only pick moments a fan would share: a strong opinion, a reveal or hint, a funny or emotional story, a crash or a big result. Skip setup talk, weather, greetings, travel and practice updates. The caption is a post for fans in 1 or 2 punchy sentences, never a description like 'X talks about Y'. 5 strong moments beat 8 weak ones.",
  "history": [
+  {
+   "at": "2026-12-03T03:21:11.253282+00:00",
+   "text": "8 momenten uit FROM A SMALL TOWN IN IRELAND TO THE STREETS OF LONG BEACH | Formula Drift Finale",
+   "ref": "ytsqjrbha6dku"
+  },
   {
    "at": "2026-12-03T03:18:05.414264+00:00",
    "text": "8 momenten uit STRIPPING THE 2026 FORMULA DRIFT S54 | The Post Mortem",
@@ -126,23 +131,18 @@
    "at": "2026-12-03T00:14:46.589955+00:00",
    "text": "8 momenten uit We Lost Almost All Our Practice… Then Went For It. ",
    "ref": "ytklixjawbn0s"
-  },
-  {
-   "at": "2026-12-03T00:14:00.749050+00:00",
-   "text": "8 momenten uit We Actually Did This… ",
-   "ref": "ytwvi5xp35xe"
   }
  ],
  "errors": [],
  "drops": {
-  "te kort of te lang": 3,
-  "buiten het stuk": 2,
+  "te kort of te lang": 5,
+  "buiten het stuk": 4,
   "zonder nummers": 8
  },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 30
+  "made": 31
  },
  "version": "3"
 }
