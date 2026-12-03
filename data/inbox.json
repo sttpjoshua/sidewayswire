@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:16:31.374394+00:00",
+ "updated": "2026-12-03T03:31:32.603068+00:00",
  "stories": [
   {
    "id": "9e5db310c2ea19e5",
@@ -905,7 +905,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "bekende rijder"
     ],
@@ -1252,7 +1252,7 @@
     }
    ],
    "scout": {
-    "score": 41,
+    "score": 40,
     "why": [
      "bekende rijder"
     ],
@@ -1334,7 +1334,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "kalender"
     ],
@@ -1711,7 +1711,7 @@
     }
    ],
    "scout": {
-    "score": 53,
+    "score": 52,
     "why": [
      "nieuwe auto",
      "bekende rijder"
@@ -1877,7 +1877,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -1904,7 +1904,7 @@
     }
    ],
    "scout": {
-    "score": 64,
+    "score": 63,
     "why": [
      "aankondiging",
      "bekende rijder"
@@ -2263,33 +2263,6 @@
    }
   },
   {
-   "id": "d018fcf9072a354b",
-   "title": "IT'S NOT TOO LATE!",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-11-30T20:46:21.783232+00:00",
-   "published": "2026-11-30T20:00:46+00:00",
-   "items": [
-    {
-     "source": "@braden.lons",
-     "title": "IT'S NOT TOO LATE!",
-     "url": "https://www.instagram.com/p/DgYNsYABCeD/",
-     "kind": "instagram",
-     "published": "2026-11-30T20:00:46+00:00",
-     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/937149987_18018038630973917_8281051648658778820_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BRL0tzzL6PgQ7kNvwGra4hD&_nc_oc=AdrmjpdBRdA3Nt742ComkCMWYGMsruRKjI-CQHn-QjI93gJDE2EsdwYWDgOXXPccFrs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uKBO5ZQBIt0RuDnJjmy_sA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXWcQLNW7Z4BhN3RIzKYQA-Fie6obY3wgMRT9dFruc1cw&oe=6B13C8E0",
-     "media_type": "IMAGE"
-    }
-   ],
-   "scout": {
-    "score": 25,
-    "why": [
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "b286c5549ba906ae",
    "title": "Why couldn't the Boston Celtics play with enough force in the second half to beat the San Antonio Spurs?",
    "series": "FD",
@@ -2396,6 +2369,31 @@
    }
   },
   {
+   "id": "333f96fe64d7f772",
+   "title": "Drift 36 codes December 2026",
+   "series": "FD + DM",
+   "buzz": 1,
+   "first_seen": "2026-12-03T03:31:22.881944+00:00",
+   "published": "2026-11-29T16:33:21+00:00",
+   "items": [
+    {
+     "source": "Google News · Pocket Tactics",
+     "title": "Drift 36 codes December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5VXV2UDRlVGJJRWk2UzFWT2FocUFvVld3UDNrWmM4b09oTGs1VzMxSDMtMGpNOGh0Tk9vc2FidW1nNkV4RWY1Tml0SzNySEp2OGVPU0xOMA?oc=5",
+     "kind": "article",
+     "published": "2026-11-29T16:33:21+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ],
+   "scout": {
+    "score": 8,
+    "why": [],
+    "skip": true,
+    "feature": false
+   }
+  },
+  {
    "id": "2ad9a4bab2431e93",
    "title": "Beneath Istanbul: Exploring the Ancient Şerefiye Cistern",
    "series": "FD + DM",
@@ -2490,15 +2488,14 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -2602,7 +2599,7 @@
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -2615,9 +2612,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -2636,9 +2632,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 9,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",

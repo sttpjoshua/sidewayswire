@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:16:39.825604+00:00",
+ "updated": "2026-12-03T03:31:41.270899+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 3,
   "music": 2
  },
- "collected": "2026-12-03T03:16:31.374394+00:00",
+ "collected": "2026-12-03T03:31:32.603068+00:00",
  "instagram": true,
  "sources": [
   {
@@ -29,15 +29,14 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -141,7 +140,7 @@
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -154,9 +153,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
@@ -175,9 +173,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 9,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",
@@ -1761,23 +1758,6 @@
    ]
   },
   {
-   "title": "IT'S NOT TOO LATE!",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-11-30T20:00:46+00:00",
-   "items": [
-    {
-     "source": "@braden.lons",
-     "title": "IT'S NOT TOO LATE!",
-     "url": "https://www.instagram.com/p/DgYNsYABCeD/",
-     "kind": "instagram",
-     "published": "2026-11-30T20:00:46+00:00",
-     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/937149987_18018038630973917_8281051648658778820_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BRL0tzzL6PgQ7kNvwGra4hD&_nc_oc=AdrmjpdBRdA3Nt742ComkCMWYGMsruRKjI-CQHn-QjI93gJDE2EsdwYWDgOXXPccFrs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uKBO5ZQBIt0RuDnJjmy_sA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXWcQLNW7Z4BhN3RIzKYQA-Fie6obY3wgMRT9dFruc1cw&oe=6B13C8E0",
-     "media_type": "IMAGE"
-    }
-   ]
-  },
-  {
    "title": "Why couldn't the Boston Celtics play with enough force in the second half to beat the San Antonio Spurs?",
    "series": "FD",
    "buzz": 1,
@@ -1842,6 +1822,23 @@
      "published": "2026-11-30T16:49:39+00:00",
      "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938055832_18645790324005234_4541694659232122942_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2JDOpJBSDXkQ7kNvwGMM5SP&_nc_oc=AdotjgBCr6HktVXespNojx3sMZcdlvci3h3v9oPvxe7O0IsG7ILN-YEt7HwbW9w7B6U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_iPlND4ZipVGeCrt0acQqg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQU4zKMeMThCJT9HR_9yVJs1Mg0hwWs6ptwYJDJ1oNjVEA&oe=6B13CC16",
      "media_type": "CAROUSEL_ALBUM"
+    }
+   ]
+  },
+  {
+   "title": "Drift 36 codes December 2026",
+   "series": "FD + DM",
+   "buzz": 1,
+   "published": "2026-11-29T16:33:21+00:00",
+   "items": [
+    {
+     "source": "Google News · Pocket Tactics",
+     "title": "Drift 36 codes December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5VXV2UDRlVGJJRWk2UzFWT2FocUFvVld3UDNrWmM4b09oTGs1VzMxSDMtMGpNOGh0Tk9vc2FidW1nNkV4RWY1Tml0SzNySEp2OGVPU0xOMA?oc=5",
+     "kind": "article",
+     "published": "2026-11-29T16:33:21+00:00",
+     "media_url": null,
+     "media_type": null
     }
    ]
   },
@@ -2969,7 +2966,120 @@
     "credit": "@conorshanahan79",
     "event": "NOT A BAD DEBUT TO ROYAL DRIFT SERIES | ",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 63.84,
+      "end": 90.74,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "NEW CAR DEBUT",
+      "quote": "We're here for the last round of the Royal Drift series and we are driving a Toyota GR86, but looks pretty good to be honest, but it is a bit rough around the edges. The body kit is nice and has a 3.4 2J with a 100 gearbox, a Winters diff and voice fab so it should be fairly similar as what we're used to, but yeah. We have a walk-in track and we'll have a chat to you after the car and we'll show you around.",
+      "why": "Shows new car setup and first impressions",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 177.72,
+      "end": 206.5,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "TUNING ADVICE",
+      "quote": "It is a little bit on the loose side, especially when I flick in, but there is a big anti-rober on the car and the rear springs are a little on the hard side so that might be where that issue is, there's not enough side bite. Also on the front we try the first two laps with zero raccoon and not a fan of zero raccoon. When you flick that also doesn't have the side bite I think because when you zero raccoon it wants to just keep going in the one direction that you're flicking in let's So hopefully when we put a bit of acrimenant in the trail wheel, we'll start dragging us around the corner essentially.",
+      "why": "Gives tuning insights",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 252.74,
+      "end": 307.58,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "GRIT GT COMBO",
+      "quote": "extension on here and they actually went to the effort of welding the rear quarter panel that's all steel and they welded the steel like GR panel onto the GT which is a speech I would be fair looks very good We are now finished our first test day.",
+      "why": "Shows custom car modifications",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 347.64,
+      "end": 372.78,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "LUXURY STAY",
+      "quote": "So what's your view? I'm here. This is what MTV cribs like. It is like. I can't remember what's happening here like. Some chap, we can't recover from it. We can't recover from it. I'm the best mate. Some treatment isn't it? It is unreal. We're here.",
+      "why": "Describes luxurious accommodation",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 378.54,
+      "end": 390.82,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "MORNING HOPES",
+      "quote": "I hope it's sunny in the morning. Yeah I have some of you here. You and Beu said it's treatment like. Beu said the old Premier in like. I know. Well, all you know is fucking egg for every reason, some chicken. It's spiced egg.",
+      "why": "Expresses hope for good weather",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 443.32,
+      "end": 480.56,
+      "kind": "moment",
+      "guest": "The Shanahans",
+      "topic": "SNACK TIME",
+      "quote": "Yeah, we went for dinner last night and we did these things. They took us some more normal life, which wasn't too bad. And now we're in the supermarket because we're gonna try and survive between breakfast and dinner tomorrow on snacks. Snacks. Because we're struggling a little bit. As we're honest, I'm actually fairly fucking full. We got to make our rice today and shouldn't have had dinner at all because it's tough. for that. They're getting some snacks because Big T and Connor Calvi haven't eaten anything. Come to the chocolate. Let's kick down. We're away. We're away. Minh chat.",
+      "why": "Funny and relatable",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 607.14,
+      "end": 658.92,
+      "kind": "moment",
+      "guest": "The Shanahans",
+      "topic": "BOOST ISSUES",
+      "quote": "Practice is done, we are now on some pretty cool looking bridge to be honest. We were on a street parade, we got to drive the cars here, the back was pretty good, we got three or four laps and then we had a clutch pedal failure, which is quite annoying but yeah it wasn't too bad, the car feels pretty good. we do have a boost issue so we're trying to figure out that as to where the issue is. They do have a new turbo coming tomorrow but yeah they don't run post-air turbo so that's what the issue is. Other than that car feels pretty good, setup is sweet but yeah the power the power is going to be the biggest thing. I'm trying to figure out what I need to do best because it's strange the car is a 3.4 but it has an extremely big turbo so the heated power is not very strong but the power is crazy after like 6000 rpm so it's hard to figure out but I'm going to try driving on low boost tomorrow and see how that feels. Yeah we go",
+      "why": "Shows challenges and resilience",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 821.06,
+      "end": 862.38,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "QUALIFYING RULES",
+      "quote": "So briefing is done, practice is done, we are straight into qualifying now tomorrow. It's very unusual now, tomorrow we don't have practice. You're allowed to do a sight lap, but if you damage the car or go off the track or don't make it back to the start line to do your qualifying run, you're out. You missed that run, basically. So it's a bit of a gamble. I think obviously you do a slight lap anyway, maybe just to kind of like make sure the track feels exactly what it needs to feel but just don't push to the edge and Yeah, it's hard to know what to do. I think I'll do a slight lap at least for one of them And yeah, other than that today went fairly good once we got car fixed everything felt sweet",
+      "why": "Surprising track rules",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yttg8zjtomzhu",
@@ -3787,7 +3897,120 @@
     "credit": "@conorshanahan79",
     "event": "STRIPPING THE 2026 FD S54 | THE POST MOR",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 74.14,
+      "end": 130.88,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "STAY OR GO?",
+      "quote": "And me and Sam have also discussed cam timing issues that could have potentially solved some of our lack of torque. We explained it to me with the manifolds after we could see the balance exactly what they're doing. Yeah, so we had the overlap on the cams way far from each other and we were just Scared to touch the smaller after the first engine failure for not having water pump. So I think We rebuilt this one refresh it Set the timing how it is in my car And we'll test it and he likes it. We'll keep that sweet before for next year If he doesn't like it, we'll go to DC. Yeah, so my heart my heart is saying stay with this because Sam was after selling me crack cocaine in six thunders and to be honest but obviously my mind and everything is saying go to 2j because of how reliable it has been for me over the last couple of years and how good the engine drives",
+      "why": "Strong opinion on future plans",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 142.9,
+      "end": 180.5,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "ENGINE REBUILD",
+      "quote": "difference is big and the only and that really is different between two of the cars is the countdown and the compression because when we rebuild this engine for the rest of the season we lowered the compression because we were f**king shitting ourselves that it was gonna something was gonna go wrong again so we lowered the compression so when he rebuild it this time he's gonna rebuild it with 12 to 1 compressions that sounds... yeah 12 to 1... yeah with compressions yeah that sounded like guys from F**k 11 there he's gonna rebuild it with 12 to 1 compression pistons. He's going to rebuild it, do the cam timing, do all the gasket seals, all that kind of stuff, make sure everything's good. Then we're going to",
+      "why": "Reveal of new plans",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 211.6,
+      "end": 244.28,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "MOST RELIABLE CAR",
+      "quote": "that's watched all the videos like since Atlanta since the engine went back in. I did it my way. It has been the most reliable car on the grid to be honest like yeah it has had no issues so yeah we're gonna pull the head off get the cameras out and we'll just have a look at the pistons and I don't know how far we're going to get stripped today because it's going to be the goals of the airport soon again. It'll be done in like 200. Yeah, so we're going to strip the part and we'll try to show you as much detail as we can of what the engine looks like after finishing third place in the form of a championship. And so far, so good.",
+      "why": "Strong opinion on reliability",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 276.22,
+      "end": 302.26,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "ENGINE CONDITION",
+      "quote": "So we're down to the bottom end and uh If you look in here This thing looks like it was put together yesterday, which is fairly sweet Here are the bearings after Fairly hard season and they're not fucking bad. Nope To be fair It's fairly impressive. And actually I use this bearing from the whole engine. You didn't I swear I did you couldn't have because they were fucked No they were not. The first engine they were not.",
+      "why": "Surprising condition of engine",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 322.0,
+      "end": 340.18,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "VEGAS INCIDENT",
+      "quote": "But that is completely smooth. Obviously there's a few scrapes but that is more than good enough for a servitable part. after a full season. So that's pretty impressive. We're just taking out number five piston now to make sure that the rings are okay on that one because we had the incident in Vegas where",
+      "why": "Hint at a past event",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 417.98,
+      "end": 444.36,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "ENGINE DAMAGE",
+      "quote": "Yeah, so the scraper was fine. Yeah, just the top one. Just the top one. This is my fault. Nobody else's so We've got a new I was with a fucking fucked up the drop body. So This is my fault. And so yeah, obviously when that happened, we kind of knew it wasn't gonna be good for the engine essentially, but we have a second show the importance of starting engine and leave you warm up how it needs to be warmed up and",
+      "why": "Personal accountability, adds human element",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 447.7,
+      "end": 475.5,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "ENGINE INSPECTION",
+      "quote": "if you don't this back can happen but yeah for a full 70 VINs and two full test days this is fairly impressive to be honest so pretty happy with that so far like the crank looks good zero scoring in here so yeah everything looks fairly sweet we might pull off the rest of the caps and have a look but if we find out then we'll show you more but as of right now I think that's pretty happy with that so yeah thank you",
+      "why": "Reassuring for fans, shows care",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 475.5,
+      "end": 495.8,
+      "kind": "fact",
+      "guest": "The Shanahans",
+      "topic": "PARTS SUPPLIERS",
+      "quote": "to Sam 961 thank you to 5150 for all the parts for inside the engine they supplied everything from bearings bolts rods pistons sleeves everything basically so thank you to ACL race bearings obviously there's stuff done exactly what I need to do for the season and yeah if you're on n64",
+      "why": "Shows support and reliability",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "4ff63fdc1bd8",
@@ -5757,7 +5980,120 @@
     "credit": "@conorshanahan79",
     "event": "FROM A SMALL TOWN IN IRELAND TO THE STRE",
     "has_transcript": true,
-    "moments": []
+    "moments": [
+     {
+      "start": 293.22,
+      "end": 336.42,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "IMPRESSIVE RELIABILITY",
+      "quote": "marcs came from the full travel situation in the paddock at the last day. Quite a bit of a complete brainfire moment in Vegas and thought that I had a diesel drift car. I don't know how much they could. Yeah, we won't talk about that. Bad time. But to be honest, that's fairly fucking impressive there now. That has been a seven round so far of absolute abuse. And we've had a few touch issues also where we had the wrong slinders and stuff where stuff wasn't engaging and disengaging properly. We even did feel at the gearbox was not selecting 100% and that's still brand new to be honest. So, kind of waste time stripping it, but it kind of gives you an insight as the reliability of the parents that we use in the car.",
+      "why": "Strong opinion on reliability",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 646.32,
+      "end": 664.86,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "CAR CONFUSING",
+      "quote": "We went over our first practice session, that went kind of shit to be honest, but then we got one good lap and I was like okay, we're kind of figuring it out, but the first two laps felt like I'd never driven the car before. I don't know, I just, this car confusing me every time I drive and it just feels different and then starting to annoy me now to be honest.",
+      "why": "Expresses frustration and confusion with the car, making it relatable.",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 665.28,
+      "end": 698.74,
+      "kind": "crash",
+      "guest": "The Shanahans",
+      "topic": "WALL HIT",
+      "quote": "But yeah, we went over the second session, went over the first lap, we were chasing James. We had plenty of speed, but for some reason, the most time, transitions in a straight line, and distinct transitions like snaps. So we lost him on every transition. And then the last transition, he pulled a bit of a gap by trying diving in, to be honest, like complete stupid mode. I went for his door rather than the front wheel, even though his car is way bigger. And when I went for his door, I was way too deep. I would just hit the wall. So I caught the wall of my back lift That pulled in the front left and after cracking the subframe I do think that the back subframe is awesome.",
+      "why": "A near crash moment with tension and a close escape.",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 838.9,
+      "end": 891.08,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "LINE VS ANGLE",
+      "quote": "under lights. We really turned around our day I guess the last time I spoke to you I just said that we had a crash but we got everything stripped apart we got a new wise fabroge I put in there and I welded a subframe with the guys and it has made sure the casters and everything all that stuff was good and to be honest from the first lap we went out in the warm-up I'd love to know how the Xlane is to you better but I don't really understand the Wally perfectly but Connors line was better but my angle was better but then our overall score was the same so my last two last practice I was trying to get to know the line as good as possible but it um I feel like I was going even a little bit too deep in places and I felt like I was losing grip also for some strange reason but I think it might because I was going a little bit faster because on a wider line we have sourced a new subframe for tonight because I don't want to go out tomorrow with the subframe being like injured you could say. Dara has done some",
+      "why": "Strong opinion on track strategy",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 900.98,
+      "end": 914.46,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "CHAMPIONSHIP RACE",
+      "quote": "But yeah, in the practice was much stronger than the start practice so at least that. I just want to try to qualify as strong as I can tonight. It would be lovely to try and get a few extra points from the top three. It's exciting to be honest. If Connor qualifies first tonight and almost secures his championship, which is unbelievable,",
+      "why": "Future goal hint",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 934.04,
+      "end": 947.4,
+      "kind": "fact",
+      "guest": "Jack Shanahan",
+      "topic": "UNBELIEVABLE CHALLENGE",
+      "quote": "He flew out just over two weeks before the first Long Beach showed up to a bare chassis made it work He's sitting for it, unbelievable. Just shows you the Polestar Turbo Systems, BMW driver, Jack Shannon and places it properly.",
+      "why": "Inspiring journey reveal",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 956.2,
+      "end": 1023.64,
+      "kind": "moment",
+      "guest": "The Shanahans",
+      "topic": "NUMBER ONE QUALIFIER",
+      "quote": "Let's see the overhead there. Want to see the telemetry there. You can see the digital mohawk on top of the vehicle there. Good placement by Jack. Jack the Rip-Out coming in at last outside zone. What's he got for us? Riding that white line called Cool Hands. 87.93 jumps to the number one spot. Jack Shanahan. That is live. That's live point standing. So that could change given where they land. In their qualified position, Jack Shanahan in that second zone. Let's see what Jack's got here. Into the third. Man, he is not holding back at all. This is going for that number one spot. I mean, he wants it. Again, we don't know, again it's unofficial if that number one qualifier will have potentially a bye run. I mean everybody that had incompletes grew down. But to Jack Shanahan, 91.53, Jack Shanahan jumped up. Gee, let's see. So qualifying is done for me.",
+      "why": "Big result moment",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     },
+     {
+      "start": 1126.0,
+      "end": 1158.32,
+      "kind": "quote",
+      "guest": "The Shanahans",
+      "topic": "CHICKEN WINGS AND NAPS",
+      "quote": "So it is now top 32 and I'm a boy run. So I've been in here chatting after we shut up with Graham and drinking Lucas' heads. We thought it was time for a nap actually. I go for a nap. Or we were going to go to Yardhouse for chicken wings. I'm also going for chicken wings. Chicken wings on a nap and then I'm ready for top 16. And then maybe one more Lucas' head. Then we're all loses though. No, I have three left. But you're down on the first one now. Two gobs. Gone. That's how good they are. It is a fucking great time, we'll say.",
+      "why": "Funny debate, fan engagement",
+      "status": "new",
+      "clip": null,
+      "mode": null,
+      "wait_video": null,
+      "split": false
+     }
+    ]
    },
    {
     "id": "yt9lxrdzgctgm",
