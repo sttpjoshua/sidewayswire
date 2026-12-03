@@ -2,11 +2,46 @@
  "id": "nieuws",
  "name": "Nieuwsredacteur",
  "where": "Mac Studio (lokaal taalmodel)",
- "state": "pauze",
- "doing": "pauze: werktijd, de Mac is van jou (weekdagen 08:30-18:00)",
- "updated": "2026-12-03T16:02:12.977276+00:00",
+ "state": "wacht",
+ "doing": null,
+ "updated": "2026-12-03T17:18:59.034562+00:00",
  "note": "Make at least 4 hook or news cards tonight: Facebook 08:30 and 20:30 are empty on 6 to 9 December and Instagram 08:30 on 7 and 9 December. First: the Drift Masters 2027 calendar as breaking when it drops, Conor Falvey in Drift Masters 2027, and the FD 2027 calendar with the Las Vegas finale. Stick to what the source says. Ignore Google News about other sports and merch sales.",
  "history": [
+  {
+   "at": "2026-12-03T17:16:44.399163+00:00",
+   "text": "nieuwspost: BEN HOBSON JOINS E-TOWN",
+   "ref": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p"
+  },
+  {
+   "at": "2026-12-03T17:16:36.400828+00:00",
+   "text": "overgeslagen: We just uploaded the video from the toge!  My goal is to grow the YouT",
+   "ref": null
+  },
+  {
+   "at": "2026-12-03T17:16:29.739801+00:00",
+   "text": "overgeslagen: Celebrate your wins no matter how small they are. The damage tally at ",
+   "ref": null
+  },
+  {
+   "at": "2026-12-03T17:16:21.907929+00:00",
+   "text": "nieuwspost: RED BULL DRIFT MASTERS",
+   "ref": "2026-12-03-red-bull-drift-masters-confirms-return-to-mondel"
+  },
+  {
+   "at": "2026-12-03T17:16:14.579922+00:00",
+   "text": "overgeslagen: Off-road to drifting, Gittin Jr.’s fun formula is a winner",
+   "ref": null
+  },
+  {
+   "at": "2026-12-03T17:16:08.777787+00:00",
+   "text": "overgeslagen: #TeamToyota It’s the little things sometimes. Awesome gift from snapon",
+   "ref": null
+  },
+  {
+   "at": "2026-12-03T17:16:02.581326+00:00",
+   "text": "overgeslagen: Missing the FD rips extra this week. This winter is going to be a long",
+   "ref": null
+  },
   {
    "at": "2026-11-26T20:55:59.762629+00:00",
    "text": "nieuwspost: FD 2027 VENUE UPDATES ANNOUNCED",
@@ -19,11 +54,13 @@
   }
  ],
  "errors": [],
- "drops": {},
+ "drops": {
+  "geen nieuws volgens model": 5
+ },
  "sample": "",
  "counts": {
   "day": "2026-12-03",
-  "made": 0
+  "made": 7
  },
  "version": "3"
 }
