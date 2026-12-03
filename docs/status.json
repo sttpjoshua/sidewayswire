@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T20:03:11.435866+00:00",
+ "updated": "2026-12-03T20:16:45.271893+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 856,
+  "ready": 855,
   "skipped": 76,
   "check": 5,
-  "posted": 8,
+  "posted": 9,
   "music": 2
  },
- "collected": "2026-12-03T20:02:59.974266+00:00",
+ "collected": "2026-12-03T20:16:27.136189+00:00",
  "instagram": true,
  "sources": [
   {
@@ -21,14 +21,16 @@
   {
    "source": "RACER",
    "url": "gnews:site:racer.com \"formula drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aracer.com%20%22formula%20drift%"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -40,8 +42,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -95,8 +98,9 @@
   {
    "source": "D1 Grand Prix (D1GP)",
    "url": "https://d1gp.co.jp",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='d1gp.co.jp', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<"
+   "ok": true,
+   "items": 10,
+   "how": "feed"
   },
   {
    "source": "auto sport web · drift",
@@ -144,7 +148,7 @@
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -172,22 +176,21 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 7,
+   "items": 12,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
   },
   {
    "source": "Google News",
@@ -213,9 +216,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"won't be back\" OR \"final season\" OR retires OR \"stepping away\" OR \"pro license\" 2027",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22won%27t%20be%20back%22%20OR"
   },
   {
    "source": "Google News",
@@ -16587,6 +16589,81 @@
    }
   },
   {
+   "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
+   "kind": "breaking",
+   "status": "posted",
+   "post_at": "2026-12-03T20:15:00+00:00",
+   "posted_at": "2026-12-03T20:16:31.791226+00:00",
+   "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p__1.png"
+   ],
+   "problems": [],
+   "results": {
+    "instagram": "18124542977318778",
+    "facebook": "122114761269544525"
+   },
+   "credit": null,
+   "check": false,
+   "check_reason": "",
+   "source": "https://www.instagram.com/reel/DgdeBsWuSmL/",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-12-03T17:16:42.690951+00:00",
+   "built": "2026-12-03T17:21:57.870575+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "facebook": "2026-12-03T20:15:00+00:00",
+    "instagram": "2026-12-03T20:20:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
+    "facebook": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
+    "tiktok": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n#drift #benhobson #sidewayswire",
+    "youtube_title": "BEN HOBSON JOINS E-TOWN",
+    "youtube": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #benhobson #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [
+    "benhobson213"
+   ],
+   "people": [
+    "Ben Hobson"
+   ],
+   "moment_kind": null,
+   "pinned_at": null,
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": {
+    "type": "breaking"
+   },
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": null,
+   "short": null,
+   "title": "BEN HOBSON JOINS E-TOWN",
+   "photo": {
+    "mode": "optional",
+    "credit": ""
+   },
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
    "id": "q-20261119-fd-or-dm",
    "kind": "hook",
    "status": "ready",
@@ -16650,80 +16727,6 @@
    "photo": {
     "mode": "auto",
     "credit": "@formulad"
-   },
-   "rights": {
-    "r": "eigen",
-    "money": true
-   }
-  },
-  {
-   "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
-   "kind": "breaking",
-   "status": "ready",
-   "post_at": "2026-12-03T20:05:00+00:00",
-   "posted_at": "2026-12-03T19:23:53.628285+00:00",
-   "caption": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-2/2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p__1.png"
-   ],
-   "problems": [],
-   "results": {
-    "instagram": "18124542977318778"
-   },
-   "credit": null,
-   "check": false,
-   "check_reason": "",
-   "source": "https://www.instagram.com/reel/DgdeBsWuSmL/",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-12-03T17:16:42.690951+00:00",
-   "built": "2026-12-03T17:21:57.870575+00:00",
-   "want_at": null,
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": {
-    "facebook": "2026-12-03T20:15:00+00:00",
-    "instagram": "2026-12-03T20:05:00+00:00"
-   },
-   "score": null,
-   "captions": {
-    "instagram": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
-    "facebook": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\n#drift #benhobson #sidewayswire",
-    "tiktok": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n#drift #benhobson #sidewayswire",
-    "youtube_title": "BEN HOBSON JOINS E-TOWN",
-    "youtube": "Ben Hobson is back with E-Town for the new season, ready to make a splash. What do you think?\n\nSource: @benhobson213\n\nPhoto: @formulad\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #benhobson #sidewayswire"
-   },
-   "ig": null,
-   "collaborators": [
-    "benhobson213"
-   ],
-   "people": [
-    "Ben Hobson"
-   ],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": {
-    "type": "breaking"
-   },
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": null,
-   "short": null,
-   "title": "BEN HOBSON JOINS E-TOWN",
-   "photo": {
-    "mode": "optional",
-    "credit": ""
    },
    "rights": {
     "r": "eigen",
@@ -80425,7 +80428,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 8,
+   "posted": 9,
    "mix": {
     "eigen": 15,
     "toestemming": 0,
