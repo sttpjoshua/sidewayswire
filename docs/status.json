@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T17:22:06.828551+00:00",
+ "updated": "2026-12-03T17:47:39.599368+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 858,
+  "ready": 857,
   "skipped": 76,
   "check": 5,
-  "posted": 6,
+  "posted": 7,
   "music": 2
  },
- "collected": "2026-12-03T17:21:32.691753+00:00",
+ "collected": "2026-12-03T17:47:13.477137+00:00",
  "instagram": true,
  "sources": [
   {
@@ -36,7 +36,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -182,8 +182,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -195,8 +196,9 @@
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Red Bull",
@@ -16796,15 +16798,18 @@
   {
    "id": "2026-12-03-red-bull-drift-masters-confirms-return-to-mondel",
    "kind": "breaking",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-03T17:25:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-03T17:47:17.595580+00:00",
    "caption": "The series is back at a beloved track. What do you think?\n\nSource: Sport for Business",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-1/2026-12-03-red-bull-drift-masters-confirms-return-to-mondel__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "18108669434546597",
+    "facebook": "122114723097544525"
+   },
    "credit": null,
    "check": false,
    "check_reason": "",
@@ -80416,7 +80421,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 6,
+   "posted": 7,
    "mix": {
     "eigen": 15,
     "toestemming": 0,
