@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:01:59.602948+00:00",
+ "updated": "2026-12-03T13:16:30.946113+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 855,
@@ -8,7 +8,7 @@
   "posted": 6,
   "music": 2
  },
- "collected": "2026-12-03T13:01:53.089778+00:00",
+ "collected": "2026-12-03T13:16:24.754004+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,22 +28,22 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   },
   {
    "source": "Formula DRIFT",
@@ -147,7 +147,7 @@
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "how": "feed"
   },
   {
@@ -174,8 +174,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
+   "ok": true,
+   "items": 9,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -188,7 +189,7 @@
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -202,14 +203,14 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "how": "feed"
   },
   {
@@ -502,9 +503,18 @@
   {
    "title": "One Possession: Baylor Scheierman provides key late-game scoring for Celtics",
    "series": "FD",
-   "buzz": 2,
+   "buzz": 3,
    "published": "2026-11-25T16:37:26+00:00",
    "items": [
+    {
+     "source": "Google News · Yahoo Sports",
+     "title": "One Possession: Baylor Scheierman provides key late-game scoring for Celtics",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjZibG9xazRSM2lsenlPcE9QN3U3N2wyZUR0N3ZhM1d2cWUyVm8xRU5jcFNGX1o4eTNCczZpcURIVklXaEJaQTV0bnNmTTVEemMzSFhJRkJBQnpOa0lFUDZKMHZyY3EwVU5rZkYwa1huazB3VEpjRjZ3NWdWam9BamFSeHJPZ2luRTVLMHo5NVZpeXRhb08ydDBR?oc=5",
+     "kind": "article",
+     "published": "2026-11-25T09:12:05+00:00",
+     "media_url": null,
+     "media_type": null
+    },
     {
      "source": "Google News · NBC Boston",
      "title": "One Possession: Baylor Scheierman provides key late-game scoring for Celtics",
