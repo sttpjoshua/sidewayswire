@@ -4,9 +4,39 @@
  "where": "Mac Studio (lokaal taalmodel)",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-04T00:01:13.091424+00:00",
+ "updated": "2026-12-04T02:43:40.789231+00:00",
  "note": "Make at least 4 hook or news cards tonight: Facebook 08:30 and 20:30 are empty on 6 to 9 December and Instagram 08:30 on 7 and 9 December. First: the Drift Masters 2027 calendar as breaking when it drops, Conor Falvey in Drift Masters 2027, and the FD 2027 calendar with the Las Vegas finale. Stick to what the source says. Ignore Google News about other sports and merch sales.",
  "history": [
+  {
+   "at": "2026-12-04T02:41:33.326084+00:00",
+   "text": "overgeslagen: Best wheel detailing combo? 👀",
+   "ref": null
+  },
+  {
+   "at": "2026-12-04T02:41:27.762294+00:00",
+   "text": "overgeslagen: Did you know the wheel from heritagewheel we've been rocking all year ",
+   "ref": null
+  },
+  {
+   "at": "2026-12-04T02:41:22.191766+00:00",
+   "text": "overgeslagen: First ProSpec round isn’t until June? E46 is getting all the love then",
+   "ref": null
+  },
+  {
+   "at": "2026-12-04T02:41:14.965947+00:00",
+   "text": "overgeslagen: 11 años. Primera vez al volante. 🏁",
+   "ref": null
+  },
+  {
+   "at": "2026-12-04T02:41:08.595552+00:00",
+   "text": "overgeslagen: \"I think my engine just went…\" Zero oil pressure at Formula Drift Atla",
+   "ref": null
+  },
+  {
+   "at": "2026-12-04T02:41:02.977954+00:00",
+   "text": "overgeslagen: Incredibly stoked to be out here piloting this wicked 1JZ powered C33 ",
+   "ref": null
+  },
   {
    "at": "2026-12-03T23:38:52.266076+00:00",
    "text": "nieuwspost: MATT FIELD GETS NEW LIVERY",
@@ -101,19 +131,17 @@
    "at": "2026-11-26T20:55:59.762629+00:00",
    "text": "nieuwspost: FD 2027 VENUE UPDATES ANNOUNCED",
    "ref": "2026-11-26-formula-drift-announces-2027-schedule-with-excit"
-  },
-  {
-   "at": "2026-11-26T20:55:47.906707+00:00",
-   "text": "nieuwspost: CONOR AND JACK SHANAHAN IN D1GP (jouw tip)",
-   "ref": "2026-11-26-conor-and-jack-shanahan-drove-cusco-racing-toyot"
   }
  ],
  "errors": [],
- "drops": {},
- "sample": "",
+ "drops": {
+  "antwoord onleesbaar": 2,
+  "geen nieuws volgens model": 6
+ },
+ "sample": "The given instruction does not provide enough information to create a valid news post based on the provided headline. The headline \"@rudyhansen119: So grateful for guys like Mike\" does not contain sufficient details to form a coherent news story according to the guidelines. It lacks context, names, and specific events or series details necessary to create a proper news post. Therefore, I cannot generate a news card for this headline. If you can provide more details or a different story, I'd be happy to help.",
  "counts": {
   "day": "2026-12-04",
-  "made": 0
+  "made": 6
  },
  "version": "3"
 }
