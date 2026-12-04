@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:16:25.215014+00:00",
+ "updated": "2026-12-04T04:31:41.728816+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -1121,7 +1121,7 @@
     }
    ],
    "scout": {
-    "score": 26,
+    "score": 25,
     "why": [],
     "skip": false,
     "feature": false
@@ -1200,7 +1200,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "bekende rijder"
     ],
@@ -1227,7 +1227,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "bekende rijder"
     ],
@@ -1463,7 +1463,7 @@
     }
    ],
    "scout": {
-    "score": 25,
+    "score": 24,
     "why": [],
     "skip": false,
     "feature": false
@@ -1677,7 +1677,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "bekende rijder"
     ],
@@ -1890,7 +1890,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "bekende rijder"
     ],
@@ -2106,7 +2106,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2509,14 +2509,16 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
+   "ok": true,
+   "items": 5,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 6,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2612,9 +2614,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -2633,8 +2634,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
+   "ok": true,
+   "items": 1,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2654,21 +2656,21 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 12,
+   "items": 8,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "how": "feed"
   },
   {
