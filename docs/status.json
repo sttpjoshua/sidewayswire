@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-04T07:47:26.047638+00:00",
+ "updated": "2026-12-04T08:02:07.388905+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 853,
+  "ready": 854,
   "skipped": 76,
   "check": 7,
   "posted": 14,
-  "music": 2,
-  "draft": 1
+  "music": 2
  },
- "collected": "2026-12-04T07:46:46.422920+00:00",
+ "collected": "2026-12-04T08:01:45.370675+00:00",
  "instagram": true,
  "sources": [
   {
@@ -30,7 +29,7 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -43,9 +42,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%20when%3A14d&hl="
   },
   {
    "source": "Formula DRIFT",
@@ -169,9 +167,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
@@ -184,14 +181,14 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 2,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -205,7 +202,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 0,
    "how": "feed"
   },
   {
@@ -16141,6 +16138,71 @@
    }
   },
   {
+   "id": "2026-12-04-driver-card-pawe-korpuli-ski",
+   "kind": "card",
+   "status": "ready",
+   "post_at": "2026-12-04T17:30:00+00:00",
+   "posted_at": null,
+   "caption": "Driver Card #2: Paweł Korpuliński 🃏\n\nDrift Masters 2026: 1st in the championship, 509 points, 2 wins, 3 podiums.\n\nCollect them all. Who should be next? 👇\n\n#driftmasters #dmgp #drifting #sidewayswire",
+   "media": [
+    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/2026-12-04-driver-card-pawe-korpuli-ski__1.png"
+   ],
+   "problems": [],
+   "results": null,
+   "credit": null,
+   "check": false,
+   "check_reason": "",
+   "source": null,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "created": "2026-12-04T05:17:24.966193+00:00",
+   "built": "2026-12-04T08:01:55.085840+00:00",
+   "want_at": null,
+   "video": null,
+   "tags": null,
+   "missing_handles": null,
+   "caption_by": null,
+   "format": null,
+   "plan": {
+    "instagram": "2026-12-04T17:30:00+00:00",
+    "facebook": "2026-12-04T17:30:00+00:00"
+   },
+   "score": null,
+   "captions": {
+    "instagram": "Driver Card #2: Paweł Korpuliński 🃏\n\nDrift Masters 2026: 1st in the championship, 509 points, 2 wins, 3 podiums.\n\nCollect them all. Who should be next? 👇\n\n#drift #driftmasters #dmgp #drifting #sidewayswire",
+    "facebook": "Driver Card #2: Paweł Korpuliński 🃏\n\nDrift Masters 2026: 1st in the championship, 509 points, 2 wins, 3 podiums.\n\nCollect them all. Who should be next? 👇\n\n#drift #driftmasters #sidewayswire",
+    "tiktok": "Driver Card #2: Paweł Korpuliński 🃏\n#drift #driftmasters #dmgp #sidewayswire",
+    "youtube_title": "DRIVER CARD #2 · PAWEŁ KORPULIŃSKI",
+    "youtube": "Driver Card #2: Paweł Korpuliński 🃏\n\nDrift Masters 2026: 1st in the championship, 509 points, 2 wins, 3 podiums.\n\nCollect them all. Who should be next? 👇\n\nSideways Wire: drift news, battles and the best runs.\n\n#drift #driftmasters #sidewayswire"
+   },
+   "ig": null,
+   "collaborators": [],
+   "people": [
+    "Paweł Korpuliński"
+   ],
+   "moment_kind": null,
+   "pinned_at": "2026-12-04T17:30:00+00:00",
+   "short_none": null,
+   "short_len": null,
+   "thumb": null,
+   "preview": null,
+   "hook": null,
+   "evergreen": null,
+   "tiktok_done": null,
+   "poll": null,
+   "tiktok_draft": null,
+   "series": "DM",
+   "short": null,
+   "title": "DRIVER CARD #2 · PAWEŁ KORPULIŃSKI",
+   "photo": null,
+   "rights": {
+    "r": "eigen",
+    "money": true
+   }
+  },
+  {
    "id": "pod-3fa7ee22a33c-14",
    "kind": "podcast_clip",
    "status": "ready",
@@ -16521,62 +16583,6 @@
     "mode": "optional",
     "credit": ""
    },
-   "rights": {
-    "r": "eigen",
-    "money": true
-   }
-  },
-  {
-   "id": "2026-12-04-driver-card-pawe-korpuli-ski",
-   "kind": "card",
-   "status": "draft",
-   "post_at": null,
-   "posted_at": null,
-   "caption": "Driver Card #2: Paweł Korpuliński 🃏\n\nDrift Masters 2026: 1st in the championship, 509 points, 2 wins, 3 podiums.\n\nCollect them all. Who should be next? 👇\n\n#driftmasters #dmgp #drifting #sidewayswire",
-   "media": [
-    "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-6/2026-12-04-driver-card-pawe-korpuli-ski__1.png"
-   ],
-   "problems": [],
-   "results": null,
-   "credit": null,
-   "check": false,
-   "check_reason": "",
-   "source": null,
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "created": "2026-12-04T05:17:24.966193+00:00",
-   "built": "2026-12-04T05:17:38.234526+00:00",
-   "want_at": "2026-12-04T17:30:00+00:00",
-   "video": null,
-   "tags": null,
-   "missing_handles": null,
-   "caption_by": null,
-   "format": null,
-   "plan": null,
-   "score": null,
-   "captions": null,
-   "ig": null,
-   "collaborators": null,
-   "people": [
-    "Paweł Korpuliński"
-   ],
-   "moment_kind": null,
-   "pinned_at": null,
-   "short_none": null,
-   "short_len": null,
-   "thumb": null,
-   "preview": null,
-   "hook": null,
-   "evergreen": null,
-   "tiktok_done": null,
-   "poll": null,
-   "tiktok_draft": null,
-   "series": "DM",
-   "short": null,
-   "title": "DRIVER CARD #2 · PAWEŁ KORPULIŃSKI",
-   "photo": null,
    "rights": {
     "r": "eigen",
     "money": true
@@ -80615,7 +80621,7 @@
    "weeks": 0,
    "posted": 14,
    "mix": {
-    "eigen": 18,
+    "eigen": 19,
     "toestemming": 0,
     "geleend": 849
    }
