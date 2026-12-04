@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:47:23.580141+00:00",
+ "updated": "2026-12-04T00:02:03.387064+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 12,
   "music": 2
  },
- "collected": "2026-12-03T23:46:59.189552+00:00",
+ "collected": "2026-12-04T00:01:49.721325+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,15 +28,14 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -183,7 +182,7 @@
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -79550,7 +79549,7 @@
  "replies": [],
  "names": [],
  "keys": {
-  "checked": "2026-12-03T04:02:02.501070+00:00",
+  "checked": "2026-12-04T00:02:03.222893+00:00",
   "keys": {
    "meta": {
     "name": "Meta (Instagram en Facebook)",
@@ -79566,8 +79565,8 @@
    "tiktok": {
     "name": "TikTok",
     "state": "ok",
-    "expires": "2027-11-20T12:44:19.844280+00:00",
-    "days_left": 352.4
+    "expires": "2027-11-20T12:44:19.743246+00:00",
+    "days_left": 351.5
    },
    "youtube": {
     "name": "YouTube",
