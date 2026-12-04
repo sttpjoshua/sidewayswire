@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:03:02.087607+00:00",
+ "updated": "2026-12-04T01:16:35.510054+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -29,7 +29,7 @@
     }
    ],
    "scout": {
-    "score": 25,
+    "score": 24,
     "why": [
      "kalender",
      "2 bronnen",
@@ -1022,6 +1022,33 @@
    }
   },
   {
+   "id": "739877a522dade70",
+   "title": "11 años. Primera vez al volante. 🏁",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-12-04T01:16:31.077565+00:00",
+   "published": "2026-12-03T21:15:26+00:00",
+   "items": [
+    {
+     "source": "@jcastroracing",
+     "title": "11 años. Primera vez al volante. 🏁",
+     "url": "https://www.instagram.com/reel/DggDwUxxB-L/",
+     "kind": "instagram",
+     "published": "2026-12-03T21:15:26+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ],
+   "scout": {
+    "score": 43,
+    "why": [
+     "bekende rijder"
+    ],
+    "skip": false,
+    "feature": true
+   }
+  },
+  {
    "id": "ac8643292a3fbb3f",
    "title": "Donde nos pongan, ahí estamos. 🇻🇪🏁💨",
    "series": "FD",
@@ -1228,7 +1255,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [],
     "skip": false,
     "feature": false
@@ -1864,7 +1891,7 @@
     }
    ],
    "scout": {
-    "score": 50,
+    "score": 49,
     "why": [
      "evenement",
      "bekende rijder"
@@ -1946,7 +1973,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -2052,7 +2079,7 @@
     }
    ],
    "scout": {
-    "score": 34,
+    "score": 33,
     "why": [
      "nieuwe auto"
     ],
@@ -2079,7 +2106,7 @@
     }
    ],
    "scout": {
-    "score": 47,
+    "score": 46,
     "why": [
      "aankondiging"
     ],
@@ -2417,34 +2444,6 @@
    }
   },
   {
-   "id": "6af3a80af1584113",
-   "title": "#TeamToyota It’s the little things sometimes. Awesome gift from snapon_official and snapon_racing as a formulad retirement memento. Very cool getting things like this from my partners. Thank You #Snap",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-12-02T07:46:31.886484+00:00",
-   "published": "2026-12-01T17:23:41+00:00",
-   "items": [
-    {
-     "source": "@ryantuerck",
-     "title": "#TeamToyota It’s the little things sometimes. Awesome gift from snapon_official and snapon_racing as a formulad retirement memento. Very cool getting things like this from my partners. Thank You #Snap",
-     "url": "https://www.instagram.com/p/DgaghCFmQ7O/",
-     "kind": "instagram",
-     "published": "2026-12-01T17:23:41+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/941928498_18644798575005559_3389246990979555791_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IUeYwlOQ1pEQ7kNvwFfQJtl&_nc_oc=Adry8_LwARzco5AYVEvZ7Zwi-J42_XrGL2NwVPOkblWmTR6DG8ZOufPCgTmxqCmoieM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0N0_E-b9LyPAE_tvYyUDFQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXKEJk2yUWT4KbHhFeYH2UXxi7GRfRcYiHHB1XDG9mi_w&oe=6B15AACA",
-     "media_type": "CAROUSEL_ALBUM"
-    }
-   ],
-   "scout": {
-    "score": 60,
-    "why": [
-     "aankondiging",
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
    "id": "333f96fe64d7f772",
    "title": "Drift 36 codes December 2026",
    "series": "FD + DM",
@@ -2520,8 +2519,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2660,21 +2660,21 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 8,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {

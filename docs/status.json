@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:03:14.794879+00:00",
+ "updated": "2026-12-04T01:16:49.485555+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 854,
@@ -8,7 +8,7 @@
   "posted": 12,
   "music": 2
  },
- "collected": "2026-12-04T01:03:02.087607+00:00",
+ "collected": "2026-12-04T01:16:35.510054+00:00",
  "instagram": true,
  "sources": [
   {
@@ -35,8 +35,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -175,21 +176,21 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 11,
+   "items": 8,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -982,6 +983,23 @@
      "url": "https://www.instagram.com/reel/DggPudivICD/",
      "kind": "instagram",
      "published": "2026-12-03T22:52:53+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ]
+  },
+  {
+   "title": "11 años. Primera vez al volante. 🏁",
+   "series": "FD",
+   "buzz": 1,
+   "published": "2026-12-03T21:15:26+00:00",
+   "items": [
+    {
+     "source": "@jcastroracing",
+     "title": "11 años. Primera vez al volante. 🏁",
+     "url": "https://www.instagram.com/reel/DggDwUxxB-L/",
+     "kind": "instagram",
+     "published": "2026-12-03T21:15:26+00:00",
      "media_url": null,
      "media_type": "VIDEO"
     }
@@ -1868,23 +1886,6 @@
      "published": "2026-12-01T17:30:02+00:00",
      "media_url": null,
      "media_type": "VIDEO"
-    }
-   ]
-  },
-  {
-   "title": "#TeamToyota It’s the little things sometimes. Awesome gift from snapon_official and snapon_racing as a formulad retirement memento. Very cool getting things like this from my partners. Thank You #Snap",
-   "series": "FD",
-   "buzz": 1,
-   "published": "2026-12-01T17:23:41+00:00",
-   "items": [
-    {
-     "source": "@ryantuerck",
-     "title": "#TeamToyota It’s the little things sometimes. Awesome gift from snapon_official and snapon_racing as a formulad retirement memento. Very cool getting things like this from my partners. Thank You #Snap",
-     "url": "https://www.instagram.com/p/DgaghCFmQ7O/",
-     "kind": "instagram",
-     "published": "2026-12-01T17:23:41+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/941928498_18644798575005559_3389246990979555791_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IUeYwlOQ1pEQ7kNvwFfQJtl&_nc_oc=Adry8_LwARzco5AYVEvZ7Zwi-J42_XrGL2NwVPOkblWmTR6DG8ZOufPCgTmxqCmoieM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0N0_E-b9LyPAE_tvYyUDFQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXKEJk2yUWT4KbHhFeYH2UXxi7GRfRcYiHHB1XDG9mi_w&oe=6B15AACA",
-     "media_type": "CAROUSEL_ALBUM"
     }
    ]
   },
