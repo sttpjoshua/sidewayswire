@@ -181,6 +181,20 @@
    "facebook": {
     "followers": 0
    }
+  },
+  "2026-12-04": {
+   "instagram": {
+    "followers": 2,
+    "media": 8,
+    "reach": 368,
+    "views": 455,
+    "profile_views": 4,
+    "accounts_engaged": 5,
+    "total_interactions": 7
+   },
+   "facebook": {
+    "followers": 0
+   }
   }
  },
  "posts": {
@@ -402,8 +416,8 @@
     "Adam LZ"
    ],
    "instagram": {
-    "reach": 252,
-    "views": 293,
+    "reach": 256,
+    "views": 300,
     "likes": 3,
     "comments": 0,
     "shares": 0,
@@ -411,15 +425,53 @@
     "total_interactions": 3
    },
    "facebook": {}
+  },
+  "2026-12-03-a-brand-new-destination-to-kick-things-off-and-a": {
+   "title": "DM 2027 CALENDAR DROPS",
+   "kind": "breaking",
+   "format": "breaking",
+   "posted_at": "2026-12-03T21:31:28.795602+00:00",
+   "score": null,
+   "people": [],
+   "instagram": {
+    "reach": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   },
+   "facebook": {}
+  },
+  "2026-12-03-the-2027-drift-masters-season-will-take-conor-fa": {
+   "title": "CONOR FALVEY JOINS DM 2027",
+   "kind": "breaking",
+   "format": "breaking",
+   "posted_at": "2026-12-03T20:51:16.944654+00:00",
+   "score": null,
+   "people": [
+    "Conor Falvey"
+   ],
+   "instagram": {
+    "reach": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   },
+   "facebook": {}
   }
  },
  "by_format": {
   "breaking": {
-   "posts": 2,
-   "likes": 0.5,
+   "posts": 4,
+   "likes": 0.2,
    "comments": 0.0,
    "shares": 0.0,
-   "engagement": 0.5,
+   "engagement": 0.2,
    "enough": false
   },
   "reel": {
@@ -447,5 +499,5 @@
    "enough": false
   }
  },
- "updated": "2026-12-03T20:32:02.125300+00:00"
+ "updated": "2026-12-04T02:32:02.188937+00:00"
 }

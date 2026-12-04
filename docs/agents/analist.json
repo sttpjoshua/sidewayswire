@@ -4,7 +4,7 @@
  "where": "GitHub, elke dag",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-04T02:16:32.206744+00:00",
+ "updated": "2026-12-04T02:32:15.681128+00:00",
  "note": "",
  "history": [
   {
@@ -33,7 +33,7 @@
   "Instagram: 2 volgers, +0 in 7 dagen."
  ],
  "report": {
-  "gemeten_posts": 6,
+  "gemeten_posts": 8,
   "volgers_instagram": 2,
   "groei_7_dagen": 0,
   "per": {
@@ -52,8 +52,8 @@
     },
     {
      "key": "breaking",
-     "posts": 2,
-     "gem": 0.5,
+     "posts": 4,
+     "gem": 0.2,
      "genoeg": false
     },
     {
@@ -78,8 +78,8 @@
     },
     {
      "key": "breaking",
-     "posts": 2,
-     "gem": 0.5,
+     "posts": 4,
+     "gem": 0.2,
      "genoeg": false
     },
     {
@@ -98,9 +98,9 @@
     },
     {
      "key": "?",
-     "posts": 4,
-     "gem": 0.8,
-     "genoeg": false
+     "posts": 6,
+     "gem": 0.5,
+     "genoeg": true
     }
    ],
    "uur": [
@@ -111,14 +111,14 @@
      "genoeg": false
     },
     {
-     "key": "21:00",
-     "posts": 3,
-     "gem": 1.3,
+     "key": "16:00",
+     "posts": 1,
+     "gem": 1.0,
      "genoeg": false
     },
     {
-     "key": "16:00",
-     "posts": 1,
+     "key": "21:00",
+     "posts": 4,
      "gem": 1.0,
      "genoeg": false
     },
@@ -127,20 +127,26 @@
      "posts": 1,
      "gem": 0.0,
      "genoeg": false
+    },
+    {
+     "key": "22:00",
+     "posts": 1,
+     "gem": 0.0,
+     "genoeg": false
     }
    ],
    "dag": [
-    {
-     "key": "do",
-     "posts": 4,
-     "gem": 1.2,
-     "genoeg": false
-    },
     {
      "key": "wo",
      "posts": 2,
      "gem": 1.0,
      "genoeg": false
+    },
+    {
+     "key": "do",
+     "posts": 6,
+     "gem": 0.8,
+     "genoeg": true
     }
    ]
   },
@@ -152,7 +158,7 @@
     "likes": 3,
     "comments": 0,
     "shares": 0,
-    "reach": 252,
+    "reach": 256,
     "format": "reel",
     "soort": "moment",
     "serie": "formulad",
@@ -218,6 +224,34 @@
   ],
   "zwakste": [
    {
+    "id": "2026-12-03-the-2027-drift-masters-season-will-take-conor-fa",
+    "title": "CONOR FALVEY JOINS DM 2027",
+    "score": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "reach": 0,
+    "format": "breaking",
+    "soort": "breaking",
+    "serie": "?",
+    "uur": "21:00",
+    "dag": "do"
+   },
+   {
+    "id": "2026-12-03-a-brand-new-destination-to-kick-things-off-and-a",
+    "title": "DM 2027 CALENDAR DROPS",
+    "score": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "reach": 0,
+    "format": "breaking",
+    "soort": "breaking",
+    "serie": "?",
+    "uur": "22:00",
+    "dag": "do"
+   },
+   {
     "id": "2026-12-03-so-pumped-for-the-return-of-e-town-next-season-p",
     "title": "BEN HOBSON JOINS E-TOWN",
     "score": 0,
@@ -258,39 +292,11 @@
     "serie": "formulad",
     "uur": "21:00",
     "dag": "wo"
-   },
-   {
-    "id": "2026-11-26-formula-drift-announces-2027-schedule-with-excit",
-    "title": "FD 2027 SCHEDULE IS OUT",
-    "score": 1,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "reach": 2,
-    "format": "breaking",
-    "soort": "breaking",
-    "serie": "?",
-    "uur": "16:00",
-    "dag": "wo"
-   },
-   {
-    "id": "q-20261119-omt-scrapped",
-    "title": "SHOULD ONE MORE TIMES BE SCRAPPED?",
-    "score": 2,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "reach": 2,
-    "format": "debate",
-    "soort": "hook",
-    "serie": "?",
-    "uur": "08:00",
-    "dag": "do"
    }
   ]
  },
  "counts": {
-  "gemeten posts": 6,
+  "gemeten posts": 8,
   "volgers": 2
  }
 }
