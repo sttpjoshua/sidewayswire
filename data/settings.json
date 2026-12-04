@@ -1,8 +1,8 @@
 {
- "podcasts": true,
+ "podcasts": false,
  "podcast_every_days": 2,
  "note": "Joshua 27 nov: podcasts draaien weer mee, met minder voorrang (1 podcastreel per platform per 2 dagen; livestreams en battles eerst)",
- "local_editor": true,
+ "local_editor": false,
  "local_editor_note": "Joshua 19 nov: lokale redactie op de Mac Studio aan (geen credits)",
  "media_public": true,
  "local_editor_quiet": {
@@ -28,5 +28,6 @@
  "youtube_handle": "@sidewayswire",
  "local_editor_turbo_until": "2026-11-30T07:00:00+00:00",
  "local_editor_turbo_note": "Joshua 26 nov: eenmalig inhalen van de week zonder momenten; daarna weer gewone rondes",
- "yt_cookies_browser": "chrome"
+ "yt_cookies_browser": "chrome",
+ "paused_note": "Gepauzeerd 4 dec 2026 door Joshua (posts te slecht). Weer aan: local_editor en podcasts op true, workflows aanzetten, LC_DRY_RUN in run.yml."
 }
