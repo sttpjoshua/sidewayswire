@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:16:27.035218+00:00",
+ "updated": "2026-12-04T07:31:34.138935+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -1123,7 +1123,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "bekende rijder"
     ],
@@ -1569,7 +1569,7 @@
     }
    ],
    "scout": {
-    "score": 52,
+    "score": 51,
     "why": [
      "uitslag"
     ],
@@ -1623,7 +1623,7 @@
     }
    ],
    "scout": {
-    "score": -16,
+    "score": -17,
     "why": [
      "ruis"
     ],
@@ -1677,7 +1677,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "bekende rijder"
     ],
@@ -1704,7 +1704,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "bekende rijder"
     ],
@@ -2051,7 +2051,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [
      "bekende rijder"
     ],
@@ -2133,7 +2133,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "kalender"
     ],
@@ -2614,14 +2614,16 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",

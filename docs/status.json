@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-04T07:16:36.459134+00:00",
+ "updated": "2026-12-04T07:32:08.257133+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 854,
+  "ready": 853,
   "skipped": 76,
   "check": 8,
-  "posted": 13,
+  "posted": 14,
   "music": 2
  },
- "collected": "2026-12-04T07:16:27.035218+00:00",
+ "collected": "2026-12-04T07:31:34.138935+00:00",
  "instagram": true,
  "sources": [
   {
@@ -133,14 +133,16 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -16376,15 +16378,18 @@
   {
    "id": "2026-11-26-conor-and-jack-shanahan-drove-cusco-racing-toyot",
    "kind": "hook",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-04T07:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-04T07:31:38.487816+00:00",
    "caption": "Guest entry, first time in the CUSCO GR Corolla, and a win: Conor Shanahan beat Naoki Nakamura in the wet final of D1GP Round 10 at Tokyo Drift, Odaiba. Brother Jack raced the sister car. 🇮🇪🇯🇵\n\nSource: D1 Grand Prix\n\nPhoto: @formulad",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-7/2026-11-26-conor-and-jack-shanahan-drove-cusco-racing-toyot__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "18377378686243723",
+    "facebook": "122114891409544525"
+   },
    "credit": null,
    "check": null,
    "check_reason": null,
@@ -80607,7 +80612,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 13,
+   "posted": 14,
    "mix": {
     "eigen": 18,
     "toestemming": 0,
