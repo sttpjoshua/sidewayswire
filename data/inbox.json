@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:47:10.563369+00:00",
+ "updated": "2026-12-04T01:03:02.087607+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -943,6 +943,33 @@
    }
   },
   {
+   "id": "ab627ba9b6f4fa95",
+   "title": "\"I think my engine just went…\" Zero oil pressure at Formula Drift Atlanta 😩 Would you have shut it down sooner? 👇 #formuladrift #drifting #enginefailure #oilpressure #racecar",
+   "series": "FD",
+   "buzz": 1,
+   "first_seen": "2026-12-04T01:02:56.000368+00:00",
+   "published": "2026-12-03T23:30:02+00:00",
+   "items": [
+    {
+     "source": "@colletedavis",
+     "title": "\"I think my engine just went…\" Zero oil pressure at Formula Drift Atlanta 😩 Would you have shut it down sooner? 👇 #formuladrift #drifting #enginefailure #oilpressure #racecar",
+     "url": "https://www.instagram.com/reel/DggP6BYITi7/",
+     "kind": "instagram",
+     "published": "2026-12-03T23:30:02+00:00",
+     "media_url": null,
+     "media_type": "VIDEO"
+    }
+   ],
+   "scout": {
+    "score": 45,
+    "why": [
+     "bekende rijder"
+    ],
+    "skip": false,
+    "feature": true
+   }
+  },
+  {
    "id": "fab2679d839f4db2",
    "title": "Out with the old, in with the new Parts Shop Max components!",
    "series": "FD",
@@ -961,7 +988,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [],
     "skip": false,
     "feature": false
@@ -986,7 +1013,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -1013,7 +1040,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "bekende rijder"
     ],
@@ -1226,7 +1253,7 @@
     }
    ],
    "scout": {
-    "score": 27,
+    "score": 26,
     "why": [],
     "skip": false,
     "feature": false
@@ -1251,7 +1278,7 @@
     }
    ],
    "scout": {
-    "score": 42,
+    "score": 41,
     "why": [
      "bekende rijder"
     ],
@@ -1355,7 +1382,7 @@
     }
    ],
    "scout": {
-    "score": 56,
+    "score": 55,
     "why": [
      "aankondiging"
     ],
@@ -1675,7 +1702,7 @@
     }
    ],
    "scout": {
-    "score": 50,
+    "score": 49,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1703,7 +1730,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "bekende rijder"
     ],
@@ -1865,7 +1892,7 @@
     }
    ],
    "scout": {
-    "score": 33,
+    "score": 32,
     "why": [
      "kalender"
     ],
@@ -1973,7 +2000,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "kalender"
     ],
@@ -2000,7 +2027,7 @@
     }
    ],
    "scout": {
-    "score": 11,
+    "score": 10,
     "why": [],
     "skip": true,
     "feature": false
@@ -2418,31 +2445,6 @@
    }
   },
   {
-   "id": "cf18eb9321f03100",
-   "title": "The countdown is on! 🔥⁠",
-   "series": "DM",
-   "buzz": 1,
-   "first_seen": "2026-12-02T07:46:27.123621+00:00",
-   "published": "2026-12-01T14:28:05+00:00",
-   "items": [
-    {
-     "source": "@driftmasters.gp",
-     "title": "The countdown is on! 🔥⁠",
-     "url": "https://www.instagram.com/reel/DgaME5Wo7mj/",
-     "kind": "instagram",
-     "published": "2026-12-01T14:28:05+00:00",
-     "media_url": null,
-     "media_type": "VIDEO"
-    }
-   ],
-   "scout": {
-    "score": 10,
-    "why": [],
-    "skip": true,
-    "feature": false
-   }
-  },
-  {
    "id": "333f96fe64d7f772",
    "title": "Drift 36 codes December 2026",
    "series": "FD + DM",
@@ -2518,9 +2520,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
-   "ok": true,
-   "items": 7,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%20when%3A14d&hl="
   },
   {
    "source": "Google News",
@@ -2659,21 +2660,21 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 8,
+   "items": 11,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "how": "feed"
   },
   {
