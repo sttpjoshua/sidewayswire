@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:39:46.721168+00:00",
+ "updated": "2026-12-04T03:46:19.667904+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -1252,7 +1252,7 @@
     }
    ],
    "scout": {
-    "score": 62,
+    "score": 61,
     "why": [
      "evenement",
      "bekende rijder"
@@ -1731,7 +1731,7 @@
     }
    ],
    "scout": {
-    "score": 16,
+    "score": 15,
     "why": [],
     "skip": false,
     "feature": false
@@ -1756,7 +1756,7 @@
     }
    ],
    "scout": {
-    "score": 14,
+    "score": 13,
     "why": [],
     "skip": true,
     "feature": false
@@ -2510,14 +2510,14 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2649,9 +2649,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Conor Shanahan\" OR \"Jack Shanahan\" OR \"Piotr Wiecek\" OR \"Pawel Korpulinski\" OR \"Duane McKeever\"",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Conor%20Shanahan%22%20OR%20%22Jack%"
   },
   {
    "source": "Google News",
