@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-04T06:16:43.934376+00:00",
+ "updated": "2026-12-04T06:32:05.822210+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
-  "ready": 855,
+  "ready": 854,
   "skipped": 76,
   "check": 8,
-  "posted": 12,
+  "posted": 13,
   "music": 2
  },
- "collected": "2026-12-04T06:16:34.549885+00:00",
+ "collected": "2026-12-04T06:31:38.327756+00:00",
  "instagram": true,
  "sources": [
   {
@@ -28,9 +28,8 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 5,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
@@ -140,9 +139,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 4,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
@@ -161,8 +159,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
+   "ok": true,
+   "items": 0,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -181,16 +180,14 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22guest%20entry%22%20OR%20%22"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
   },
   {
    "source": "Google News",
@@ -209,9 +206,8 @@
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\" 2027 approved drivers OR \"driver list\" OR lineup OR \"full season\" OR rookie",
-   "ok": true,
-   "items": 3,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Formula%20Drift%22%202027%20approve"
   },
   {
    "source": "Google News",
@@ -16453,15 +16449,18 @@
   {
    "id": "2026-12-04-drift-masters-2027-calendar-revealed",
    "kind": "breaking",
-   "status": "ready",
+   "status": "posted",
    "post_at": "2026-12-04T06:30:00+00:00",
-   "posted_at": null,
+   "posted_at": "2026-12-04T06:31:42.613680+00:00",
    "caption": "Excitement is building as the Drift Masters 2027 calendar is revealed. What events are you most looking forward to?\n\nSource: Drift Masters",
    "media": [
     "https://github.com/sttpjoshua/sidewayswire-media/releases/download/media-3/2026-12-04-drift-masters-2027-calendar-revealed__1.png"
    ],
    "problems": [],
-   "results": null,
+   "results": {
+    "instagram": "18149325205571695",
+    "facebook": "122114880033544525"
+   },
    "credit": null,
    "check": false,
    "check_reason": "",
@@ -80605,7 +80604,7 @@
    "tt": null,
    "total": 2,
    "weeks": 0,
-   "posted": 12,
+   "posted": 13,
    "mix": {
     "eigen": 18,
     "toestemming": 0,
