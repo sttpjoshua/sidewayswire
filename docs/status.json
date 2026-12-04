@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-04T07:32:08.257133+00:00",
+ "updated": "2026-12-04T07:45:41.583888+00:00",
  "media_repo": "sttpjoshua/sidewayswire-media",
  "counts": {
   "ready": 853,
   "skipped": 76,
-  "check": 8,
+  "check": 7,
   "posted": 14,
-  "music": 2
+  "music": 2,
+  "draft": 1
  },
  "collected": "2026-12-04T07:31:34.138935+00:00",
  "instagram": true,
@@ -16528,7 +16529,7 @@
   {
    "id": "2026-12-04-driver-card-pawe-korpuli-ski",
    "kind": "card",
-   "status": "check",
+   "status": "draft",
    "post_at": null,
    "posted_at": null,
    "caption": "Driver Card #2: Paweł Korpuliński 🃏\n\nDrift Masters 2026: 1st in the championship, 509 points, 2 wins, 3 podiums.\n\nCollect them all. Who should be next? 👇\n\n#driftmasters #dmgp #drifting #sidewayswire",
@@ -16538,8 +16539,8 @@
    "problems": [],
    "results": null,
    "credit": null,
-   "check": true,
-   "check_reason": "nieuw format Driver Card: kloppen de cijfers?",
+   "check": false,
+   "check_reason": "",
    "source": null,
    "platforms": [
     "instagram",

@@ -4,137 +4,131 @@
  "where": "Claude, elke ochtend 08:41",
  "state": "aandacht",
  "doing": null,
- "updated": "2026-12-03T07:46:52.273762+00:00",
+ "updated": "2026-12-04T07:45:41.416863+00:00",
  "note": "Probeer opnieuw wat er fout ging",
- "briefing": "Het systeem draait: alle GitHub-runs gelukt, posten is sinds 2 december live (vanochtend 08:30 de debatpost over OMT), de Mac is wakker, maar video-sources zit vol (1000 van 1000) en 1627 clips wachten op video.\nAfgelopen nacht: battle maakte 90 momenten uit 3 FD-compilaties, podcast 849 momenten uit 107 vlogs, nieuws en community niets. Sterkst: de split van de FD-finale in Seattle (Shanahan tegen Aasbo), Deane over 'geen voorgrip' in Vegas en het Head to head Conor tegen Jack Shanahan. Zwak: 0 splits, 36 van 90 battlemomenten zonder namen, en de podcastmomenten zijn bijna allemaal 'Stay tuned' zonder people.\nVandaag: 12:30 split Shanahan tegen Aasbo (Facebook, TikTok), 17:30 podcastclip 'no smoking' van het Long Beach-podium, 20:30 de vraagpost FD of DM op Facebook.\nWeekplan: tot en met 7 december 15 reels tegen 11 beeldposts op Instagram en Facebook (58 procent reels, plan 50), nog geen nieuws of breaking, en 11 splits tegen 4 gewone battleclips. Bijgestuurd: de nieuwsredacteur kwam nooit aan de beurt omdat de momenten zijn hele tijd opaten; dat heb ik gerepareerd (nieuws gaat nu eerst, max 8 verhalen per ronde) en hij krijgt de lege beeldslots van 6 tot 9 december. Battle: alleen volledige races, beide namen of overslaan. Podcast gepauzeerd. 3 nieuwe formatposts goedgekeurd (Head to head, Stat of the week, Question of the week), 0 afgekeurd. Zie de keuzes hieronder.",
+ "briefing": "Het systeem draait: alle GitHub-runs van de afgelopen 24 uur gelukt, er wordt gepost en de Mac is om 08:31 gezien, maar video-sources zit nog steeds vol (1000 van 1000) en 1627 momenten wachten op video.\nAfgelopen nacht: de nieuwsredacteur maakte 6 posts (5 gingen meteen live als breaking), battle en podcast niets (battle heeft geen nieuwe streams om te lezen, podcast staat uit). Sterkst: Conor Falvey naar Drift Masters 2027, Ben Hobson terug bij E-Town. Zwak: de DM 2027-kalender ging twee keer de deur uit (gisteren 22:20 en vanochtend 07:30) en de captions noemen geen data of plekken.\nVandaag: 12:30 split Deane tegen Field (Facebook, TikTok), 17:30 podcastclip 'How he pitched Matt Field' (Instagram, Facebook) en de split All Irish Battle (TikTok), 20:30 DM 2026: every round winner (Facebook). Vanochtend al live: DM 2027-kalender en Conor Shanahan wint in Japan.\nWeekplan: van de beeldslots 1 tot 7 december zijn 14 van 44 reels (32 procent, plan 50) en 12 breaking (plan 10 procent); van 6 tot 9 december staan 13 beeldslots op Instagram en Facebook nog leeg. Bijgestuurd: nieuws krijgt de lege slots, één post per verhaal, feiten uit de bron in de caption en breaking alleen bij een eerste aankondiging. 1 post goedgekeurd (Driver Card #2 Korpuliński, cijfers gecheckt tegen het archief), 0 afgekeurd. Zie de keuzes hieronder.",
  "counts": {
-  "goedgekeurd": 3,
+  "goedgekeurd": 1,
   "afgekeurd": 0,
-  "bijgestuurd": 3,
+  "bijgestuurd": 1,
   "problemen": 4
  },
  "problems": [
   {
    "id": "opslag-vol",
    "agent": "battle",
-   "text": "video-sources staat op 1000 van 1000 bestanden en het opruimen vindt niets ongebruikts: alle 1000 horen bij klaarstaande clips, en 1627 momenten wachten op video.",
-   "why": "Zolang dit vol zit maakt de Mac geen nieuwe clips, ook niet van sterke splits of Sean Booth-battles.",
+   "text": "video-sources staat al sinds 2 december op 1000 van 1000; 825 van die bestanden horen bij clips die al klaar zijn, maar het opruimen bewaart ze en de Mac zou ze anders opnieuw downloaden.",
+   "why": "Zolang het vol is komen er geen nieuwe streams of clips bij: de battle-redacteur heeft sinds 2 december niets te lezen en 1627 momenten blijven wachten.",
    "options": [
     {
-     "label": "PODCASTS UIT",
-     "hint": "Er komen geen nieuwe podcast- en vlogmomenten meer bij, zodat de wachtrij niet verder groeit.",
+     "label": "LAAT DE HOOFDREDACTEUR HET BOUWEN",
+     "hint": "Morgenochtend pas ik het opruimen en de Mac-helper aan zodat bronvideo's van klare clips worden vrijgegeven, getest, en meld ik het resultaat.",
+     "do": "agent_note",
+     "agent": "hoofdredacteur",
+     "note": "Bouw dat bronvideo's van clips die al gerenderd zijn worden opgeruimd (lc/prune.py) en dat de Mac-helper die niet opnieuw downloadt; test het en zet het live."
+    },
+    {
+     "label": "BEKIJK HET SYSTEEM",
+     "hint": "Je ziet op de systeempagina de opslag en wat er wacht, en beslist zelf.",
+     "do": "open",
+     "to": "#systeem"
+    },
+    {
+     "label": "PODCASTS UIT OP DE MAC",
+     "hint": "De Mac haalt dan alleen nog streamvideo's; het maakt geen ruimte vrij maar houdt de wachtrij kleiner.",
      "do": "setting",
      "key": "podcasts",
      "value": false
-    },
-    {
-     "label": "ZWAKKE CLIPS AFKEUREN",
-     "hint": "Jij keurt zwakke klare clips af; hun bronbestand wordt na 2 dagen opgeruimd en maakt plek.",
-     "do": "open",
-     "to": "#beoordelen"
-    },
-    {
-     "label": "TWEEDE OPSLAG LATEN BOUWEN",
-     "hint": "De hoofdredacteur bouwt morgen een tweede release (video-sources-2) zodat de Mac verder kan; dit is een grotere codewijziging.",
-     "do": "agent_note",
-     "agent": "hoofdredacteur",
-     "note": "Bouw een tweede opslag (video-sources-2) zodat de Mac verder kan als video-sources vol is, en test het."
     }
    ]
   },
   {
-   "id": "podcast-pauze",
-   "agent": "podcast",
-   "text": "Ik heb de podcast-redacteur gepauzeerd: hij maakte vannacht 849 momenten uit 107 vlogs, bijna allemaal zonder people en met captions als 'Stay tuned', ondanks zijn instructie.",
-   "why": "Zulke momenten worden zwakke posts zonder tags en vullen de volle opslag nog verder.",
+   "id": "experiment-splits",
+   "agent": "battle",
+   "text": "Alle 22 battleclips die tot 13 december op Instagram en Facebook gepland staan zijn split-screens; er staat geen enkele gewone battleclip in.",
+   "why": "Experiment 1 van het weekplan (split tegenover gewone battleclip, 5 van elk) kan zo niet gemeten worden.",
    "options": [
     {
-     "label": "GEPAUZEERD LATEN",
-     "hint": "De Mac-tijd gaat naar battle en nieuws; podcasts liggen stil tot jij hem aanzet.",
+     "label": "ZELF 5 GEWONE BATTLES INPLANNEN",
+     "hint": "Je wisselt op de planning 5 splits om voor gewone battleclips (er liggen er genoeg klaar).",
+     "do": "open",
+     "to": "#planning"
+    },
+    {
+     "label": "BEKIJK HET WEEKPLAN",
+     "hint": "Je laat het experiment vallen of schuift het op bij de strateeg.",
      "do": "open",
      "to": "#agents"
-    },
-    {
-     "label": "WEER AANZETTEN",
-     "hint": "De podcast-redacteur gaat vanavond verder met zijn huidige instructie.",
-     "do": "agent_toggle",
-     "agent": "podcast",
-     "on": true
-    },
-    {
-     "label": "ALLEEN ECHTE PODCASTS",
-     "hint": "Hij krijgt de instructie vlogs over te slaan en alleen momenten met een benoemde spreker te maken.",
-     "do": "agent_note",
-     "agent": "podcast",
-     "note": "Skip vlogs and practice diaries. Only real podcast episodes, at most 5 moments each, and only moments where you can name every speaker in people. Never write 'Stay tuned' or describe the clip."
-    }
-   ]
-  },
-  {
-   "id": "namen-battle",
-   "agent": "battle",
-   "text": "De battle-redacteur las vannacht alleen compilaties (Wildest Runs 2025 en 2026, Shoreline Showdown): 0 splits, 36 van 90 momenten zonder namen en foute namen (James Dean, Ryan Littoral, Daniel Stuckey).",
-   "why": "Voor het split-experiment en jouw Sean Booth-voorrang hebben we volledige races nodig, geen highlights.",
-   "options": [
-    {
-     "label": "RACES VOORRANG",
-     "hint": "Volledige FD-rondes en Top 16 gaan voor, met Sean Booth bovenaan zoals jij wilde.",
-     "do": "priority",
-     "first": [
-      "Sean Booth",
-      "fd2026r1",
-      "fd2026r2",
-      "fd2026r3",
-      "fd2026r4",
-      "fd2026r5",
-      "fd2026r6",
-      "fd2026r7",
-      "fd2026r8",
-      "Top 16",
-      "Top 32",
-      "drift masters"
-     ],
-     "why": "Jouw Sean Booth-voorrang plus volledige races eerst, want alleen daaruit komen splits met beide namen."
-    },
-    {
-     "label": "NAMEN NAKIJKEN",
-     "hint": "Jij loopt de momenten zonder of met foute namen na op de tagspagina.",
-     "do": "open",
-     "to": "#tags"
-    },
-    {
-     "label": "BATTLE PAUZEREN",
-     "hint": "Er komen geen nieuwe battlemomenten tot de opslag weer ruimte heeft.",
-     "do": "agent_toggle",
-     "agent": "battle",
-     "on": false
     }
    ]
   },
   {
    "id": "wachten-op-jou",
    "agent": "nieuws",
-   "text": "5 nieuwsposts wachten sinds 17 november op een foto (Sobakiri D1GP-kampioen, Cirba FIA IDC, Car Park Drift Jeddah, Jack Shanahan in China, boek van Vaughn Gittin Jr.).",
-   "why": "Het nieuws veroudert en de beeldslots op Facebook zijn op 6 tot 9 december nog leeg.",
+   "text": "7 posts wachten op jou: 5 nieuwsposts sinds 17 november op een foto (Sobakiri, Čirba, Jeddah, Jack Shanahan in China, boek Vaughn Gittin Jr.) en 2 nieuwe liveries zonder foto (Matt Field, Matt Shulman).",
+   "why": "Hoe langer ze liggen hoe ouder het nieuws, en de beeldslots van 6 tot 9 december zijn nog leeg.",
    "options": [
     {
-     "label": "FOTO'S TOEVOEGEN",
-     "hint": "Jij voegt een foto toe en ze gaan de planning in.",
+     "label": "NU BEOORDELEN",
+     "hint": "Voeg een foto toe of sla ze over.",
      "do": "open",
      "to": "#beoordelen"
     },
     {
-     "label": "ALS TEKSTKAART",
-     "hint": "De nieuwsredacteur maakt ze opnieuw als typografische kaart zonder foto.",
+     "label": "NIEUWS ZONDER FOTO LATEN MAKEN",
+     "hint": "De nieuwsredacteur maakt van de oudere verhalen typografische kaarten zonder foto; de liveries blijven bij jou.",
      "do": "agent_note",
      "agent": "nieuws",
-     "note": "Remake the 5 news posts waiting for a photo since 17 November (Sobakiri, Cirba, Car Park Drift Jeddah, Jack Shanahan China, Vaughn Gittin Jr. book) as news_text cards without a photo, facts only from the source."
+     "note": "For stories waiting on a photo (Sobakiri D1GP title, Cirba FIA IDC, Car Park Drift Jeddah, Jack Shanahan in China, the Vaughn Gittin Jr. book) make a news_text card without a photo instead, with a large backdrop word. One card per story, facts from the source only."
+    }
+   ]
+  },
+  {
+   "id": "podcast-pauze",
+   "agent": "podcast",
+   "text": "De podcast-redacteur staat sinds 3 december uit, na 849 zwakke momenten in één nacht.",
+   "why": "Er komen geen nieuwe podcastclips bij; er liggen er nog genoeg klaar, dus haast is er niet.",
+   "options": [
+    {
+     "label": "UIT LATEN",
+     "hint": "Er gebeurt niets; ik kijk elke ochtend of er weer ruimte en reden is.",
+     "do": "open",
+     "to": "#agents"
+    },
+    {
+     "label": "WEER AAN, STRENGER",
+     "hint": "Hij gaat weer aan met de instructie: maximaal 5 momenten per aflevering, altijd people.",
+     "do": "agent_toggle",
+     "agent": "podcast",
+     "on": true
     }
    ]
   }
  ],
  "errors": [],
  "history": [
+  {
+   "at": "2026-12-04T07:45:41.416863+00:00",
+   "text": "Controle: alle GitHub-runs van 24 uur gelukt, Mac (versie 22) om 08:31 gezien, sleutels ok (YouTube nog niet gekoppeld)."
+  },
+  {
+   "at": "2026-12-04T07:45:41.416863+00:00",
+   "text": "Jouw opdracht opnieuw geprobeerd: video-sources is nog vol; 825 bestanden horen bij klare clips, maar vrijgeven vraagt ook een wijziging op de Mac, daarom als keuze voorgelegd."
+  },
+  {
+   "at": "2026-12-04T07:45:41.416863+00:00",
+   "text": "Gezien: de DM 2027-kalender is twee keer gepost.",
+   "ref": "2026-12-04-drift-masters-2027-calendar-revealed"
+  },
+  {
+   "at": "2026-12-04T07:45:41.416863+00:00",
+   "text": "Nieuws bijgestuurd: lege beeldslots 6 tot 9 december, één post per verhaal, feiten in de caption."
+  },
+  {
+   "at": "2026-12-04T07:45:41.416863+00:00",
+   "text": "Goedgekeurd: Driver Card #2 Korpuliński (cijfers gecheckt tegen het archief).",
+   "ref": "2026-12-04-driver-card-pawe-korpuli-ski"
+  },
   {
    "at": "2026-12-03T07:46:52.273762+00:00",
    "text": "Controle: alle GitHub-runs van 24 uur gelukt, posten is live, Mac (versie 22) om 08:38 gezien, sleutels ok (YouTube nog niet gekoppeld)."
@@ -218,26 +212,6 @@
   {
    "at": "2026-11-30T07:46:48.693976+00:00",
    "text": "Controle: alle GitHub-runs gelukt, sleutels ok, Mac wakker maar video-sources vol (1000 van 1000)."
-  },
-  {
-   "at": "2026-11-30T07:46:48.693976+00:00",
-   "text": "Jouw opdracht opnieuw geprobeerd: de Mac bleef na het vollopen downloaden, daardoor kwamen de redacteuren niet aan de beurt."
-  },
-  {
-   "at": "2026-11-30T07:46:48.693976+00:00",
-   "text": "Mac-helper versie 22: stopt met downloaden zodra de opslag vol raakt of GitHub weigert (422)."
-  },
-  {
-   "at": "2026-11-30T07:46:48.693976+00:00",
-   "text": "Battle bijgestuurd: split-battles en finales 2026 eerst, ook losse battleclips voor de test."
-  },
-  {
-   "at": "2026-11-30T07:46:48.693976+00:00",
-   "text": "Nieuws bijgestuurd: DM- en FD-2027-nieuws als breaking, één kop- of nieuwskaart per dag."
-  },
-  {
-   "at": "2026-11-30T07:46:48.693976+00:00",
-   "text": "Community bijgestuurd: op elke reactie antwoorden met een vervolgvraag."
   }
  ]
 }
