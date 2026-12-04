@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:46:23.993678+00:00",
+ "updated": "2026-12-04T03:01:58.708506+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -1042,7 +1042,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [],
     "skip": false,
     "feature": false
@@ -1067,7 +1067,7 @@
     }
    ],
    "scout": {
-    "score": 44,
+    "score": 43,
     "why": [
      "bekende rijder"
     ],
@@ -1146,7 +1146,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "bekende rijder"
     ],
@@ -1359,7 +1359,7 @@
     }
    ],
    "scout": {
-    "score": 26,
+    "score": 25,
     "why": [],
     "skip": false,
     "feature": false
@@ -1384,7 +1384,7 @@
     }
    ],
    "scout": {
-    "score": 41,
+    "score": 40,
     "why": [
      "bekende rijder"
     ],
@@ -1488,7 +1488,7 @@
     }
    ],
    "scout": {
-    "score": 55,
+    "score": 54,
     "why": [
      "aankondiging"
     ],
@@ -1808,7 +1808,7 @@
     }
    ],
    "scout": {
-    "score": 49,
+    "score": 48,
     "why": [
      "kalender",
      "bekende rijder"
@@ -1836,7 +1836,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -1998,7 +1998,7 @@
     }
    ],
    "scout": {
-    "score": 32,
+    "score": 31,
     "why": [
      "kalender"
     ],
@@ -2106,7 +2106,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "kalender"
     ],
@@ -2133,7 +2133,7 @@
     }
    ],
    "scout": {
-    "score": 10,
+    "score": 9,
     "why": [],
     "skip": true,
     "feature": false
@@ -2509,15 +2509,14 @@
   {
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
-   "ok": true,
-   "items": 6,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adrifted.com%20when%3A14d&hl=en-"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2621,8 +2620,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
+   "ok": true,
+   "items": 4,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2656,7 +2656,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 12,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -2670,15 +2670,14 @@
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:site:d1gp.co.jp OR \"D1GP\" Shanahan OR Deane OR Aasbo OR guest",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ad1gp.co.jp%20OR%20%22D1GP%22%20"
   },
   {
    "source": "Red Bull",
@@ -2704,8 +2703,9 @@
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\" 2027 drivers OR announced OR returns OR joins",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Drift%20Masters%22%202027%20drivers"
+   "ok": true,
+   "items": 2,
+   "how": "feed"
   }
  ],
  "instagram": true
