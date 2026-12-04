@@ -4,9 +4,13 @@
  "where": "GitHub, elke dag",
  "state": "wacht",
  "doing": null,
- "updated": "2026-12-04T08:31:39.486165+00:00",
+ "updated": "2026-12-04T08:43:32.557545+00:00",
  "note": "",
  "history": [
+  {
+   "at": "2026-12-04T08:43:32.526442+00:00",
+   "text": "Beste post: NO SMOKING AT A DRIFT EVENT (4 punten)."
+  },
   {
    "at": "2026-12-03T20:32:15.095944+00:00",
    "text": "Beste post: NO SMOKING AT A DRIFT EVENT (3 punten)."
@@ -29,11 +33,11 @@
   }
  ],
  "summary": [
-  "Beste post: NO SMOKING AT A DRIFT EVENT (3 punten).",
+  "Beste post: NO SMOKING AT A DRIFT EVENT (4 punten).",
   "Instagram: 2 volgers, +0 in 7 dagen."
  ],
  "report": {
-  "gemeten_posts": 8,
+  "gemeten_posts": 10,
   "volgers_instagram": 2,
   "groei_7_dagen": 0,
   "per": {
@@ -41,7 +45,7 @@
     {
      "key": "reel",
      "posts": 2,
-     "gem": 2.0,
+     "gem": 2.5,
      "genoeg": false
     },
     {
@@ -52,8 +56,14 @@
     },
     {
      "key": "breaking",
-     "posts": 4,
+     "posts": 5,
      "gem": 0.2,
+     "genoeg": true
+    },
+    {
+     "key": "winner",
+     "posts": 1,
+     "gem": 0.0,
      "genoeg": false
     },
     {
@@ -67,20 +77,20 @@
     {
      "key": "moment",
      "posts": 2,
-     "gem": 2.0,
+     "gem": 2.5,
      "genoeg": false
     },
     {
      "key": "hook",
-     "posts": 1,
-     "gem": 2.0,
+     "posts": 2,
+     "gem": 1.0,
      "genoeg": false
     },
     {
      "key": "breaking",
-     "posts": 4,
+     "posts": 5,
      "gem": 0.2,
-     "genoeg": false
+     "genoeg": true
     },
     {
      "key": "h2h",
@@ -93,32 +103,32 @@
     {
      "key": "formulad",
      "posts": 2,
-     "gem": 2.0,
+     "gem": 2.5,
      "genoeg": false
     },
     {
      "key": "?",
-     "posts": 6,
-     "gem": 0.5,
+     "posts": 8,
+     "gem": 0.4,
      "genoeg": true
     }
    ],
    "uur": [
     {
+     "key": "21:00",
+     "posts": 4,
+     "gem": 1.2,
+     "genoeg": false
+    },
+    {
      "key": "08:00",
-     "posts": 1,
-     "gem": 2.0,
+     "posts": 2,
+     "gem": 1.0,
      "genoeg": false
     },
     {
      "key": "16:00",
      "posts": 1,
-     "gem": 1.0,
-     "genoeg": false
-    },
-    {
-     "key": "21:00",
-     "posts": 4,
      "gem": 1.0,
      "genoeg": false
     },
@@ -130,6 +140,12 @@
     },
     {
      "key": "22:00",
+     "posts": 1,
+     "gem": 0.0,
+     "genoeg": false
+    },
+    {
+     "key": "07:00",
      "posts": 1,
      "gem": 0.0,
      "genoeg": false
@@ -145,8 +161,14 @@
     {
      "key": "do",
      "posts": 6,
-     "gem": 0.8,
+     "gem": 1.0,
      "genoeg": true
+    },
+    {
+     "key": "vr",
+     "posts": 2,
+     "gem": 0.0,
+     "genoeg": false
     }
    ]
   },
@@ -154,11 +176,11 @@
    {
     "id": "pod-5687ca1c5a65-2",
     "title": "NO SMOKING AT A DRIFT EVENT",
-    "score": 3,
-    "likes": 3,
+    "score": 4,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
-    "reach": 256,
+    "reach": 259,
     "format": "reel",
     "soort": "moment",
     "serie": "formulad",
@@ -200,7 +222,7 @@
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "reach": 122,
+    "reach": 124,
     "format": "reel",
     "soort": "moment",
     "serie": "formulad",
@@ -208,21 +230,35 @@
     "dag": "wo"
    },
    {
-    "id": "2026-12-03-head-to-head",
-    "title": "HEAD TO HEAD · CONOR SHANAHAN VS JACK SHANAHAN",
+    "id": "2026-11-26-conor-and-jack-shanahan-drove-cusco-racing-toyot",
+    "title": "CONOR SHANAHAN WINS IN JAPAN",
     "score": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "reach": 1,
-    "format": "h2h",
-    "soort": "h2h",
+    "reach": 0,
+    "format": "winner",
+    "soort": "hook",
     "serie": "?",
-    "uur": "19:00",
-    "dag": "do"
+    "uur": "08:00",
+    "dag": "vr"
    }
   ],
   "zwakste": [
+   {
+    "id": "2026-12-04-drift-masters-2027-calendar-revealed",
+    "title": "DRIFT MASTERS 2027 CALENDAR REVEALED!",
+    "score": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "reach": 0,
+    "format": "breaking",
+    "soort": "breaking",
+    "serie": "?",
+    "uur": "07:00",
+    "dag": "vr"
+   },
    {
     "id": "2026-12-03-the-2027-drift-masters-season-will-take-conor-fa",
     "title": "CONOR FALVEY JOINS DM 2027",
@@ -278,25 +314,11 @@
     "serie": "?",
     "uur": "19:00",
     "dag": "do"
-   },
-   {
-    "id": "pod-5687ca1c5a65-0",
-    "title": "ADAM LZ GOES FULL IRISH",
-    "score": 1,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "reach": 122,
-    "format": "reel",
-    "soort": "moment",
-    "serie": "formulad",
-    "uur": "21:00",
-    "dag": "wo"
    }
   ]
  },
  "counts": {
-  "gemeten posts": 8,
+  "gemeten posts": 10,
   "volgers": 2
  }
 }
