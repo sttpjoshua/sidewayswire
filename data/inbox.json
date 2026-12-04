@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:16:13.703071+00:00",
+ "updated": "2026-12-04T08:31:27.553210+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -1202,7 +1202,7 @@
     }
    ],
    "scout": {
-    "score": 24,
+    "score": 23,
     "why": [],
     "skip": false,
     "feature": false
@@ -1281,7 +1281,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -1308,7 +1308,7 @@
     }
    ],
    "scout": {
-    "score": 40,
+    "score": 39,
     "why": [
      "bekende rijder"
     ],
@@ -1544,7 +1544,7 @@
     }
    ],
    "scout": {
-    "score": 23,
+    "score": 22,
     "why": [],
     "skip": false,
     "feature": false
@@ -1758,7 +1758,7 @@
     }
    ],
    "scout": {
-    "score": 29,
+    "score": 28,
     "why": [
      "bekende rijder"
     ],
@@ -1971,7 +1971,7 @@
     }
    ],
    "scout": {
-    "score": 28,
+    "score": 27,
     "why": [
      "bekende rijder"
     ],
@@ -2517,7 +2517,7 @@
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
@@ -2614,9 +2614,8 @@
   {
    "source": "Speedhunters",
    "url": "gnews:site:speedhunters.com drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aspeedhunters.com%20drift%20when"
   },
   {
    "source": "Google News",
@@ -2628,8 +2627,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift driver signs OR joins OR \"switches to\" OR announces 2027",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20driver%20signs%20OR%20joins%20"
+   "ok": true,
+   "items": 3,
+   "how": "feed"
   },
   {
    "source": "Google News",
@@ -2656,7 +2656,7 @@
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
    "ok": true,
-   "items": 8,
+   "items": 12,
    "how": "feed"
   },
   {
@@ -2669,8 +2669,9 @@
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%202027%20season%20OR%20calendar%"
+   "ok": true,
+   "items": 7,
+   "how": "feed"
   },
   {
    "source": "Google News",
