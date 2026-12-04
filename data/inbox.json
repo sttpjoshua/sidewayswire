@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:17:24.689521+00:00",
+ "updated": "2026-12-04T05:31:30.275755+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -1123,7 +1123,7 @@
     }
    ],
    "scout": {
-    "score": 43,
+    "score": 42,
     "why": [
      "bekende rijder"
     ],
@@ -1569,7 +1569,7 @@
     }
    ],
    "scout": {
-    "score": 53,
+    "score": 52,
     "why": [
      "uitslag"
     ],
@@ -1623,7 +1623,7 @@
     }
    ],
    "scout": {
-    "score": -15,
+    "score": -16,
     "why": [
      "ruis"
     ],
@@ -1677,7 +1677,7 @@
     }
    ],
    "scout": {
-    "score": 32,
+    "score": 31,
     "why": [
      "bekende rijder"
     ],
@@ -1704,7 +1704,7 @@
     }
    ],
    "scout": {
-    "score": 31,
+    "score": 30,
     "why": [
      "bekende rijder"
     ],
@@ -2051,7 +2051,7 @@
     }
    ],
    "scout": {
-    "score": 28,
+    "score": 27,
     "why": [
      "bekende rijder"
     ],
@@ -2133,7 +2133,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "kalender"
     ],
@@ -2510,21 +2510,21 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Drift Masters\"",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "how": "feed"
   },
   {
@@ -2684,9 +2684,8 @@
   {
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
-   "ok": true,
-   "items": 4,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aredbull.com%20drift%20when%3A14"
   },
   {
    "source": "Google News",
