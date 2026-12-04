@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:16:35.510054+00:00",
+ "updated": "2026-12-04T01:31:30.448547+00:00",
  "stories": [
   {
    "id": "3d2cd01116a64031",
@@ -961,7 +961,7 @@
     }
    ],
    "scout": {
-    "score": 45,
+    "score": 44,
     "why": [
      "bekende rijder"
     ],
@@ -1019,6 +1019,31 @@
     ],
     "skip": false,
     "feature": true
+   }
+  },
+  {
+   "id": "127108d192fc3d6f",
+   "title": "Best Police Games",
+   "series": "FD + DM",
+   "buzz": 1,
+   "first_seen": "2026-12-04T01:31:16.252629+00:00",
+   "published": "2026-12-03T22:23:34+00:00",
+   "items": [
+    {
+     "source": "Drifted.com",
+     "title": "Best Police Games",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpRnAyRnhhamxaaGNzYUJyOFRlTk1fV2xrOVF0MGNISFUwZUJBaDJvTUpGNTNibF90TGllaV9hM19WS1VvVk55cjNWalpqYXE0eDR0bVFqTlRJZjdMVU8wR2FVWlVNWVU?oc=5",
+     "kind": "article",
+     "published": "2026-12-03T22:23:34+00:00",
+     "media_url": null,
+     "media_type": null
+    }
+   ],
+   "scout": {
+    "score": 27,
+    "why": [],
+    "skip": false,
+    "feature": false
    }
   },
   {
@@ -1382,7 +1407,7 @@
     }
    ],
    "scout": {
-    "score": 55,
+    "score": 54,
     "why": [
      "uitslag"
     ],
@@ -1436,7 +1461,7 @@
     }
    ],
    "scout": {
-    "score": -13,
+    "score": -14,
     "why": [
      "ruis"
     ],
@@ -1490,7 +1515,7 @@
     }
    ],
    "scout": {
-    "score": 34,
+    "score": 33,
     "why": [
      "bekende rijder"
     ],
@@ -1517,7 +1542,7 @@
     }
    ],
    "scout": {
-    "score": 33,
+    "score": 32,
     "why": [
      "bekende rijder"
     ],
@@ -1864,7 +1889,7 @@
     }
    ],
    "scout": {
-    "score": 30,
+    "score": 29,
     "why": [
      "bekende rijder"
     ],
@@ -1946,7 +1971,7 @@
     }
    ],
    "scout": {
-    "score": 32,
+    "score": 31,
     "why": [
      "kalender"
     ],
@@ -2135,34 +2160,6 @@
    "scout": {
     "score": 25,
     "why": [
-     "bekende rijder"
-    ],
-    "skip": false,
-    "feature": true
-   }
-  },
-  {
-   "id": "bda2e666822e42f1",
-   "title": "Probably one of my favorite liveries that factory83 designed but as we start prepping for next season, it’s time for a fresh look! Just wait until you see what we got cookin’!",
-   "series": "FD",
-   "buzz": 1,
-   "first_seen": "2026-12-02T07:46:32.326762+00:00",
-   "published": "2026-12-01T23:37:54+00:00",
-   "items": [
-    {
-     "source": "@mattfield777",
-     "title": "Probably one of my favorite liveries that factory83 designed but as we start prepping for next season, it’s time for a fresh look! Just wait until you see what we got cookin’!",
-     "url": "https://www.instagram.com/p/DgbLV3CjQKH/",
-     "kind": "instagram",
-     "published": "2026-12-01T23:37:54+00:00",
-     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/940242843_18659300749003337_7279085358134856596_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YIermDL7S-8Q7kNvwF0taqo&_nc_oc=Adph2G4sn8pb58alC2GZgoDOtN_UJQZEKzsK4o8jGsDPdp2mR7ua3f3_G4LAduNjlqM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=J-YzI4ctMjASg6QErFjZUg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWmGJpT8SEnHpqv6EBYiU_VXHRgqvxrHuBOeA0nQYVZpA&oe=6B1595F4",
-     "media_type": "CAROUSEL_ALBUM"
-    }
-   ],
-   "scout": {
-    "score": 43,
-    "why": [
-     "kalender",
      "bekende rijder"
     ],
     "skip": false,
@@ -2513,14 +2510,14 @@
    "source": "Drifted.com",
    "url": "gnews:site:drifted.com",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:\"Formula Drift\"",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "how": "feed"
   },
   {
@@ -2624,9 +2621,8 @@
   {
    "source": "Google News",
    "url": "gnews:drift \"new car\" OR livery OR \"build\" Formula Drift OR \"Drift Masters\"",
-   "ok": true,
-   "items": 4,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drift%20%22new%20car%22%20OR%20livery%"
   },
   {
    "source": "Google News",
@@ -2638,16 +2634,14 @@
   {
    "source": "Google News",
    "url": "gnews:\"James Deane\" OR \"Vaughn Gittin\" OR \"Chelsea DeNofa\" OR \"Ryan Tuerck\" drift",
-   "ok": true,
-   "items": 1,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22James%20Deane%22%20OR%20%22Vaughn%2"
   },
   {
    "source": "Google News",
    "url": "gnews:\"D1GP\" OR \"D1 Grand Prix\" drift",
-   "ok": true,
-   "items": 0,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22D1GP%22%20OR%20%22D1%20Grand%20Prix"
   },
   {
    "source": "Google News",
@@ -2659,22 +2653,21 @@
   {
    "source": "Google News",
    "url": "gnews:\"Fredric Aasbo\" OR \"Aurimas Bakchis\" OR \"Branden Sorensen\" OR \"Chris Forsberg\" OR \"Matt Field\" OR \"Adam LZ\"",
-   "ok": true,
-   "items": 8,
-   "how": "feed"
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fredric%20Aasbo%22%20OR%20%22Aurima"
   },
   {
    "source": "Google News",
    "url": "gnews:drift \"guest entry\" OR \"guest driver\" OR exhibition OR demo OR gymkhana OR \"drift show\"",
    "ok": true,
-   "items": 3,
+   "items": 6,
    "how": "feed"
   },
   {
    "source": "Google News",
    "url": "gnews:drift 2027 season OR calendar OR schedule OR rules \"Formula Drift\" OR \"Drift Masters\"",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "how": "feed"
   },
   {
@@ -2688,7 +2681,7 @@
    "source": "Red Bull",
    "url": "gnews:site:redbull.com drift",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "how": "feed"
   },
   {
