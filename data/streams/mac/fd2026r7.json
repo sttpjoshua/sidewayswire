@@ -1,9 +1,16 @@
 {
  "status": "error",
  "error": "geen replay gevonden die bij het evenement past",
- "at": 1796556942.486559,
+ "at": 1796579269.1391191,
  "version": "22",
  "candidates": [
+  {
+   "id": "9LxRDzGCtgM",
+   "seconds": 12535.0,
+   "title": "Formula DRIFT Shoreline Showdown 2026 - PRO, 'Long Beach 2' - Top 16 Finale On-Demand",
+   "score": 3,
+   "event": false
+  },
   {
    "id": "VN4E1bjrx4o",
    "seconds": 11930.0,
@@ -50,13 +57,6 @@
    "id": "SXNOqCs8w_o",
    "seconds": 9670.0,
    "title": "Formula DRIFT Orlando 2026 - PRO, Round 3 - Top 32",
-   "score": 3,
-   "event": false
-  },
-  {
-   "id": "QjRBa0BmVmE",
-   "seconds": 9591.0,
-   "title": "Formula DRIFT Las Vegas 2026 - PRO, Round 7 - Top 32",
    "score": 3,
    "event": false
   }
