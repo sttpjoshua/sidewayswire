@@ -1,9 +1,16 @@
 {
  "status": "error",
  "error": "geen replay gevonden die bij het evenement past",
- "at": 1796556904.3969631,
+ "at": 1796579235.193399,
  "version": "22",
  "candidates": [
+  {
+   "id": "KkIATYihN1E",
+   "seconds": 27198.0,
+   "title": "Formula DRIFT Atlanta 2026 - PRO, Round 2 - Top 32",
+   "score": 3,
+   "event": false
+  },
   {
    "id": "VN4E1bjrx4o",
    "seconds": 11930.0,
@@ -50,13 +57,6 @@
    "id": "xjapUwaFTy8",
    "seconds": 9551.0,
    "title": "FDJ - Round 5: Gransnow Okuibuki, Shiga - Top 32",
-   "score": 3,
-   "event": false
-  },
-  {
-   "id": "Vv35oRe3RII",
-   "seconds": 9011.0,
-   "title": "FDJ2 - Round 5: Okuibuki Motorpark, Shiga - Top 32",
    "score": 3,
    "event": false
   }
