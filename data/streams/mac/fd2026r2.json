@@ -1,7 +1,7 @@
 {
  "status": "error",
  "error": "geen replay gevonden die bij het evenement past",
- "at": 1797020498.529331,
+ "at": 1797043741.5055842,
  "version": "22",
  "candidates": [
   {
@@ -15,6 +15,13 @@
    "id": "VN4E1bjrx4o",
    "seconds": 11930.0,
    "title": "FDJ - Round 6: Okayama International Circuit - Top 32",
+   "score": 3,
+   "event": false
+  },
+  {
+   "id": "vROtE7tycSg",
+   "seconds": 10835.0,
+   "title": "Formula DRIFT Long Beach 2026 - PRO, Round 1 - Top 32",
    "score": 3,
    "event": false
   },
@@ -50,13 +57,6 @@
    "id": "SXNOqCs8w_o",
    "seconds": 9670.0,
    "title": "Formula DRIFT Orlando 2026 - PRO, Round 3 - Top 32",
-   "score": 3,
-   "event": false
-  },
-  {
-   "id": "xjapUwaFTy8",
-   "seconds": 9551.0,
-   "title": "FDJ - Round 5: Gransnow Okuibuki, Shiga - Top 32",
    "score": 3,
    "event": false
   }
