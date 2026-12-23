@@ -1,9 +1,10 @@
 {
  "youtube": "16CcyEYUIJ4",
- "status": "transcribed",
+ "status": "error",
  "note": "video vastgelegd in het register",
  "seconds": 1365.0,
  "found_title": "Uncovering the REAL Damage at the LZ Compound",
- "transcribed": "2026-12-15T01:21:14.201244+00:00",
- "error": null
+ "error": "HTTP Error 422: Unprocessable Entity",
+ "at": 1798067072.519653,
+ "version": "22"
 }
